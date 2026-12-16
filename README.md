@@ -27,7 +27,7 @@ Supported Games:
 |SEGA Touring Car Championship|Windows 95|US, JP Demo|Playable (With Minor Issues)|
 |Sonic & Knuckles Collection|Windows 95|US, US Sonic & Garfield Pack, EU, CH, JP, US Demo, EU Demo (Sonic Dancepower)|Not Compatible|
 |Sonic 3D Blast / Sonic 3D Flickies' Island|Windows 95|US, EU, CH, US Demo|Playable|
-|Sonic CD|Windows 95|US, JP, US Demo|Playable (With Minor Issues)|
+|Sonic CD|Windows 95|US, JP, US Demo|(16-bit) Unplayable / (32-bit)Playable (With Minor Issues)|
 |Sonic R|Windows 95|US, US Expert Software, US Expert Software (No Music) EU, EU REV01 (No Music), JP|Playable (With Minor Issues)|
 |Sonic the Hedgehog The Screen Saver|Windows 95|US, JP Demo|Not Compatible|
 |Sonic's Schoolhouse|Windows 95|US, US REV1, US Demo|Playable (With Major Issues)|
