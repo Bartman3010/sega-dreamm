@@ -20,7 +20,7 @@ Supported Games:
 |Puyo Puyo 2|DOS, Windows 95|JP, KR|Playable|
 |Puyo Puyo Sun|Windows 95|JP, KR, Demo, Demo (No Voices)|Playable|
 |SEGA Puzzle Pack|Windows 95|US|Playable|
-|SEGA Rally Championship|Windows 95|US, JP Demo|Unplayable|
+|SEGA Rally Championship|Windows 95|US, JP Demo|Not Compatible|
 |SEGA Smash Pack|Windows 95|US, US Expert Software, US Twin Pack (Activision)|Playable|
 |SEGA Smash Pack 2|Windows 95|US, US Twin Pack (Activision), EU, JP|Playable|
 |SEGA Swirl|Windows 95|US|Playable (With Minor Issues)|
