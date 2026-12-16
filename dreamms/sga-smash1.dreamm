@@ -9,7 +9,7 @@ machine = pc
 rootpath = C:\Sega\Smash Pack
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 98
-filter = nonlucas, Action
+filter = sega, action, sonic
 winres = 640x480x32
 
 //

@@ -10,7 +10,7 @@ rootpath = C:\Sega\Garfield
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 95
 winres = 640x480x8
-filter = nonlucas
+filter = sega, action
 EXENAME = garfield
 CDID = garfield
 

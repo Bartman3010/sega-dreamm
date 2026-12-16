@@ -10,7 +10,7 @@ rootpath = C:\Sega\Last_Bronx
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x16
-filter = nonlucas, netplay
+filter = sega, netplay, fighting
 EXENAME = LB
 CDID = LB
 

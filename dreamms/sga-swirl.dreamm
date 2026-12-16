@@ -10,7 +10,7 @@ rootpath = C:\Sega\Swirl
 launch = "$(rootpath)\swirl.exe"
 osenv = windows 95
 winres = 640x480x16
-filter = nonlucas
+filter = sega, puzzle
 
 //
 // filesystem

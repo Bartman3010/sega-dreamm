@@ -9,7 +9,7 @@ machine = pc
 rootpath = C:\Sega\VF2
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 95
-filter = nonlucas, fighting, netplay, arcade
+filter = sega, fighting, netplay, arcade
 winres = 640x480x8
 EXENAME = VF2
 

@@ -10,7 +10,7 @@ rootpath = C:\Program Files\YootTower\YootTower
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x16
-filter = nonlucas
+filter = sega, strategy
 EXENAME = T2
 CDID = YOOTTOWER
 
@@ -279,7 +279,7 @@ installer[pc-cd-en-install]:
 	name = English CD Installer
 	imports = install-base
 	installid = pc-cd-en
-	anchorfile = Tokyo.t2p
+	anchorfile = setup.exe
 	anchordepth = 1
     file[]: crc = 1dca2d8d; size =    320114; name = _INST32I.EX_
     file[]: crc = ad876cc7; size =      8192; name = _ISDEL.EXE
@@ -296,7 +296,8 @@ installer[pc-cd-en-install]:
     file[]: crc = 323c9eaa; size =        68; name = SETUP.INI
     file[]: crc = 74be7a74; size =     64151; name = setup.ins
     file[]: crc = d23d646f; size =        49; name = setup.lid
-file[]: crc = bb47a19c; size =   4740096; name = Plugins\Tokyo.t2p
+	file[]: crc = bb47a19c; size =   4740096; name = Plugins\Tokyo.t2p
+	
 end
 
 end

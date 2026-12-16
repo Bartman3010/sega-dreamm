@@ -9,7 +9,7 @@ machine = pc
 rootpath = C:\Program Files\SegaSoft\Lose Your Marbles
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
-filter = nonlucas, puzzle, netplay
+filter = sega, puzzle, netplay
 winres = 640x480x16
 
 EXENAME = marbles

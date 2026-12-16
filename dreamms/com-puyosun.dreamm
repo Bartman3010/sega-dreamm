@@ -10,6 +10,7 @@ rootpath = C:\COMPILE\PUYOPUYO3
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x16
+filter = sega, puzzle
 
 //
 // filesystem

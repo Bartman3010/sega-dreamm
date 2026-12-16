@@ -10,7 +10,7 @@ rootpath = C:\Sega\BAKUBAKU
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 95
 winres = 640x480x8
-filter = nonlucas, netplay
+filter = sega, netplay, puzzle
 EXENAME = Baku
 CDID = Baku
 

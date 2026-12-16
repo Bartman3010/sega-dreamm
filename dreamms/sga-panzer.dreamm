@@ -10,7 +10,7 @@ rootpath = C:\Program Files\DREAMM\Panzer Dragoon
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x8
-filter = nonlucas
+filter = sega, action
 EXENAME = PANZERDG
 CDID = PDEU1121
 

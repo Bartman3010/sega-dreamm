@@ -11,7 +11,7 @@ launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x32
 EXENAME = Todus
-filter = nonlucas, netplay
+filter = sega, action, arcade, netplay
 
 //
 // filesystem

@@ -9,7 +9,7 @@ machine = pc
 rootpath = C:\Sega\ECCO
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 98
-filter = nonlucas
+filter = sega, action
 EXENAME = ECCOWIN
 mips = $(MIPS_486DX_33)
 
@@ -29,15 +29,6 @@ script[init]:
         drive_set_label("D", "");
 	]]]
 	
-end
-
-//
-// Windows OS Select
-//
-config[windows-os]:
-    title = WINDOWS VERSION
-    option[win31]:  name = Windows 3.1 (16-bit); winres = 640x480x8; osenv= windows 3.11.002
-    option[win95]: name = Windows 95 (32-bit); winres = 640x480x16; priority = 1; osenv= windows 98
 end
 
 //
@@ -269,6 +260,23 @@ fragment[common]:
     file[]: crc = a2310f6b; size =    348647; name = CD\DATA\ZSOLT.S
 end
 
+game[pc-en-cd-us-w31]:
+    name = English CD US Ver. 1.1 Win 3.1
+	imports = common
+    anchorfile = ECCOWIN.EXE
+	anchordepth = 1
+    file[]: crc = 962ec2f6; size =    744704; name = ECCOWIN.EXE
+    file[]: crc = 1e81fd4b; size =    514616; name = CD\DATA\ABC.FLM
+    file[]: crc = 28a3e441; size =     34644; name = CD\DATA\ABECE.ZLM
+    file[]: crc = 6119bb07; size =      3385; name = CD\DATA\DEMO46.DEM	
+    file[]: crc = 8cafd5da; size =      5060; name = CD\DATA\KABC.FLM
+    file[]: crc = cbb04b8a; size =     18460; name = CD\DATA\KBETU.ZLM
+    file[]: crc = 78392e0f; size =   3764754; name = CD\DATA\N_MVID.AVI
+	
+	osenv= windows 3.11.002
+	
+end
+
 //
 // Ecco the Dolphin CD US English
 //
@@ -285,6 +293,9 @@ game[pc-en-cd-us]:
     file[]: crc = cbb04b8a; size =     18460; name = CD\DATA\KBETU.ZLM
     file[]: crc = 78392e0f; size =   3764754; name = CD\DATA\N_MVID.AVI
 	file[]: name = CD\CDDA.SOU; cdda = 277/246/214/373/225/338/61/118/61/213/333/229/4
+	
+	osenv = windows 98
+	
 end
 
 //
@@ -318,6 +329,8 @@ game[pc-en-cd-us-packard]:
     
 	
     file[]: name = CD\CDDA.SOU; cdda = 118/246/214/277/225/338/61/118/61/213/333/229/4
+	
+	osenv = windows 98
 
 end
 

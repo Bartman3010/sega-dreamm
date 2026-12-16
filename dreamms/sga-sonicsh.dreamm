@@ -7,18 +7,18 @@ name = Sonic's Schoolhouse
 icon = sga-sonicsh.png
 machine = pc
 osenv = windows 95
-filter = nonlucas
+filter = sega, sonic, puzzle, kids
 rootpath = C:\Sega\Sonicsh
 launch = "$(rootpath)\$(EXEPATH).exe"
 audiohw = gmidi
 winres = 640x480x8
 EXEPATH = sonic
+
 //
 // filesystem
 //
 mount[]: vpath = C:\; 			      srcpath = $(ifsdeltapath); writable = true
 mount[]: vpath = $(rootpath);         srcpath = $(ifsinstallpath)
-mount[]: vpath = C:\WINDOWS\SYSTEM32; srcpath = $(ifsinstallpath) // for WAVMIX32.DLL for Answer Hunt Prototype
 
 //V1.0 System File
 CONFIGFILE = [[[$(CRLF)

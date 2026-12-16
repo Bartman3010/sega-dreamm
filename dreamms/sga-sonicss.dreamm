@@ -6,7 +6,7 @@ desc[sga-sonicss]:
 name = Sonic the Hedgehog The Screen Saver
 icon = sga-sonicss.png
 machine = pc
-filter = nonlucas, multimedia
+filter = sega, sonic, multimedia
 rootpath = C:\Sega\SonicSS
 launch = "$(rootpath)\SONICSS.SCR"
 osenv = windows 95

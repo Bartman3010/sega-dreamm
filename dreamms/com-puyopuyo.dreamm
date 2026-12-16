@@ -12,6 +12,7 @@ osenv = windows 3.11.002
 audiohw = gmidi
 winres = 640x480x8
 locale = ja-JP
+filter = sega, puzzle
 
 //
 // filesystem

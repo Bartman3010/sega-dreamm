@@ -9,7 +9,7 @@ machine = pc
 rootpath = C:\Sega\SonicR
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
-filter = nonlucas, racing, sonic, netplay
+filter = sega, racing, sonic, netplay
 winres = 640x480x16
 EXENAME = SONICR
 NETWORKMODE = 0
@@ -21,12 +21,7 @@ CDLABEL = SONICR
 mount[]: vpath = $(rootpath);  srcpath = $(ifsupgradepath); writable = true; condition = is_upgrader()
 mount[]: vpath = C:\;          srcpath = $(ifsdeltapath); writable = true
 mount[]: vpath = $(rootpath);  srcpath = $(ifsinstallpath)
-mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD
-
-//
-// dynamic files
-//
-//dynamicfile[]: path = D:\$(CDLABEL); attributes = 8; contents = $(NULL)
+mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD; optional = true
 
 //
 // autoinstall script
@@ -49,7 +44,7 @@ end
 script[init]:
     code = [[[$(CRLF)
 	        // set the volume label on the CD
-        drive_set_label("D", "$$(CDID)");
+        drive_set_label("D", "$$(CDLABEL)");
 	]]]
 	
 end
@@ -839,6 +834,410 @@ fragment[japanese-common]:
 	
 end
 
+fragment[common-demo]:
+    file[]: crc = f676fa96; size =   1231872; name = sonicr.exe
+    file[]: crc = e8c19a4f; size =     22304; name = AI\aistuffi.bin
+    file[]: crc = 52346823; size =      2174; name = bin\demos\island.dem
+    file[]: crc = 2025a072; size =     49152; name = bin\EMAP\no1.raw
+    file[]: crc = 41f801a9; size =     49152; name = bin\EMAP\no2.raw
+    file[]: crc = 0ffc2316; size =     49152; name = bin\EMAP\no3.raw
+    file[]: crc = 6654e560; size =     49152; name = bin\EMAP\no4.raw
+    file[]: crc = 733d7e07; size =     49152; name = bin\EMAP\no5.raw
+    file[]: crc = 2cd3c5c3; size =     49152; name = bin\EMAP\sonicr.raw
+    file[]: crc = 54713705; size =     80492; name = bin\extras\island.ter
+    file[]: crc = cb1aa146; size =      3460; name = bin\OBJECTS\amy\aan1.bin
+    file[]: crc = 11428a10; size =      1156; name = bin\OBJECTS\amy\aan10.bin
+    file[]: crc = 8223a886; size =      3460; name = bin\OBJECTS\amy\aan11.bin
+    file[]: crc = 09c35aef; size =      1444; name = bin\OBJECTS\amy\aan2.bin
+    file[]: crc = 45a4c8e3; size =      1444; name = bin\OBJECTS\amy\aan3.bin
+    file[]: crc = a595e8a5; size =      4612; name = bin\OBJECTS\amy\aan4.bin
+    file[]: crc = 89bb6bba; size =      1732; name = bin\OBJECTS\amy\aan5.bin
+    file[]: crc = 867ebfb0; size =      3460; name = bin\OBJECTS\amy\aan6.bin
+    file[]: crc = 01b4dffe; size =      3460; name = bin\OBJECTS\amy\aan7.bin
+    file[]: crc = abb00b51; size =      4612; name = bin\OBJECTS\amy\aan8.bin
+    file[]: crc = ef07c348; size =      6916; name = bin\OBJECTS\amy\aan9.bin
+    file[]: crc = 3a340e00; size =      8408; name = bin\OBJECTS\amy\amy_h3.bin
+    file[]: crc = 9da2558f; size =     29280; name = bin\OBJECTS\amy\amy_h3.grd
+    file[]: crc = 7e2de54e; size =      3172; name = bin\OBJECTS\knuckles\kan1.bin
+    file[]: crc = e79628b1; size =      1588; name = bin\OBJECTS\knuckles\kan10.bin
+    file[]: crc = 63a81e1a; size =       532; name = bin\OBJECTS\knuckles\kan11.bin
+    file[]: crc = ff8b91f7; size =       532; name = bin\OBJECTS\knuckles\kan12.bin
+    file[]: crc = e4134612; size =       532; name = bin\OBJECTS\knuckles\kan13.bin
+    file[]: crc = f1c28bb5; size =      2116; name = bin\OBJECTS\knuckles\kan14.bin
+    file[]: crc = 75d5f5b8; size =      6340; name = bin\OBJECTS\knuckles\kan15.bin
+    file[]: crc = 28b5e7cd; size =      6340; name = bin\OBJECTS\knuckles\kan16.bin
+    file[]: crc = 193f2547; size =      1588; name = bin\OBJECTS\knuckles\kan2.bin
+    file[]: crc = e54acddc; size =      1324; name = bin\OBJECTS\knuckles\kan3.bin
+    file[]: crc = d4ad7c2f; size =      1324; name = bin\OBJECTS\knuckles\kan4.bin
+    file[]: crc = bad05807; size =      3172; name = bin\OBJECTS\knuckles\kan5.bin
+    file[]: crc = d488a6ed; size =      3172; name = bin\OBJECTS\knuckles\kan6.bin
+    file[]: crc = bca39286; size =      6868; name = bin\OBJECTS\knuckles\kan7.bin
+    file[]: crc = 257340e9; size =      1324; name = bin\OBJECTS\knuckles\kan8.bin
+    file[]: crc = f4d72fae; size =      4228; name = bin\OBJECTS\knuckles\kan9.bin
+    file[]: crc = f40ef325; size =     11228; name = bin\OBJECTS\knuckles\knuck_h.bin
+    file[]: crc = edcbb523; size =     39936; name = bin\OBJECTS\knuckles\knuck_h.grd
+    file[]: crc = 9aa8352e; size =      2020; name = bin\OBJECTS\robotnik\ran1.bin
+    file[]: crc = 82bc14de; size =       844; name = bin\OBJECTS\robotnik\ran2.bin
+    file[]: crc = ccae9db3; size =       844; name = bin\OBJECTS\robotnik\ran3.bin
+    file[]: crc = 221b2c06; size =      2020; name = bin\OBJECTS\robotnik\ran4.bin
+    file[]: crc = 2c823cf7; size =      2020; name = bin\OBJECTS\robotnik\ran5.bin
+    file[]: crc = afd4e03c; size =      2692; name = bin\OBJECTS\robotnik\ran6.bin
+    file[]: crc = 385f77d5; size =      6052; name = bin\OBJECTS\robotnik\ran7.bin
+    file[]: crc = 0029df30; size =       676; name = bin\OBJECTS\robotnik\ran8.bin
+    file[]: crc = 1d2e5440; size =      2020; name = bin\OBJECTS\robotnik\ran9.bin
+    file[]: crc = 31a22795; size =     24960; name = bin\OBJECTS\robotnik\robotnik.grd
+    file[]: crc = e68d10a1; size =      7376; name = bin\OBJECTS\robotnik\robotz.bin
+    file[]: crc = 349dae09; size =      3172; name = bin\OBJECTS\sonic\san1.bin
+    file[]: crc = 4e99d10b; size =      2116; name = bin\OBJECTS\sonic\san10.bin
+    file[]: crc = 07be59b2; size =       532; name = bin\OBJECTS\sonic\san11.bin
+    file[]: crc = b73be64f; size =       532; name = bin\OBJECTS\sonic\san12.bin
+    file[]: crc = 34f4842b; size =       532; name = bin\OBJECTS\sonic\san13.bin
+    file[]: crc = 46b00fef; size =      3172; name = bin\OBJECTS\sonic\san14.bin
+    file[]: crc = fddf53a4; size =      1588; name = bin\OBJECTS\sonic\san2.bin
+    file[]: crc = e57bc176; size =      1324; name = bin\OBJECTS\sonic\san3.bin
+    file[]: crc = 913c1425; size =      1324; name = bin\OBJECTS\sonic\san4.bin
+    file[]: crc = 13721faf; size =      9508; name = bin\OBJECTS\sonic\san5.bin
+    file[]: crc = e692b86e; size =      2116; name = bin\OBJECTS\sonic\san6.bin
+    file[]: crc = 06aab17b; size =      2116; name = bin\OBJECTS\sonic\san7.bin
+    file[]: crc = ed1da8f5; size =      1324; name = bin\OBJECTS\sonic\san8.bin
+    file[]: crc = 87dfc877; size =      1324; name = bin\OBJECTS\sonic\san9.bin
+    file[]: crc = 93da7892; size =      8060; name = bin\OBJECTS\sonic\sonic_h.bin
+    file[]: crc = eddeb3b5; size =     27360; name = bin\OBJECTS\sonic\sonic_h.grd
+    file[]: crc = cce35f97; size =     10736; name = bin\OBJECTS\tails\tails_h.bin
+    file[]: crc = 026f02f0; size =     34752; name = bin\OBJECTS\tails\tails_h.grd
+    file[]: crc = bca667e5; size =      4612; name = bin\OBJECTS\tails\tan1.bin
+    file[]: crc = e039b411; size =      3076; name = bin\OBJECTS\tails\tan10.bin
+    file[]: crc = f846df4c; size =      1924; name = bin\OBJECTS\tails\tan11.bin
+    file[]: crc = 1c9b0f90; size =       772; name = bin\OBJECTS\tails\tan12.bin
+    file[]: crc = 235b1316; size =       772; name = bin\OBJECTS\tails\tan13.bin
+    file[]: crc = 458c40c4; size =       772; name = bin\OBJECTS\tails\tan14.bin
+    file[]: crc = 954d2372; size =      4612; name = bin\OBJECTS\tails\tan15.bin
+    file[]: crc = 568a4995; size =      2308; name = bin\OBJECTS\tails\tan2.bin
+    file[]: crc = 11b2aee9; size =      1924; name = bin\OBJECTS\tails\tan3.bin
+    file[]: crc = 03f940e3; size =      1924; name = bin\OBJECTS\tails\tan4.bin
+    file[]: crc = 46035589; size =      4612; name = bin\OBJECTS\tails\tan5.bin
+    file[]: crc = 62aaf712; size =      7684; name = bin\OBJECTS\tails\tan6.bin
+    file[]: crc = e18609c5; size =      4612; name = bin\OBJECTS\tails\tan7.bin
+    file[]: crc = 0fd4504c; size =      1924; name = bin\OBJECTS\tails\tan8.bin
+    file[]: crc = d8ed0568; size =      6148; name = bin\OBJECTS\tails\tan9.bin
+    file[]: crc = a46475d8; size =    196608; name = bin\option\ctrl00.raw
+    file[]: crc = 5d943cd1; size =    196608; name = bin\option\opt00.raw
+    file[]: crc = 3b15a61d; size =    196608; name = bin\option\opt01.raw
+    file[]: crc = 7868b011; size =     66308; name = bin\option\option00.256
+    file[]: crc = 81522fcd; size =    196608; name = bin\option\option00.raw
+    file[]: crc = f7764193; size =    174160; name = bin\option\option3.bin
+    file[]: crc = 2c321da2; size =    196608; name = bin\option\schar00.raw
+    file[]: crc = 2676eea7; size =    196608; name = bin\option\scrse00.raw
+    file[]: crc = c17e90f7; size =    196608; name = bin\option\scrse01.raw
+    file[]: crc = caed781d; size =    196608; name = bin\option\smode00.raw
+    file[]: crc = c4656140; size =    196608; name = bin\result\res00.raw
+    file[]: crc = 77a2a227; size =    921600; name = bin\result\thanks.raw
+    file[]: crc = 50090f84; size =    921600; name = bin\titles\segalogo.raw
+    file[]: crc = 3e5f5232; size =    921600; name = bin\titles\titles.raw
+    file[]: crc = 05fcedeb; size =    196608; name = bin\titles\titles00.raw
+    file[]: crc = 9a6bb4e3; size =     27050; name = bin\titles\titles3.bin
+    file[]: crc = 65ae1726; size =    921600; name = bin\titles\ttlogo.raw
+    file[]: crc = 91c9d7fe; size =    196608; name = city\city00.raw
+    file[]: crc = a33316ab; size =    196608; name = city\city02.raw
+    file[]: crc = 9b2fe195; size =     66308; name = emerald\cas00.256
+    file[]: crc = 16f6e866; size =    196608; name = emerald\cas00.raw
+    file[]: crc = f0bb0f85; size =    196608; name = factory\fact00.raw
+    file[]: crc = c53e29e1; size =    196608; name = factory\fact01.raw
+    file[]: crc = 76b6d944; size =     66308; name = factory\fact02.256
+    file[]: crc = d0557db5; size =    196608; name = factory\fact02.raw
+    file[]: crc = 42d33ccf; size =    196608; name = general\icon00.raw
+    file[]: crc = 42cced79; size =    196608; name = general\icon01.raw
+    file[]: crc = 54afb265; size =    196608; name = general\misc00.raw
+    file[]: crc = 7ccb0b6d; size =     66308; name = general\misc01.256
+    file[]: crc = 4cdba102; size =    196608; name = general\misc01.raw
+    file[]: crc = 18df62af; size =     66308; name = general\player00.256
+    file[]: crc = b173721c; size =    196608; name = general\player00.raw
+    file[]: crc = ac3dd1c7; size =     66308; name = general\player01.256
+    file[]: crc = d245ad47; size =    196608; name = general\player01.raw
+    file[]: crc = f21fcf62; size =     21504; name = general\plop.raw
+    file[]: crc = 8906ef5b; size =     21504; name = general\plop2.raw
+    file[]: crc = 9a324a23; size =     66308; name = general\sonicr.256
+    file[]: crc = 90a1728b; size =    196608; name = general\sonicr.bit
+    file[]: crc = f8c1e1a3; size =    196608; name = general\sonicr.raw
+    file[]: crc = 7a2f901a; size =    196608; name = general\switch00.raw
+    file[]: crc = 1b4cb18e; size =     21688; name = help\chara\amy.jpg
+    file[]: crc = 4b6f6ed4; size =     18011; name = help\chara\eggman.jpg
+    file[]: crc = 5d9cd1e8; size =     14897; name = help\chara\knuckles.jpg
+    file[]: crc = a5799396; size =     13240; name = help\chara\sonic.jpg
+    file[]: crc = 86589b94; size =     18081; name = help\chara\tails.jpg
+    file[]: crc = f81852cb; size =     26290; name = help\course\course01.jpg
+    file[]: crc = cbae5aba; size =     22720; name = help\course\course02.jpg
+    file[]: crc = acb2c118; size =     27879; name = help\course\course03.jpg
+    file[]: crc = 70778002; size =     25449; name = help\course\course04.jpg
+    file[]: crc = d0c11963; size =      4020; name = help\course\course05.jpg
+    file[]: crc = 7a15e479; size =      9934; name = help\item\10ring.jpg
+    file[]: crc = 514fb6d1; size =      9393; name = help\item\20ring.jpg
+    file[]: crc = b2345b78; size =     10376; name = help\item\5ring.jpg
+    file[]: crc = 2b0aae8a; size =      8910; name = help\item\aqua.jpg
+    file[]: crc = 17347e78; size =      7594; name = help\item\chaos.jpg
+    file[]: crc = 62a7df6f; size =     10066; name = help\item\gate.jpg
+    file[]: crc = a891ca24; size =     11580; name = help\item\item.jpg
+    file[]: crc = 74091fd5; size =     11335; name = help\item\ring.jpg
+    file[]: crc = 95e0a906; size =      9687; name = help\item\speed.jpg
+    file[]: crc = c17a2814; size =      9598; name = help\item\thunder.jpg
+    file[]: crc = ded7b992; size =      8209; name = help\item\tokun.jpg
+    file[]: crc = af39330c; size =      9746; name = help\item\warp.jpg
+    file[]: crc = 5f7ebd07; size =     35411; name = help\other\baloon.jpg
+    file[]: crc = 1598df3f; size =     19222; name = help\other\cut.jpg
+    file[]: crc = 9f533a25; size =     31455; name = help\other\gohost.jpg
+    file[]: crc = 8939f49d; size =     38708; name = help\other\grandpri.jpg
+    file[]: crc = 9f12aa05; size =     18229; name = help\other\igai.jpg
+    file[]: crc = 204e20a1; size =     16497; name = help\other\packag.jpg
+    file[]: crc = bbb23329; size =     32219; name = help\other\pause.jpg
+    file[]: crc = 668cb16f; size =     19425; name = help\other\race.jpg
+    file[]: crc = 40b3ac82; size =      7756; name = help\other\sega.jpg
+    file[]: crc = f248ddc7; size =     33855; name = help\other\tag4.jpg
+    file[]: crc = 419f8633; size =     16567; name = help\other\tikamiti.jpg
+    file[]: crc = 790c1eca; size =     65536; name = island\island.map
+    file[]: crc = ea6f84c2; size =    368640; name = island\island.ply
+    file[]: crc = 59f29bae; size =    196608; name = island\island00.raw
+    file[]: crc = 47d29875; size =    196608; name = island\island01.raw
+    file[]: crc = 5fb3a6f7; size =     66308; name = island\island02.256
+    file[]: crc = 89070d05; size =    196608; name = island\island02.raw
+    file[]: crc = 8e9ed20f; size =     66308; name = island\island03.256
+    file[]: crc = 06c1bbcd; size =    196608; name = island\island03.raw
+    file[]: crc = eb0eafad; size =     66308; name = island\island04.256
+    file[]: crc = 04d20d06; size =    196608; name = island\island04.raw
+    file[]: crc = d89e602c; size =    196608; name = island\island05.raw
+    file[]: crc = 0ab6b398; size =    196608; name = island\island06.raw
+    file[]: crc = cbc17f95; size =    538998; name = island\island_e.bin
+    file[]: crc = 7d360af7; size =     23040; name = island\map_i.raw
+    file[]: crc = d5fec2e8; size =    638976; name = island\parallax\_I.RAW
+    file[]: crc = ef3e828d; size =    638976; name = island\parallax\_I_DD.RAW
+    file[]: crc = fcf02250; size =    638976; name = island\parallax\_I_N.RAW
+    file[]: crc = 8297f347; size =    196608; name = ruin\ruin00.raw
+    file[]: crc = 473ea4b1; size =    196608; name = ruin\ruin01.raw
+    file[]: crc = ffd3797e; size =     66308; name = ruin\ruin03.256
+    file[]: crc = 786514d4; size =    196608; name = ruin\ruin03.raw
+    file[]: crc = 1c199ac3; size =     18814; name = SOUND\sfx\Amy.wav
+    file[]: crc = 0d207877; size =     35618; name = SOUND\sfx\AmySkid.wav
+    file[]: crc = 2ea6f766; size =     14932; name = SOUND\sfx\AmyWater.wav
+    file[]: crc = 3ce00376; size =     52694; name = SOUND\sfx\Bonus.wav
+    file[]: crc = ea8f924b; size =     20478; name = SOUND\sfx\Bubble.wav
+    file[]: crc = 4fc0d9cd; size =     26494; name = SOUND\sfx\Bumper1.wav
+    file[]: crc = 6028d46c; size =     31358; name = SOUND\sfx\Bumper2.wav
+    file[]: crc = 53f82e07; size =     24500; name = SOUND\sfx\Choose.wav
+    file[]: crc = a15388e2; size =     65918; name = SOUND\sfx\Door.wav
+    file[]: crc = 6c6864c2; size =     60798; name = SOUND\sfx\Explode.wav
+    file[]: crc = 6ae33476; size =     42110; name = SOUND\sfx\Fire.wav
+    file[]: crc = 3cb82989; size =    106668; name = SOUND\sfx\GetChaos.wav
+    file[]: crc = 4fb2f7f0; size =     76878; name = SOUND\sfx\GetToken.wav
+    file[]: crc = 02917275; size =     41516; name = SOUND\sfx\go.wav
+    file[]: crc = a00fee5b; size =     91724; name = SOUND\sfx\GotAll.wav
+    file[]: crc = e64623b7; size =     15486; name = SOUND\sfx\HitChar.wav
+    file[]: crc = dd3803bc; size =     29566; name = SOUND\sfx\Jet.wav
+    file[]: crc = 60acbdc9; size =     22654; name = SOUND\sfx\Jump.wav
+    file[]: crc = 2a3a6db1; size =     56100; name = SOUND\sfx\Pause.wav
+    file[]: crc = 4439bf40; size =     19198; name = SOUND\sfx\Pop.wav
+    file[]: crc = 4c6eacc5; size =     32300; name = SOUND\sfx\ready.wav
+    file[]: crc = 12d7b03f; size =     75740; name = SOUND\sfx\Record.wav
+    file[]: crc = 16992b58; size =    251612; name = SOUND\sfx\Replay1.wav
+    file[]: crc = 0b16ca32; size =    149246; name = SOUND\sfx\Replay2.wav
+    file[]: crc = 4a69789c; size =    224638; name = SOUND\sfx\Replay3.wav
+    file[]: crc = e9c28b8a; size =    326526; name = SOUND\sfx\Replay4.wav
+    file[]: crc = 6ddfbfb9; size =    170844; name = SOUND\sfx\Replay5.wav
+    file[]: crc = 7318a591; size =    167584; name = SOUND\sfx\Replay6.wav
+    file[]: crc = 74fc2125; size =     28072; name = SOUND\sfx\Ring1.wav
+    file[]: crc = 65e97833; size =     13310; name = SOUND\sfx\RunLeft.wav
+    file[]: crc = 5f49752c; size =     13694; name = SOUND\sfx\RunRight.wav
+    file[]: crc = 8f9a5129; size =     36714; name = SOUND\sfx\Select.wav
+    file[]: crc = c3c67881; size =     30636; name = SOUND\sfx\set.wav
+    file[]: crc = bdfc94d6; size =     26110; name = SOUND\sfx\Skid1.wav
+    file[]: crc = ccb871ae; size =      9086; name = SOUND\sfx\Skid2.wav
+    file[]: crc = 12c32a75; size =     95468; name = SOUND\sfx\Spin.wav
+    file[]: crc = e99019e4; size =     36862; name = SOUND\sfx\SpinGo.wav
+    file[]: crc = 1a306002; size =     90750; name = SOUND\sfx\SpinRev.wav
+    file[]: crc = aed19d6d; size =     77054; name = SOUND\sfx\Splash.wav
+    file[]: crc = e44b84bd; size =     57598; name = SOUND\sfx\Spring.wav
+    file[]: crc = e2aaa637; size =     67148; name = SOUND\sfx\Tag.wav
+    file[]: crc = d0fa66d0; size =    221310; name = SOUND\sfx\Tails.wav
+    file[]: crc = 999a013c; size =     67372; name = SOUND\sfx\Thunder.wav
+    file[]: crc = 5156b637; size =     78278; name = SOUND\sfx\Warp.wav
+    file[]: crc = 340a3ee2; size =     15998; name = SOUND\sfx\WaterRun.wav
+end
+
+fragment[english-common-demo]:
+    file[]: crc = a46475d8; size =    196608; name = bin\option\ctrl00.raw
+    file[]: crc = 42d33ccf; size =    196608; name = general\icon00.raw
+    file[]: crc = 5d943cd1; size =    196608; name = bin\option\opt00.raw
+    file[]: crc = 3b15a61d; size =    196608; name = bin\option\opt01.raw
+    file[]: crc = 96fe9382; size =    196608; name = bin\option\opt01y.raw // ??
+    file[]: crc = c4656140; size =    196608; name = bin\result\res00.raw
+    file[]: crc = 2c321da2; size =    196608; name = bin\option\schar00.raw
+    file[]: crc = 2676eea7; size =    196608; name = bin\option\scrse00.raw
+    file[]: crc = caed781d; size =    196608; name = bin\option\smode00.raw
+    file[]: crc = 05fcedeb; size =    196608; name = bin\titles\titles00.raw
+    file[]: crc = 9643eb0c; size =      3544; name = help\html\attack.html
+    file[]: crc = 641c4a80; size =      6419; name = help\html\chara.html
+    file[]: crc = 01fd7267; size =      6784; name = help\html\control.html
+    file[]: crc = 24164921; size =      1321; name = help\html\copy.html
+    file[]: crc = 981d4738; size =      4736; name = help\html\course.html
+    file[]: crc = 0cca4a17; size =      1954; name = help\html\grandpri.html
+    file[]: crc = ae7795cc; size =      3093; name = help\html\hajime.html
+    file[]: crc = 1f3dfd7f; size =      2487; name = help\html\index.html
+    file[]: crc = 2726ce2b; size =      6087; name = help\html\item.html
+    file[]: crc = 2d3e9182; size =      2780; name = help\html\multi.html
+    file[]: crc = c40cd043; size =      2765; name = help\html\option.html
+    file[]: crc = 583fcf07; size =      2790; name = help\html\prologue.html
+    file[]: crc = e1fe3b6d; size =      3787; name = help\html\screen.html
+    file[]: crc = f2ad8c6d; size =      1623; name = help\html\staff.html
+    file[]: crc = 309ae3bf; size =      2278; name = help\html\start.html
+    file[]: crc = 96b82ead; size =      2137; name = help\html\tactics.html
+
+end
+
+fragment[french-common-demo]:
+    file[]: crc = 6e48dce9; size =    196608; name = bin\option\ctrl00.raw
+    file[]: crc = b5624956; size =    196608; name = general\icon00.raw
+    file[]: crc = aa918c91; size =    196608; name = bin\option\opt00.raw
+    file[]: crc = 83474dea; size =    196608; name = bin\option\opt01.raw
+    file[]: crc = 7470cc76; size =    196608; name = bin\result\res00.raw
+    file[]: crc = 002168bc; size =    196608; name = bin\option\schar00.raw
+    file[]: crc = 73a916f0; size =    196608; name = bin\option\scrse00.raw
+    file[]: crc = 9b05f01e; size =    196608; name = bin\option\smode00.raw
+    file[]: crc = f1abb241; size =    196608; name = bin\titles\titles00.raw
+    file[]: crc = 11c2c844; size =      2966; name = help\html\attack.html
+    file[]: crc = 62987391; size =     11810; name = help\html\chara.html
+    file[]: crc = 6e45573d; size =      3215; name = help\html\control.html
+    file[]: crc = 2dd9b364; size =      1430; name = help\html\copy.html
+    file[]: crc = 166f1ae3; size =      3841; name = help\html\course.html
+    file[]: crc = 2e274779; size =      2013; name = help\html\grandpri.html
+    file[]: crc = 15c546e8; size =      3203; name = help\html\hajime.html
+    file[]: crc = 781c21f3; size =      2380; name = help\html\index.html
+    file[]: crc = a3a952bb; size =      3832; name = help\html\item.html
+    file[]: crc = 41946d5c; size =      2411; name = help\html\multi.html
+    file[]: crc = 238bdedb; size =      3420; name = help\html\option.html
+    file[]: crc = 779d8c6c; size =      2585; name = help\html\prologue.html
+    file[]: crc = f5b3fdc9; size =      2943; name = help\html\screen.html
+    file[]: crc = a1731102; size =      1521; name = help\html\staff.html
+    file[]: crc = 87eee61d; size =      2159; name = help\html\start.html
+    file[]: crc = 4500be8a; size =      2199; name = help\html\tactics.html
+	
+end
+
+fragment[german-common-demo]:
+
+    file[]: crc = cde68f62; size =    196608; name = bin\option\ctrl00.raw
+    file[]: crc = af3d0129; size =    196608; name = general\icon00.raw
+    file[]: crc = a5111bc4; size =    196608; name = bin\option\opt00.raw
+    file[]: crc = 52388ffd; size =    196608; name = bin\option\opt01.raw
+    file[]: crc = daadbdbd; size =    196608; name = bin\result\res00.raw
+    file[]: crc = 662bb720; size =    196608; name = bin\option\schar00.raw
+    file[]: crc = 9e45eaa7; size =    196608; name = bin\option\scrse00.raw
+    file[]: crc = accabf89; size =    196608; name = bin\option\smode00.raw
+    file[]: crc = fd14ba24; size =    196608; name = bin\titles\titles00.raw
+    file[]: crc = 9ba84d39; size =      2858; name = help\html\attack.html
+    file[]: crc = 8e9e217b; size =     11885; name = help\html\chara.html
+    file[]: crc = e68b0265; size =      7055; name = help\html\Control.html
+    file[]: crc = f14fce5b; size =      1433; name = help\html\copy.html
+    file[]: crc = 1c61bc8f; size =      3866; name = help\html\course.html
+    file[]: crc = 237aa409; size =      2161; name = help\html\grandpri.html
+    file[]: crc = ac0b6f57; size =      3489; name = help\html\hajime.html
+    file[]: crc = a5a5ed90; size =      1153; name = help\html\index.html
+    file[]: crc = 5e069917; size =      3661; name = help\html\item.html
+    file[]: crc = a1ddb026; size =      2367; name = help\html\multi.html
+    file[]: crc = 813a5837; size =      2315; name = help\html\option.html
+    file[]: crc = 41b3065e; size =      2936; name = help\html\prologue.html
+    file[]: crc = 38707f04; size =      2744; name = help\html\screen.html
+    file[]: crc = 5f54a633; size =      1521; name = help\html\staff.html
+    file[]: crc = fafcf43b; size =      2014; name = help\html\start.html
+    file[]: crc = 62ba96a3; size =      2404; name = help\html\tactics.html	
+	
+end
+
+fragment[italian-common-demo]:
+    file[]: crc = 7643f379; size =    196608; name = bin\option\ctrl00.raw
+    file[]: crc = 9ed49066; size =    196608; name = general\icon00.raw
+    file[]: crc = 23466e76; size =    196608; name = bin\option\opt00.raw
+    file[]: crc = 10a5f0bc; size =    196608; name = bin\option\opt01.raw
+    file[]: crc = d21c24b5; size =    196608; name = bin\result\res00.raw
+    file[]: crc = f4ca67a9; size =    196608; name = bin\option\schar00.raw
+    file[]: crc = cdc0fbe2; size =    196608; name = bin\option\scrse00.raw
+    file[]: crc = 4b7c49e2; size =    196608; name = bin\option\smode00.raw
+    file[]: crc = 4daf43be; size =    196608; name = bin\titles\titles00.raw
+    file[]: crc = 9643eb0c; size =      3544; name = help\html\attack.html
+    file[]: crc = 641c4a80; size =      6419; name = help\html\chara.html
+    file[]: crc = 2593e129; size =      6826; name = help\html\control.html
+    file[]: crc = 24164921; size =      1321; name = help\html\copy.html
+    file[]: crc = 981d4738; size =      4736; name = help\html\course.html
+    file[]: crc = 28153195; size =      1837; name = help\html\grandpri.html
+    file[]: crc = ae7795cc; size =      3093; name = help\html\hajime.html
+    file[]: crc = 1f3dfd7f; size =      2487; name = help\html\index.html
+    file[]: crc = ec7f60d3; size =      3706; name = help\html\item.html
+    file[]: crc = 9737753a; size =      2735; name = help\html\multi.html
+    file[]: crc = 099bb503; size =      2768; name = help\html\option.html
+    file[]: crc = 583fcf07; size =      2790; name = help\html\prologue.html
+    file[]: crc = 280096fb; size =      3741; name = help\html\screen.html
+    file[]: crc = f2ad8c6d; size =      1623; name = help\html\staff.html
+    file[]: crc = 443c968b; size =      2239; name = help\html\start.html
+    file[]: crc = 96b82ead; size =      2137; name = help\html\tactics.html
+	
+end
+
+fragment[spanish-common-demo]:
+    file[]: crc = 60e240b7; size =    196608; name = bin\option\ctrl00.raw
+    file[]: crc = 8de42d08; size =    196608; name = general\icon00.raw
+    file[]: crc = f503415e; size =    196608; name = bin\option\opt00.raw
+    file[]: crc = 2e17efb6; size =    196608; name = bin\option\opt01.raw
+    file[]: crc = 8c1e896f; size =    196608; name = bin\result\res00.raw
+    file[]: crc = a6ae498c; size =    196608; name = bin\option\schar00.raw
+    file[]: crc = f81a4ad5; size =    196608; name = bin\option\scrse00.raw
+    file[]: crc = 8ad5cb1f; size =    196608; name = bin\option\smode00.raw
+    file[]: crc = 8e26be4f; size =    196608; name = bin\titles\titles00.raw
+    file[]: crc = a2b26558; size =      3534; name = help\html\attack.html
+    file[]: crc = c3fc39ea; size =     11853; name = help\html\chara.html
+    file[]: crc = f33d0eaa; size =      6989; name = help\html\control.html
+    file[]: crc = 5f703601; size =      1506; name = help\html\copy.html
+    file[]: crc = 8794b8ce; size =      4596; name = help\html\course.html
+    file[]: crc = 0a1a9abd; size =      2131; name = help\html\grandpri.html
+    file[]: crc = d723681f; size =      3058; name = help\html\hajime.html
+    file[]: crc = 0c45c97f; size =      2507; name = help\html\index.html
+    file[]: crc = 465da701; size =      6089; name = help\html\item.html
+    file[]: crc = 63f3ea49; size =      3098; name = help\html\multi.html
+    file[]: crc = 9f753c28; size =      3202; name = help\html\option.html
+    file[]: crc = fa8f583a; size =      2935; name = help\html\prologue.html
+    file[]: crc = e2f38233; size =      3957; name = help\html\screen.html
+    file[]: crc = d5db41ed; size =      1409; name = help\html\staff.html
+    file[]: crc = 65c6628c; size =      2515; name = help\html\start.html
+    file[]: crc = 830f9ef1; size =      2567; name = help\html\tactics.html
+	
+end
+
+fragment[japanese-common-demo]:
+    file[]: crc = a46475d8; size =    196608; name = bin\option\ctrl00.raw
+    file[]: crc = 42d33ccf; size =    196608; name = general\icon00.raw
+    file[]: crc = 5d943cd1; size =    196608; name = bin\option\opt00.raw
+    file[]: crc = 3b15a61d; size =    196608; name = bin\option\opt01.raw
+    file[]: crc = 96fe9382; size =    196608; name = bin\option\opt01y.raw // ??
+    file[]: crc = c4656140; size =    196608; name = bin\result\res00.raw
+    file[]: crc = 2c321da2; size =    196608; name = bin\option\schar00.raw
+    file[]: crc = 2676eea7; size =    196608; name = bin\option\scrse00.raw
+    file[]: crc = caed781d; size =    196608; name = bin\option\smode00.raw
+    file[]: crc = 05fcedeb; size =    196608; name = bin\titles\titles00.raw
+    file[]: crc = 7b3a0362; size =      2500; name = help\jpn_html\attack.html
+    file[]: crc = 79ad8b0c; size =      6117; name = help\jpn_html\chara.html
+    file[]: crc = 68dbfa13; size =      5140; name = help\jpn_html\control.html
+    file[]: crc = 4d7f07a9; size =      1273; name = help\jpn_html\copy.html
+    file[]: crc = cc371b03; size =      3039; name = help\jpn_html\course.html
+    file[]: crc = 6ebd9641; size =      2961; name = help\jpn_html\grandpri.html
+    file[]: crc = 35276499; size =      2406; name = help\jpn_html\hajime.html
+    file[]: crc = 00e3a0bf; size =     11809; name = help\jpn_html\index.html
+    file[]: crc = 1262d5d2; size =      3115; name = help\jpn_html\item.html
+    file[]: crc = 5c5bd38d; size =      2295; name = help\jpn_html\multi.html
+    file[]: crc = 5380d233; size =      2219; name = help\jpn_html\option.html
+    file[]: crc = df713c0e; size =      3497; name = help\jpn_html\prologue.html
+    file[]: crc = 9ef3d50f; size =      2873; name = help\jpn_html\screen.html
+    file[]: crc = 144f444d; size =      1044; name = help\jpn_html\staff.html
+    file[]: crc = 4d6e80b1; size =      1510; name = help\jpn_html\start.html
+    file[]: crc = aa5242cc; size =      2104; name = help\jpn_html\tactics.html	
+	
+end
+
 //
 // Sonic R English CD US
 //
@@ -1269,6 +1668,49 @@ addon[sr-net]:
     anchorfile = sr_net.exe
 	NETWORKMODE = file_exists("$$(rootpath)\\sr_net.exe")
     file[]: crc = cf94dbd3; size =   1077248; name = sr_net.exe
+end
+
+demo[pc-jp-jpdemo]:
+    name = Japanese Demo
+	imports = common-demo, japanese-common-demo
+    anchorfile = sonicr.exe
+
+	
+end
+
+demo[pc-en-jpdemo]:
+    name = Japanese Demo (English)
+	imports = common-demo, english-common-demo
+    anchorfile = sonicr.exe
+
+end
+
+demo[pc-fr-jpdemo]:
+    name = Japanese Demo (French)
+	imports = common-demo, french-common-demo
+    anchorfile = sonicr.exe
+
+end
+
+demo[pc-ge-jpdemo]:
+    name = Japanese Demo (German)
+	imports = common-demo, german-common-demo
+    anchorfile = sonicr.exe
+
+end
+
+demo[pc-it-jpdemo]:
+    name = Japanese Demo (Italian)
+	imports = common-demo, italian-common-demo
+    anchorfile = sonicr.exe
+
+end
+
+demo[pc-sp-jpdemo]:
+    name = Japanese Demo (Spanish)
+	imports = common-demo, spanish-common-demo
+    anchorfile = sonicr.exe
+
 end
 
 end

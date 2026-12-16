@@ -9,7 +9,7 @@ machine = pc
 rootpath = C:\Sega\Smash Pack II
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 98
-filter = nonlucas, Action
+filter = sega, action, sonic
 winres = 640x480x16
 EXENAME = Smash2
 
@@ -20,34 +20,6 @@ mount[]: vpath = C:\; srcpath = $(ifsdeltapath); writable = true
 mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD
 mount[]: vpath = D:\SEGA_SP2; srcpath = $(ifsinstallpath)\CD
-
-//
-//Auto install Script
-//
-script[autoinstaller]:
-	condition = is_installer()
-	code = [[[$(CRLF)
-		if(!prop("noautoinstall"))
-		{
-			input_lockout(true);
-			$(AUTOINSTALL_SCRIPT)
-			input_lockout(false);
-		}
-	]]]
-end
-
-fragment[install-base]:
-	rootpath = D:\Setup
-	launch = D:\Setup\Setup.exe
-	AUTOINSTALL_SCRIPT = [[[$(CRLF)
-		wait("wintitle", "Welcome");
-		sleep(200); wincontrol_click(1);
-		sleep(200); wincontrol_click(1); //Installing process goes here
-		sleep(600); wincontrol_click(1);
-		
-	]]]
-
-end
 
 //
 // Registry File
@@ -132,32 +104,6 @@ game[pc-cd-en-activision]:
 	file[]: crc = 5F98B1F5; size =        45; name = CD\AUTORUN.INF
 	file[]: crc = 2c66231d; size =        58; name = CD\SETUP\SETUP.INI
 
-end
-
-//
-// Installer for Activision Publishing & Twin Pack Ver. Listed Above
-//
-installer[pc-cd-en-activision-install]:
-	name = English CD Installer, Activision
-	imports = install-base
-	installid = pc-cd-en-activision
-	anchorfile = SETUP.EXE
-	anchordepth = 1
-	file[]: crc = 5F98B1F5; size =        45; name = CD\AUTORUN.INF
-	file[]: crc = 1bf8ba0a; size =    316937; name = CD\SETUP\_INST32I.EX_
-    file[]: crc = 5a0674bf; size =      8192; name = CD\SETUP\_ISDEL.EXE
-    file[]: crc = 5c9f380b; size =     11264; name = CD\SETUP\_SETUP.DLL
-    file[]: crc = 1e65e96f; size =    181745; name = CD\SETUP\_SYS1.CAB; exactonly = true
-    file[]: crc = 298bcdb7; size =      7536; name = CD\SETUP\_USER1.CAB; exactonly = true
-    file[]: crc = 212a5783; size =        93; name = CD\SETUP\DATA.TAG; exactonly = true
-    file[]: crc = 70ae59c8; size =  10202026; name = CD\SETUP\DATA1.CAB; exactonly = true
-    file[]: crc = 7aee019c; size =       352; name = CD\SETUP\LANG.DAT; exactonly = true
-    file[]: crc = 4ef67c2f; size =       334; name = CD\SETUP\LAYOUT.BIN; exactonly = true
-    file[]: crc = 6e672cf2; size =       419; name = CD\SETUP\OS.DAT; exactonly = true
-    file[]: crc = a22b1e28; size =     59392; name = CD\SETUP\SETUP.EXE
-    file[]: crc = 2c66231d; size =        58; name = CD\SETUP\SETUP.INI; exactonly = true
-    file[]: crc = 464a668b; size =     57784; name = CD\SETUP\SETUP.INS; exactonly = true
-    file[]: crc = d1b13e0b; size =        47; name = CD\SETUP\SETUP.LID; exactonly = true
 end
 
 end

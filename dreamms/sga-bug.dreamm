@@ -8,9 +8,9 @@ icon = sga-bug.png
 machine = pc
 rootpath = C:\Sega\Bug
 launch = "$(rootpath)\bug!.exe"
-
+audiohw = sb16+gmidi
 winres = 640x480x8
-filter = nonlucas
+filter = sega, action
 
 //
 // filesystem
@@ -157,7 +157,7 @@ game[pc-cd-bug95-en-us]:
 
     file[]: name = CD\CDDA.SOU; cdda = 389/393/317/381/346/351/130/395/352/82
 	
-	locale = en_US
+	locale = en-US
 	osenv = windows 95
 	
 end
@@ -172,7 +172,7 @@ game[pc-cd-bug95-en-eu]:
 	
     file[]: name = CDDA.SOU; cdda = 453/393/380/381/346/351/130/316/177/246
 
-	locale = en_US
+	locale = en-US
 	osenv = windows 95
 	
 end
@@ -247,7 +247,7 @@ game[pc-cd-bug31-en-us]:
     file[]: crc = d9e0ecb4; size =   2320772; name = W99.SND
     file[]:	crc = 2A31AEB6; size = 		 377; name = CD\WIN95\BUG!.CFG
 	
-	locale = en_US
+	locale = en-US
 	osenv= windows 3.11.002
 	
 end
@@ -264,7 +264,7 @@ game[pc-bug95-en-demo]:
     file[]: crc = cfe95bbf; size =   1675618; name = W00.SND
     file[]: crc = 286eed9d; size =    170298; name = W01.SND
 	
-	locale = en_US
+	locale = en-US
 	osenv = windows 95
 	
 end

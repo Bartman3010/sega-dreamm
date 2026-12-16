@@ -9,7 +9,7 @@ machine = pc
 rootpath = C:\Sega\
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
-filter = nonlucas, puzzle
+filter = sega, puzzle
 winres = 640x480x16
 
 //

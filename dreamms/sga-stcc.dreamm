@@ -7,6 +7,7 @@ rootpath = C:\SEGA\TOURING CAR
 launch = "$(rootpath)\stcc.exe"
 osenv = windows 98
 winres = 640x480x8
+filter = sega, racing, netplay, arcade
 
 //
 // filesystem

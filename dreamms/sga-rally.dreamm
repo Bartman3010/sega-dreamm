@@ -8,6 +8,7 @@ launch = "$(rootpath)\rally.exe"
 osenv = windows 95
 audiohw = gmidi
 winres = 1024x768x16
+filter = sega, racing, arcade, netplay
 
 //
 // filesystem
@@ -17,6 +18,7 @@ mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD; optional = true
 
 mount[cdw]: vpath = D:\; srcpath = ram
+
 //
 // initialization script
 //
