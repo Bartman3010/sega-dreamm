@@ -1,7 +1,7 @@
 Supported Games:
 
 | Games          | Platforms  | Region/Version | Compatibility |
-|----------------|:----------:|-------:|
+|----------------|:----------:|-------:|-------:|
 |Baku Baku Animal|Windows 95| US, US Sonic & Garfield Pack, US Demo, JP Demo|Playable|
 |Bug!|Windows 3.1, Windows 95|US, EU|Not Compatible|
 |Bug Too!|Windows 95|US, EU|Playable (With Minor Issues)|
