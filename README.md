@@ -17,7 +17,7 @@ Supported Games:
 |Manx TT Superbike|Windows 95|US, JP Demo|Playable|
 |Panzer Dragoon|Windows 95|US, EU, JP, JP Demo|Playable|
 |Puyo Puyo|Windows 3.1|JP|Playable (With issues)|
-|Puyo Puyo 2|DOS, Windows 95|JP, KR|Playable|
+|Puyo Puyo 2|DOS, Windows 95|JP, KR|(DOS) Not Compatible / (Win95) Playable|
 |Puyo Puyo Sun|Windows 95|JP, KR, Demo, Demo (No Voices)|Playable|
 |SEGA Puzzle Pack|Windows 95|US|Playable|
 |SEGA Rally Championship|Windows 95|US, JP Demo|Not Compatible|
