@@ -5,7 +5,7 @@ Supported Games:
 |Baku Baku Animal|Windows 95| US, US Sonic & Garfield Pack, US Demo, JP Demo|Playable|
 |Bug!|Windows 3.1, Windows 95|US, EU|Not Compatible|
 |Bug Too!|Windows 95|US, EU|Playable (With Minor Issues)|
-|Comix Zone|Windows 3.1, Windows 95|US|Playable|
+|Comix Zone|Windows 3.1, Windows 95|US|Playable (With Minor Issues)|
 |Cyber Troopers - Virtual On|Windows 95|US, JP Demo|Playable (With Major Issues)|
 |Daytona USA| Windows 95|US, US Demo, JP, JP Demo|Playable (With Minor Issues)|
 |Daytona USA Deluxe|Windows 95|US, US Special Edition, Demo CD, US Expert Software, Europe, Taiwan, JP Demo|Playable|
