@@ -8,9 +8,9 @@ Supported Games:
 |Comix Zone|Windows 3.1, Windows 95|US|Playable (With Minor Issues)|
 |Cyber Troopers - Virtual On|Windows 95|US, JP Demo|Playable (With Major Issues)|
 |Daytona USA| Windows 95|US, US Demo, JP, JP Demo|Playable (With Minor Issues)|
-|Daytona USA Deluxe|Windows 95|US, US Special Edition, Demo CD, US Expert Software, Europe, Taiwan, JP Demo|Playable|
+|Daytona USA Deluxe|Windows 95|US, US Special Edition, Demo CD, US Expert Software, Europe, Taiwan, JP Demo|Playable (With Minor Issues)|
 |Ecco the Dolphin|Windows 3.1, Windows 95|US, Packard Bell OEM|Playable|
-|Enemy Zero|Windows 98|US|Playable|
+|Enemy Zero|Windows 98|US|Playable (With Minor Issues)|
 |Garfield Caught in the Act / Garfield in TV Land / Garfield|Windows 3.1, Windows 95|US, US Sonic & Garfield Pack|Playable|
 |Last Bronx|Windows 95|US, EU, JP Demo|Playable|
 |Lose Your Marbles / Lose Your Marbles Enhanced Edition|Windows 95|US, US SEGA Puzzle Pack (Enhanced Edition)|Playable|
