@@ -33,7 +33,7 @@ Supported Games:
 |Sonic's Schoolhouse|Windows 95|US, US REV1, US Demo|Playable (With Major Issues)|
 |The House of the Dead|Windows 95|US, EU, JP|Playable|
 |The Typing of the Dead|Windows 95|US|Not Compatible|
-|Virtua Cop / Virtua Squad|Windows 95|US, US Demo, JP Demo|Playable|
+|Virtua Cop / Virtua Squad|Windows 95|US, US Demo, JP Demo|Playable (With Issues)|
 |Virtua Cop 2 / Virtua Squad 2|Windows 95|US, JP, JP Demo|Not Compatible|
 |Virtua Fighter PC|Windows 95|US|Not Compatible|
 |Virtua Fighter 2|Windows 95|US, US Demo|Playable (With issues)|
