@@ -5,11 +5,14 @@ desc[sga-vf2]:
 
 name = Virtua Fighter 2
 icon = sga-vf2.png
+companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC, SEGA AM2
+releasedate = 1997
+genres = fighting, arcade
+
 machine = pc
 rootpath = C:\Sega\VF2
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 95
-filter = sega, fighting, netplay, arcade
 winres = 640x480x8
 EXENAME = VF2
 
@@ -1040,11 +1043,11 @@ fragment[assets]:
 	
 end
 
-game[pc-cd-en]:
-    name = V1.04E
+game[pc-cd-en = assets]:
+	languages = en
+    version = 1.04E
     anchorfile = TRWOL1.BNW
 	anchordepth = 4
-	imports = assets
     file[]: crc = 2a6c9195; size =    153600; name = AKI_FACE.BIN
     file[]: crc = b3dd9b39; size =     76800; name = AKIFACE8.BIN
     file[]: crc = 86bd4db6; size =      2304; name = ARROW.BIN
@@ -1756,9 +1759,7 @@ end
 //
 // Installer for English CD
 //
-installer[pc-cd-en-install]:
-	name = English CD Installer
-	imports = install-base
+installer[pc-cd-en-install = install-base]:
 	installid = pc-cd-en
 	anchorfile = VF2EUIST.EXE
     file[]: crc = 8a2cc090; size =     24576; name = CD\DSETUP.DLL

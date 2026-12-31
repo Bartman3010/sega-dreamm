@@ -5,6 +5,10 @@ desc[com-puyopuyo]:
 
 name = Puyo Puyo
 icon = com-puyopuyo.png
+companies = Compile, Bothtec
+releasedate = 1996
+genres = puzzle
+
 machine = pc
 rootpath = C:\COMPILE\puyopuyo
 launch = "$(rootpath)\$(EXENAME).exe"
@@ -12,7 +16,6 @@ osenv = windows 3.11.002
 audiohw = gmidi
 winres = 640x480x8
 locale = ja-JP
-filter = sega, puzzle
 
 //
 // filesystem
@@ -21,10 +24,10 @@ mount[]: vpath = C:\; srcpath = $(ifsdeltapath); writable = true
 mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 
 //
-// Puyo Puyo for Windows
+// Japanese, Bothtec
 //
 game[pc-w31-jp]:
-    name = Puyo Puyo for Windows - Bothtec
+	languages = jp
     anchorfile = puyo.exe
 	anchordepth = 1
     file[]: crc = 097ee2ee; size =       438; name = 001.WAV
@@ -357,7 +360,9 @@ game[pc-w31-jp]:
     file[]: crc = 67685310; size =     28868; name = ZOMB.PR3
     file[]: crc = d2865393; size =        48; name = ZOMB2.COL
     file[]: crc = 5f268ce8; size =      8114; name = ZOMB2.PR4
+	
 	EXENAME = puyo
+	
 end
 
 end

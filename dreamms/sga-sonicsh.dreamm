@@ -5,9 +5,12 @@ desc[sga-sonicsh]:
 
 name = Sonic's Schoolhouse
 icon = sga-sonicsh.png
+companies =  Orion Interactive, BAP Interactive, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1996
+genres = kids, puzzle
+
 machine = pc
 osenv = windows 95
-filter = sega, sonic, puzzle, kids
 rootpath = C:\Sega\Sonicsh
 launch = "$(rootpath)\$(EXEPATH).exe"
 audiohw = gmidi
@@ -2906,9 +2909,9 @@ end
 //
 // Sonic's Schoolhouse V1.0 Release
 //
-game[pc-en-v1.0]:
-    name = English V1.0
-	imports = assets
+game[pc-en-v1.0 = assets]:
+	languages = en
+	version = 1.0
     anchorfile = sonic.exe
 	anchordepth = 1
     file[]: crc = c2b980f2; size =    241152; name = SONIC.EXE
@@ -2918,9 +2921,9 @@ end
 //
 // Sonic's Schoolhouse V1.1 Expert Software Release
 //
-game[pc-en-v1.1]:
-    name = English V1.1 Expert Software
-	imports = assets
+game[pc-en-v1.1 = assets]:
+	languages = en
+	version = 1.1
     anchorfile = sonic.exe
 	anchordepth = 1
     file[]: crc = 82189a40; size =    242176; name = SONIC.EXE
@@ -2931,7 +2934,8 @@ end
 // Sonic's Schoolhouse Prototype 05/16/1996 -- Source [Hidden Palace]
 ///
 game[pc-en-e3-05161996]:
-	name = English Prototype May 16 1996
+	languages = en
+	version = Prototype May 16 1996
     anchorfile = ANSWHUNT.exe
 	anchordepth = 1
     file[]: crc = be3238f8; size =    195584; name = ANSWHUNT.EXE
@@ -5528,8 +5532,8 @@ end
 //
 //Win 95 Demo
 //
-game[pc-en-demo95]:
-	name = English Demo Win95
+demo[pc-en-demo95]:
+	languages = en
     anchorfile = ANSWHUNT.TTF
 	anchordepth = 1
     file[]: crc = e05583ca; size =      2103; name = DeIsL1.isu
@@ -5550,14 +5554,13 @@ game[pc-en-demo95]:
     file[]: crc = 9c745e4e; size =      5463; name = MIDI\REPORT.HMI
 
 	EXEPATH = SONIC
+	
 end
 
 //
 //Installer for Win95 Demo Above
 //
-installer[pc-en-demo95-install]:
-	name = English Demo Win95 Installer
-	imports = install-base95
+installer[pc-en-demo95-install = install-base95]:
 	installid = pc-en-demo95
 	anchorfile = SETUP32.EXE
 	

@@ -3,14 +3,19 @@
 //
 desc[sga-dusadx]:
 
-name = Daytona USA Deluxe / Daytona USA Evolution
+name = Daytona USA $(NAME)
+NAME = Deluxe
 icon = sga-dusadx.png
+companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC
+releasedate = 1997
+genres = racing, arcade
+
 machine = pc
 rootpath = C:\Sega\DAYTONA_DLX
 launch = "$(rootpath)\game\$(EXENAME).exe"
 osenv = windows 95
-filter = sega, racing, arcade, netplay
 winres = 640x480x16
+
 EXENAME = DAYTONA USA Deluxe
 CDID = DAYTONA_DLX
 
@@ -5464,9 +5469,10 @@ end
 //
 // English CD US
 //
-game[pc-cd-en]:
-	name = English CD V1.08E
-	imports = common, registry-retail
+game[pc-cd-en = common, registry-retail]:
+	NAME = Deluxe
+	languages = en 
+	version = 1.08E CD
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 43d77086; size =       484; name = DAYTONA USA Deluxe.cnt
@@ -5478,9 +5484,10 @@ end
 //
 // French CD US
 //
-game[pc-cd-fr]:
-	name = French CD V1.08E
-	imports = common, registry-retail
+game[pc-cd-fr = common, registry-retail]:
+	NAME = Deluxe
+	languages = fr 
+	version = 1.08E CD
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 1522abbe; size =       545; name = DAYTONA USA Deluxe.cnt
@@ -5493,9 +5500,10 @@ end
 //
 // German CD US
 //
-game[pc-cd-ge]:
-	name = German CD V1.08E
-	imports = common, registry-retail
+game[pc-cd-de = common, registry-retail]:
+	NAME = Deluxe
+	languages = de 
+	version = 1.08E CD
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 8298fc14; size =       497; name = DAYTONA USA Deluxe.cnt
@@ -5508,9 +5516,10 @@ end
 //
 // Spanish CD US
 //
-game[pc-cd-sp]:
-	name = Spanish CD V1.08E
-	imports = common, registry-retail
+game[pc-cd-es = common, registry-retail]:
+	NAME = Deluxe
+	languages = es 
+	version = 1.08E CD
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 56ef693a; size =       608; name = DAYTONA USA Deluxe.cnt
@@ -5523,9 +5532,10 @@ end
 //
 // English CD US Special
 //
-demo[pc-cd-en-special]:
-	name = English CD Special Edition V1.14Demo
-	imports = special, registry-special
+demo[pc-cd-en-special = special, registry-special]:
+	NAME = Deluxe
+	languages = en 
+	version = 1.14 Special Edition
 	anchorfile = DAYTONA USA Deluxe SE.exe
 	anchordepth = 1
     file[]: crc = 43d77086; size =       484; name = DAYTONA USA Deluxe.cnt
@@ -5539,9 +5549,10 @@ end
 //
 // French CD US Special
 //
-demo[pc-cd-fr-special]:
-	name = French CD Special Edition V1.14Demo
-	imports = special, registry-special
+demo[pc-cd-fr-special = special, registry-special]:
+	NAME = Deluxe
+	languages = fr 
+	version = 1.14 Special Edition
 	anchorfile = DAYTONA USA Deluxe SE.exe
 	anchordepth = 1
     file[]: crc = 1522abbe; size =       545; name = DAYTONA USA Deluxe.cnt
@@ -5557,9 +5568,10 @@ end
 //
 // German CD US Special
 //
-demo[pc-cd-ge-special]:
-	name = German CD Special Edition V1.14Demo
-	imports = special, registry-special
+demo[pc-cd-de-special = special, registry-special]:
+	NAME = Deluxe
+	languages = de
+	version = 1.14 Special Edition
 	anchorfile = DAYTONA USA Deluxe SE.exe
 	anchordepth = 1
     file[]: crc = 8298fc14; size =       497; name = DAYTONA USA Deluxe.cnt
@@ -5576,9 +5588,10 @@ end
 //
 // Spanish CD US Special
 //
-demo[pc-cd-sp-special]:
-	name = Spanish CD Special Edition V1.14Demo
-	imports = special, registry-special
+demo[pc-cd-es-special = special, registry-special]:
+	NAME = Deluxe
+	languages = es 
+	version = 1.14 Special Edition
 	anchorfile = DAYTONA USA Deluxe SE.exe
 	anchordepth = 1
     file[]: crc = 56ef693a; size =       608; name = DAYTONA USA Deluxe.cnt
@@ -5592,9 +5605,10 @@ demo[pc-cd-sp-special]:
 end
 
 
-demo[pc-cd-en-demo]:
-	name = English Sample CD
-	imports = sample, registry-sample
+demo[pc-cd-en-demo = sample, registry-sample]:
+	NAME = Deluxe
+	languages = en 
+	version = Sample CD
 	anchorfile = DAYTONA USA Deluxe Demo CD.exe
 	anchordepth = 1
     file[]: crc = 43d77086; size =       484; name = DAYTONA USA Deluxe.cnt
@@ -5605,9 +5619,10 @@ demo[pc-cd-en-demo]:
 	
 end
 
-demo[pc-cd-fr-demo]:
-	name = French Sample CD
-	imports = sample, registry-sample
+demo[pc-cd-fr-demo = sample, registry-sample]:
+	NAME = Deluxe
+	languages = fr 
+	version = Sample CD
 	anchorfile = DAYTONA USA Deluxe Demo CD.exe
 	anchordepth = 1
     file[]: crc = 1522abbe; size =       545; name = DAYTONA USA Deluxe.cnt
@@ -5619,9 +5634,10 @@ demo[pc-cd-fr-demo]:
 	
 end
 
-demo[pc-cd-ge-demo]:
-	name = German Sample CD
-	imports = sample, registry-sample
+demo[pc-cd-de-demo = sample, registry-sample]:
+	NAME = Deluxe
+	languages = de
+	version = Sample CD
 	anchorfile = DAYTONA USA Deluxe Demo CD.exe
 	anchordepth = 1
     file[]: crc = 8298fc14; size =       497; name = DAYTONA USA Deluxe.cnt
@@ -5633,9 +5649,10 @@ demo[pc-cd-ge-demo]:
 	
 end
 
-demo[pc-cd-sp-demo]:
-	name = Spanish Sample CD
-	imports = sample, registry-sample
+demo[pc-cd-es-demo = sample, registry-sample]:
+	NAME = Deluxe
+	languages = es
+	version = Sample CD
 	anchorfile = DAYTONA USA Deluxe Demo CD.exe
 	anchordepth = 1
     file[]: crc = 56ef693a; size =       608; name = DAYTONA USA Deluxe.cnt
@@ -5647,9 +5664,10 @@ demo[pc-cd-sp-demo]:
 	
 end
 
-demo[pc-cd-jp-demo]:
-	name = Japanese Demo
-    imports = registry-sample
+demo[pc-cd-jp-demo = registry-sample]:
+	NAME = Evolution
+	languages = jp
+	version = WWW Demo
 	anchorfile = DAYTONA USA Evolution Demo WWW.exe
 	anchordepth = 1
     file[]: crc = 42edbcf8; size =   1082880; name = DAYTONA USA Evolution Demo WWW.exe
@@ -6350,7 +6368,7 @@ end
 
 addon[pc-d3d]:
 	name = Direct 3D Upgrader V1.20E
-	upgradeids = pc-cd-en, pc-cd-fr, pc-cd-ge, pc-cd-sp
+	upgradeids = pc-cd-en, pc-cd-fr, pc-cd-de, pc-cd-es
 	anchorfile = DAYTONA USA Deluxe.exe
     file[]: crc = 317dc56e; size =   1096704; name = game\DAYTONA USA Deluxe.exe
     file[]: crc = 1f7fbbec; size =     94720; name = game\DPCTRL.dll

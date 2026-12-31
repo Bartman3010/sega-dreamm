@@ -5,12 +5,16 @@ desc[sga-bakubaku]:
 
 name = Baku Baku Animal
 icon = sga-bakubaku.png
+companies = SEGA AM3, SEGA PC, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1996
+genres = puzzle
+
 machine = pc
 rootpath = C:\Sega\BAKUBAKU
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 95
 winres = 640x480x8
-filter = sega, netplay, puzzle
+
 EXENAME = Baku
 CDID = Baku
 
@@ -58,6 +62,7 @@ config[sound]:
     title = Sound Configuration
     option[mt32]:    name = $(MT32_NAME);    audiohw = mt32
     option[gmidi]:   name = $(GMIDI_NAME);   audiohw = gmidi; priority = 1
+	
 end
 
 
@@ -180,9 +185,9 @@ end
 //
 // Baku Baku Animal US CD English
 //
-game[pc-cd-en]:
-    name = English CD
-	imports = common
+game[pc-cd-en = common]:
+	languages = en
+    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 00000000; size =         0; name = BAKU.CNT
     file[]: crc = b9ef783a; size =     92437; name = BAKU.HLP //English
@@ -199,9 +204,9 @@ end
 //
 // Baku Baku Animal US CD French
 //
-game[pc-cd-fr]:
-    name = French CD
-	imports = common
+game[pc-cd-fr = common]:
+	languages = fr
+    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 40944b57; size =       427; name = BAKU.CNT
     file[]: crc = e7226bb1; size =     97106; name = BAKU.HLP //French
@@ -217,9 +222,9 @@ end
 //
 // Baku Baku Animal US CD German
 //
-game[pc-cd-ge]:
-    name = German CD
-	imports = common
+game[pc-cd-ge = common]:
+	languages = ge
+    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = d909f6df; size =       398; name = BAKU.CNT
     file[]: crc = 2e459206; size =     96265; name = BAKU.HLP //German
@@ -235,9 +240,9 @@ end
 //
 // Baku Baku Animal US CD Japanese
 //
-game[pc-cd-jp]:
-    name = Japanese CD
-	imports = common
+game[pc-cd-jp = common]:
+	languages = jp
+    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 00000000; size =         0; name = BAKU.CNT
     file[]: crc = 4c704292; size =    147279; name = BAKU.HLP //Japanese
@@ -254,9 +259,9 @@ end
 //
 // Baku Baku Animal US CD Spanish
 //
-game[pc-cd-sp]:
-    name = Spanish CD
-	imports = common
+game[pc-cd-sp = common]:
+	languages = sp
+    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 62ddd4d3; size =       477; name = BAKU.CNT
     file[]: crc = b4c59046; size =     97128; name = BAKU.HLP //Spanish
@@ -273,7 +278,7 @@ end
 //Baku Baku Animal English Demo (SEGA PC)
 //
 demo[pc-en]:
-	name = English Demo
+	languages = en
 	anchorfile = MESSAGE.TXT
     file[]: crc = 20f8815c; size =    196608; name = BAKU.EXE
     file[]: crc = 14fbd94e; size =     92879; name = BAKU.HLP
@@ -351,7 +356,7 @@ end
 //Baku Baku Animal Japanese Demo (SEGA PC)
 //
 demo[pc-ja]:
-	name = Japanese Demo
+	languages = jp
 	anchorfile = MESSAGE.TXT
     locale = ja-JP
     file[]: crc = 19bb1a7d; size =    196608; name = BAKU.EXE

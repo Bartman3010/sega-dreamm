@@ -3,13 +3,17 @@
 //
 desc[sga-vcop]:
 
-name = Virtua Cop / Virtua Squad
+name = $(NAME)
+NAME = Virtua Cop/Virtua Squad
 icon = sga-vcop.png
+companies = SEGA AM2, SEGA AM4, SEGA PC, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1996
+genres = arcade
+
 machine = pc
 rootpath = C:\Sega\VCOP
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 95
-filter = sega, arcade, netplay
 winres = 640x480x16
 EXENAME = VCOP
 CDID = VCOP
@@ -325,9 +329,10 @@ fragment[common]:
 
 end
 
-game[pc-cd-en]:
-	name = English CD US
-	imports = common
+game[pc-cd-en = common]:
+	NAME = Virtua Squad
+	languages = en
+	version = CD
 	anchorfile = PPJDD.EXE
 	anchordepth = 2
     file[]: crc = eb9fc5ff; size =       751; name = VCOP.CNT
@@ -495,9 +500,10 @@ game[pc-cd-en]:
 	
 end
 
-game[pc-cd-en-nv]:
-	name = English CD US Nvidia NV
-	imports = common
+game[pc-cd-en-nv = common]:
+	NAME = Virtua Squad
+	languages = en 
+	version = CD US Nvidia NV
 	anchorfile = VCOP.EXE
 	anchordepth = 2
     file[]: crc = 1a75ee97; size =       704; name = VC.CNT
@@ -625,8 +631,10 @@ game[pc-cd-en-nv]:
 	
 end
 
-game[pc-cd-en-eur]:
-	name = English CD EUR
+game[pc-cd-en-eur = common]:
+	NAME = Virtua Squad
+	languages = en
+	version = CD EUR
 	anchorfile = VCOP.EXE
     file[]: crc = c618dd23; size =     21696; name = A-B01-5.WAV
     file[]: crc = f1db8140; size =     32718; name = A-B01-B.WAV
@@ -858,7 +866,8 @@ game[pc-cd-en-eur]:
 end
 
 demo[pc-en]:
-	name = English Demo
+	NAME = Virtua Squad
+	languages = en
 	anchorfile = PPJDD.EXE
 	anchordepth = 2
     file[]: crc = c618dd23; size =     21696; name = A-B01-5.WAV
@@ -1049,7 +1058,9 @@ demo[pc-en]:
 end
 
 demo[pc-jp]:
-	name = Japanese Demo
+	NAME = Virtua Cop
+	languages = jp
+	version = CD EUR
     imports = pc-en
 	anchorfile = PPJDD.EXE
 	anchordepth = 2

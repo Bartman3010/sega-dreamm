@@ -1,16 +1,20 @@
 //
-// Bug Too! launch template
+// Bug Too!
 //
 desc[sga-bugtoo]:
 
 name = Bug Too!
 icon = sga-bugtoo.png
+companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., Realtime Associates, Beam Software, SegaSoft
+releasedate = 1997
+genres = action
+
 machine = pc
 rootpath = C:\Sega\BugToo!
 launch = $(rootpath)\$(EXENAME).EXE
 osenv = windows 95
 audiohw = gmidi
-filter = sega, action
+
 CDID = BUGTOO
 EXENAME = BUGTOO!
 MOVIES = hex:1
@@ -153,9 +157,8 @@ end
 //
 // Bug Too! (Europe)
 //
-game[pc-en-cd-eu]:
+game[pc-en-cd-eu = common]:
     name = English EU
-	imports = common
     anchorfile = ANCNTSEL.BFF
 	anchordepth = 1
     file[]: crc = 2d0056f4; size =    628736; name = BUGTOO!.EXE
@@ -172,9 +175,8 @@ end
 //
 // Bug Too! (USA)
 //
-game[pc-en-cd-us]:
+game[pc-en-cd-us = common]:
     name = English US
-	imports = common
     anchorfile = ANCNTSEL.BFF
 	anchordepth = 1
     file[]: crc = EEC5A580; size =    629760; name = BUGTOO!.EXE

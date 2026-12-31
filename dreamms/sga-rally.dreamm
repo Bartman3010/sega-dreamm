@@ -2,13 +2,15 @@ desc[sga-rally]:
 
 name = Sega Rally Championship
 icon = sga-rally.png
+companies = SEGA AM3, SEGA AM4, SEGA CS3, SEGACS, SEGA PC
+releasedate = 1997
+genres = racing, arcade
+
 machine = pc
 rootpath = C:\SEGA\SRALLY
 launch = "$(rootpath)\rally.exe"
 osenv = windows 95
-audiohw = gmidi
-winres = 1024x768x16
-filter = sega, racing, arcade, netplay
+winres = 640x480x16
 
 //
 // filesystem
@@ -50,7 +52,8 @@ end
 // English CD
 //
 game[pc-en-cd-us]:
-    name = US English CD
+    languages = en
+	version = CD
     anchorfile = rally.exe
 	anchordepth = 2
     file[]: crc = c4afd817; size =    391168; name = ADCORSE.MAD
@@ -1213,8 +1216,9 @@ end
 //
 // Japan CD
 //
-game[pc-cd-jp]:
-    name = Japan CD
+game[pc-cd-jp = pc-en-cd-us]:
+    languages = jp
+	version = CD
     imports = pc-en-cd-us
     anchorfile = RALLY.EXE
 	anchordepth = 2
@@ -1240,8 +1244,8 @@ end
 //
 // Japan Demo
 //
-game[pc-jp]:
-    name = Japan Demo
+demo[pc-jp]:
+    languages = jp
     anchorfile = RALLY.EXE
 	anchordepth = 2
     locale = ja-JP

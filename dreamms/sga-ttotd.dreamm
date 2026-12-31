@@ -5,13 +5,16 @@ desc[sga-ttotd]:
 
 name = The Typing of the Dead
 icon = sga-ttotd.png
+companies = Sega Software R&D Dept., Smilebit, SEGA PC, Empire Interactive, SEGA Enterprises Ltd., SEGA Entertainment Inc., H.I.C.
+releasedate = 2000
+genres = action, arcade
+
 machine = pc
 rootpath = C:\Sega\TTOTD
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x32
 EXENAME = Todus
-filter = sega, action, arcade, netplay
 
 //
 // filesystem
@@ -21,10 +24,10 @@ mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD
 
 //
-// dummy game description;
+// The Typing of the Dead US CD
 //
 game[pc-en-cd-us]:
-    name = English US
+	languages = en
     anchorfile = Todus.exe
     file[]: crc = ccc13467; size =   2035712; name = Todus.exe
     file[]: crc = 253f87f2; size =     33356; name = cam\cp_demo.bin

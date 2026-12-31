@@ -5,8 +5,11 @@ desc[sga-sonicss]:
 
 name = Sonic the Hedgehog The Screen Saver
 icon = sga-sonicss.png
+companies = Sonic Team, SEGA PC
+releasedate = 1996
+genres = multimedia
+
 machine = pc
-filter = sega, sonic, multimedia
 rootpath = C:\Sega\SonicSS
 launch = "$(rootpath)\SONICSS.SCR"
 osenv = windows 95
@@ -96,9 +99,8 @@ end
 //
 // Screen Saver Scraper
 //
-game[pc-en]:
-    name = English
-	imports = icon
+game[pc-en = icon]:
+    languages = en
     anchorfile = SCRNSVR.EXE
 	anchordepth = 1
 	
@@ -521,8 +523,8 @@ game[pc-en]:
 
 end
 
-game[pc-jp-demo]:
-	name = Japanese Demo
+demo[pc-jp-demo]:
+	languages = jp
 	anchorfile = SCRNSVR.EXE
 	anchordepth = 1
     file[]:									  name = READMEE.TXT

@@ -5,12 +5,15 @@ desc[sga-swirl]:
 
 name = SEGA Swirl
 icon = sga-swirl.png
+companies = SEGA of America Dreamcast Inc., Tremor Entertainment, CodeFire
+releasedate = 1999
+genres = puzzle
+
 machine = pc
 rootpath = C:\Sega\Swirl
 launch = "$(rootpath)\swirl.exe"
 osenv = windows 95
 winres = 640x480x16
-filter = sega, puzzle
 
 //
 // filesystem
@@ -46,9 +49,9 @@ end
 //
 // World V1.02
 //
-game[pc-wd-1.02]:
-    name = World V1.02
-	imports = common
+game[pc-wd-1.02 = common]:
+	languages = en
+    version = World 1.02
     anchorfile = swirl.exe
     file[]: crc = e6e34d42; size =   1976320; name = SWIRL.EXE
     file[]: crc = 4651429d; size =    117214; name = EXIT.WAV
@@ -60,9 +63,9 @@ end
 //
 // World V1.05
 //
-game[pc-wd-1.05]:
-    name = World V1.05
-	imports = common
+game[pc-wd-1.05 = common]:
+	languages = en
+    version = World 1.05
     anchorfile = swirl.exe
     file[]: crc = ce771aaa; size =   2050560; name = SWIRL.EXE
     file[]: crc = cdbf8b1c; size =    117214; name = EXIT.WAV
@@ -75,9 +78,9 @@ end
 //
 // World V1.06
 //
-game[pc-wd-1.06]:
-    name = World V1.06
-	imports = common
+game[pc-wd-1.06 = common]:
+	languages = en
+    version = World 1.06
     anchorfile = swirl.exe
     file[]: crc = 66e34b28; size =   2167296; name = SWIRL.EXE
     file[]: crc = cdbf8b1c; size =    117214; name = EXIT.WAV
@@ -90,9 +93,9 @@ end
 //
 // World V1.07
 //
-game[pc-wd-1.07]:
-    name = World V1.07
-	imports = common
+game[pc-wd-1.07 = common]:
+	languages = en
+    version = World 1.07
     anchorfile = swirl.exe
     file[]: crc = ed32be22; size =   1866752; name = swirl.exe
     file[]: crc = cdbf8b1c; size =    117214; name = EXIT.WAV

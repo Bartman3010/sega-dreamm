@@ -5,12 +5,16 @@ desc[sga-thotd]:
 
 name = The House of the Dead
 icon = sga-thotd.png
+companies = Tantalus Interactive, SEGA AM1, SEGA AM4, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1998
+genres = arcade
+
 machine = pc
 rootpath = C:\Sega\THOTD
 launch = "$$(rootpath)\\$$(EXENAME).exe" $$(CMDLINE_GFX) $$(CMDLINE_CD)
 osenv = windows 98
 winres = 640x480x16
-filter = sega, arcade, action
+
 EXENAME = THOTD
 CDID = Hotd
 REGLANGUAGE = ENGLISH
@@ -314,9 +318,9 @@ end
 //
 // The House of the Dead US CD
 //
-game[pc-cd-en]:
-    name = English, Japanese US CD
-	imports =  common
+game[pc-cd-en = common]:
+	languages = en, jp 
+	version = CD
     anchorfile = THOTD.exe
 	REGBLOOD = RED
 	REGLANGUAGE = ENGLISH
@@ -340,9 +344,9 @@ end
 //
 // The House of the Dead JP CD
 //
-game[pc-cd-jp]:
-	name = English, Japanese JP CD
-	imports = common
+game[pc-cd-jp = common]:
+	languages = en, jp 
+	version = JP CD
 	anchorfile = THOTD.exe
 	REGBLOOD = GREEN
 	REGLANGUAGE = JAPANESE
@@ -369,9 +373,9 @@ end
 //
 // The House of the Dead EU CD-ROM
 //
-game[pc-cd-eu]:
-	name = English, Japanese EU CD
-	imports = common
+game[pc-cd-eu = common]:
+	languages = en, jp 
+	version = EU CD
 	anchorfile = THOTD.exe
 	REGBLOOD = RED
 	REGLANGUAGE = ENGLISH
@@ -401,6 +405,8 @@ addon[d3d]:
 	name = Direct3D Update
 	upgradeids = [[[,
 		pc-cd-en
+		pc-cd-eu
+		pc-cd-jp
 	]]]
 	anchorfile = THOTD.EXE
 	file[]: crc = C9A505B8; size = 8855552; name = THOTD.exe
@@ -414,6 +420,8 @@ upgrader[pc-d3d-upgrader]:
 	name = Direct3D Updater
 	upgradeids = [[[,
 		pc-cd-en
+		pc-cd-eu
+		pc-cd-jp
 	]]]
 	anchorfile = RP_THOTD.exe
 	EXENAME = RP_THOTD

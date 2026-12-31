@@ -3,13 +3,17 @@
 //
 desc[sga-vcop2]:
 
-name = Virtua Cop 2 / Virtua Squad 2
+name = $(NAME)
+NAME = Virtua Cop 2 / Virtua Squad 2
 icon = sga-vcop2.png
+companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA AM2, SEGA PC
+releasedate = 1997
+genres = arcade
+
 machine = pc
 rootpath = C:\Sega\VCOP2
 launch = "$(rootpath)\PROJECT\$(EXENAME).exe"
 osenv = windows 95
-filter = sega, arcade, netplay
 winres = 640x480x16
 EXENAME = PPJ2DD
 CDID = VCOP2
@@ -171,7 +175,9 @@ end
 // English US CD
 //
 game[pc-cd-en]:
-	name = English CD
+	NAME = Virtua Squad
+	languages = en
+	version = CD
 	imports = common
 	anchorfile = PPJ2DD.EXE
 	anchordepth = 2
@@ -194,7 +200,9 @@ end
 // Japanese CD
 //
 game[pc-cd-jp]:
-	name = Japanese CD
+	NAME = Virtua Cop
+	languages = jp
+	version = CD
 	imports = common
 	anchorfile = PPJ2DD.EXE
 	anchordepth = 2
@@ -216,7 +224,8 @@ game[pc-cd-jp]:
 end
 
 demo[pc-en]:
-	name = English Demo
+	NAME = Virtua Squad
+	languages = en
 	anchorfile = PPJ2DDUD.EXE
 	anchordepth = 2
     file[]: crc = bc360ef7; size =       908; name = README.TXT
@@ -273,7 +282,8 @@ demo[pc-en]:
 end
 
 demo[jp-en]:
-	name = Japanese Demo
+	NAME = Virtua Cop
+	languages = jp, en
 	anchorfile = PPJ2DDJD.EXE
 	anchordepth = 2
     locale = ja-JP

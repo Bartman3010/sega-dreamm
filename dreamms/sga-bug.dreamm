@@ -5,12 +5,16 @@ desc[sga-bug]:
 
 name = Bug!
 icon = sga-bug.png
+companies = Realtime Associates, Beam Software, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1996
+genres = action
+
 machine = pc
 rootpath = C:\Sega\Bug
 launch = "$(rootpath)\bug!.exe"
 audiohw = sb16+gmidi
 winres = 640x480x8
-filter = sega, action
+
 
 //
 // filesystem
@@ -146,9 +150,9 @@ fragment[bug95common]:
 end
 
 
-game[pc-cd-bug95-en-us]:
-	name = for Windows 95 US English
-	imports = common, bug95common
+game[pc-cd-bug95-en-us = common, bug95common]:
+	languages = en
+	version = Windows 95
 	anchorfile = Bug!.exe
 	anchordepth = 1
     file[]: crc = c6e39ab9; size =    524288; name = BUG!.EXE
@@ -162,9 +166,9 @@ game[pc-cd-bug95-en-us]:
 	
 end
 
-game[pc-cd-bug95-en-eu]:
-	name = for Windows 95 EU English
-	imports = common, bug95common
+game[pc-cd-bug95-en-eu = common, bug95common]:
+	languages = en
+	version = EU Windows 95
 	anchorfile = Bug!.exe
 	anchordepth = 1
     file[]: crc = 5ae4aae0; size =    537088; name = BUG!.EXE
@@ -177,9 +181,9 @@ game[pc-cd-bug95-en-eu]:
 	
 end
 
-game[pc-cd-bug95-fr-eu]:
-	name = for Windows 95 EU French
-	imports = common, bug95common
+game[pc-cd-bug95-fr-eu = common, bug95common]:
+	languages = fr
+	version = EU Windows 95
 	anchorfile = Bug!.exe
 	anchordepth = 1
     file[]: crc = 5ae4aae0; size =    537088; name = BUG!.EXE
@@ -192,9 +196,9 @@ game[pc-cd-bug95-fr-eu]:
 	
 end
 
-game[pc-cd-bug95-ge-eu]:
-	name = for Windows 95 EU German
-	imports = common, bug95common
+game[pc-cd-bug95-de-eu = common, bug95common]:
+	languages = de
+	version = EU Windows 95
 	anchorfile = Bug!.exe
 	anchordepth = 1
     file[]: crc = 5ae4aae0; size =    537088; name = BUG!.EXE
@@ -207,9 +211,9 @@ game[pc-cd-bug95-ge-eu]:
 	
 end
 
-game[pc-cd-bug95-sp-eu]:
-	name = for Windows 95 EU Spanish
-	imports = common, bug95common
+game[pc-cd-bug95-es-eu = common, bug95common]:
+	languages = es
+	version = EU Windows 95
 	anchorfile = Bug!.exe
 	anchordepth = 1
     file[]: crc = 5ae4aae0; size =    537088; name = BUG!.EXE
@@ -222,9 +226,9 @@ game[pc-cd-bug95-sp-eu]:
 	
 end
 
-game[pc-cd-bug31-en-us]:
-	name = for Windows 3.1 US English
-	imports = common
+game[pc-cd-bug31-en-us = common]:
+	languages = en
+	version = Windows 3.1
 	anchorfile = bug!.exe
 	anchordepth = 1
 	file[]: crc = b7405bae; size =    513536; name = BUG!.EXE
@@ -252,8 +256,9 @@ game[pc-cd-bug31-en-us]:
 	
 end
 
-game[pc-bug95-en-demo]:
-	name = for Windows 95 English Demo
+demo[pc-bug95-en-demo]:
+	languages = en
+	version = Windows 95
 	anchorfile = bug!.inf
     file[]: crc = 82c267f1; size =       385; name = BUG!.CFG
     file[]: crc = 09c6bb81; size =    525312; name = BUG!.EXE

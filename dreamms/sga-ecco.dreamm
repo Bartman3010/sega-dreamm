@@ -5,13 +5,17 @@ desc[sga-ecco]:
 
 name = Ecco the Dolphin
 icon = sga-ecco.png
+companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC, Novotrade
+releasedate = 1995-11
+genres = action
+
 machine = pc
 rootpath = C:\Sega\ECCO
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 98
-filter = sega, action
-EXENAME = ECCOWIN
 mips = $(MIPS_486DX_33)
+
+EXENAME = ECCOWIN
 
 //
 // filesystem
@@ -260,9 +264,9 @@ fragment[common]:
     file[]: crc = a2310f6b; size =    348647; name = CD\DATA\ZSOLT.S
 end
 
-game[pc-en-cd-us-w31]:
-    name = English CD US Ver. 1.1 Win 3.1
-	imports = common
+game[pc-en-cd-us-w31 = common]:
+	languages = en
+    version = 1.1, Windows 3.1 CD
     anchorfile = ECCOWIN.EXE
 	anchordepth = 1
     file[]: crc = 962ec2f6; size =    744704; name = ECCOWIN.EXE
@@ -280,9 +284,9 @@ end
 //
 // Ecco the Dolphin CD US English
 //
-game[pc-en-cd-us]:
-    name = English CD US Ver. 1.1
-	imports = common
+game[pc-en-cd-us = common]:
+	languages = en
+    version = 1.1, Windows 9x CD
     anchorfile = ECCOWIN.DAT
 	anchordepth = 1
     file[]: crc = e8a056bf; size =    860672; name = ECCOWIN.EXE
@@ -301,9 +305,9 @@ end
 //
 // Ecco the Dolphin CD US English Tuneland Packard Bell Bundle 
 //
-game[pc-en-cd-us-packard]:
-    name = English CD US Ver. 1.1 + Tuneland Packard Bell Bundle
-	imports = common
+game[pc-en-cd-us-packard = common]:
+	languages = en
+    version = 1.1, Windows 9x Packard Bell OEM CD
     anchorfile = ECCOWIN.DAT
 	anchordepth = 1
     file[]: crc = F91D15C4; size =    864256; name = ECCOWIN.EXE

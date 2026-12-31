@@ -5,12 +5,16 @@ desc[sga-bronx]:
 
 name = Last Bronx
 icon = sga-bronx.png
+companies = SEGA AM3, SEGA PC, H.I.C., SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1998
+genres = fighting
+
 machine = pc
 rootpath = C:\Sega\Last_Bronx
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x16
-filter = sega, netplay, fighting
+
 EXENAME = LB
 CDID = LB
 
@@ -442,9 +446,9 @@ end
 //
 //Last Bronx English CD US
 //
-game[pc-cd-en-us]:
-    name = English US CD V1.0.0.0
-	imports = common, exe-us
+game[pc-cd-en-us = common, exe-us]:
+	languages = en
+    version = US CD V1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -459,9 +463,9 @@ end
 //
 //Last Bronx French CD US
 //
-game[pc-cd-fr-us]:
-    name = French US CD V1.0.0.0
-	imports = common, exe-us
+game[pc-cd-fr-us = common, exe-us]:
+	languages = fr
+    version = US CD V1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -476,9 +480,9 @@ end
 //
 //Last Bronx German CD US
 //
-game[pc-cd-ge-us]:
-    name = German US CD V1.0.0.0
-	imports = common, exe-us
+game[pc-cd-de-us = common, exe-us]:
+	languages = de
+    version = US CD V1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -494,9 +498,9 @@ end
 // Last Bronx Spanish CD US
 //
 //Last Bronx CD US Spanish
-game[pc-cd-sp-us]:
-    name = Spanish US CD V1.0.0.0
-	imports = common, exe-us
+game[pc-cd-es-us = common, exe-us]:
+	languages = es
+    version = US CD V1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -511,9 +515,9 @@ end
 //
 // Last Bronx English CD EU
 //
-game[pc-cd-en-eu]:
-    name = English EU CD V1.0.0.0
-	imports = common, exe-eu
+game[pc-cd-en-eu = common, exe-eu]:
+	languages = en
+    version = EU CD V1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 	
@@ -527,9 +531,9 @@ end
 //
 // Last Bronx French CD EU
 //
-game[pc-cd-fr-eu]:
-    name = French EU CD V1.0.0.0
-	imports = common, exe-eu
+game[pc-cd-fr-eu = common, exe-eu]:
+	languages = fr
+    version = EU CD V1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 	
@@ -544,9 +548,9 @@ end
 //
 // Last Bronx German CD EU
 //
-game[pc-cd-ge-eu]:
-    name = German EU CD V1.0.0.0
-	imports = common, exe-eu
+game[pc-cd-de-eu = common, exe-eu]:
+	languages = de
+    version = EU CD V1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 	
@@ -561,9 +565,8 @@ end
 //
 // Last Bronx Spanish CD EU
 //
-game[pc-cd-sp-eu]:
+game[pc-cd-es-eu = common, exe-eu]:
     name = Spanish EU CD V1.0.0.0
-	imports = common, exe-eu
     anchorfile = LB.exe
 	anchordepth = 1
 	

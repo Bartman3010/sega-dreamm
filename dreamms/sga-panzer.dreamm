@@ -5,12 +5,16 @@ desc[sga-panzer]:
 
 name = Panzer Dragoon
 icon = sga-panzer.png
+companies = SEGA CS1, SEGA PC
+releasedate = 1997
+genres = action
+
 machine = pc
 rootpath = C:\Program Files\DREAMM\Panzer Dragoon
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x8
-filter = sega, action
+
 EXENAME = PANZERDG
 CDID = PDEU1121
 
@@ -254,11 +258,10 @@ fragment[common]:
 end
 
 //
-// English CD
+// Panzer Dragoon US CD (English)
 //
-game[pc-cd-en]:
-    name = English CD
-	imports = common
+game[pc-cd-en = common]:
+    languages = en
     anchorfile = PANZERDG.exe
 	anchordepth = 1
     file[]: crc = 8597969c; size =       547; name = PANZ.CNT
@@ -267,9 +270,11 @@ game[pc-cd-en]:
 	
 end
 
-game[pc-cd-fr]:
-    name = English (French) CD
-	imports = common
+//
+// Panzer Dragoon US CD (French)
+//
+game[pc-cd-fr = common]:
+    languages = fr
     anchorfile = PANZERDG.exe
 	anchordepth = 1
     file[]: crc = 8d5a8bb8; size =       634; name = PANZ.CNT
@@ -280,9 +285,11 @@ game[pc-cd-fr]:
 	
 end
 
-game[pc-cd-ge]:
-    name = English (German) CD
-	imports = common
+//
+// Panzer Dragoon US CD (German)
+//
+game[pc-cd-de = common]:
+    languages = de
     anchorfile = PANZERDG.exe
 	anchordepth = 1	
     file[]: crc = 15cdac03; size =       582; name = PANZ.CNT
@@ -293,9 +300,11 @@ game[pc-cd-ge]:
 
 end
 
-game[pc-cd-sp]:
-    name = English (Spanish) CD
-	imports = common
+//
+// Panzer Dragoon US CD (Spanish)
+//
+game[pc-cd-es = common]:
+    languages = es
     anchorfile = PANZERDG.exe
 	anchordepth = 1
     file[]: crc = c4369176; size =       616; name = PANZ.CNT
@@ -306,9 +315,11 @@ game[pc-cd-sp]:
 	
 end
 
-game[pc-cd-jp]:
-	name = English (Japanese) CD
-	imports = common
+//
+// Panzer Dragoon Japanese CD
+//
+game[pc-cd-jp = common]:
+	languages = jp
 	anchorfile = PANZERDG.EXE
 	anchordepth = 1
     file[]: crc = 76aa0dad; size =     76202; name = ASCII.CGX
@@ -541,8 +552,11 @@ game[pc-cd-jp]:
 
 end
 
-demo[pc-jp]:
-	name = Japanese Demo
+//
+// Japanese Demo
+//
+demo[pc-jp-demo]:
+	languages = jp
 	anchorfile = PANZERDG.EXE
 	anchordepth = 1
     locale = ja-JP

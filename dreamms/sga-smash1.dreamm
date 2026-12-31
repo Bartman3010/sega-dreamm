@@ -5,12 +5,15 @@ desc[sga-smash1]:
 
 name = SEGA Smash Pack
 icon = sga-smash1.png
+companies = SEGA of America, Reptilia Design
+releasedate = 1999
+genres = action
+
 machine = pc
 rootpath = C:\Sega\Smash Pack
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 98
-filter = sega, action, sonic
-winres = 640x480x32
+winres = 640x480x16
 
 //
 // filesystem
@@ -56,7 +59,8 @@ end
 // SEGA Smash Pack English CD US
 //
 game[pc-cd-en]:
-	name = 1.00.000
+	languages = en
+	version = 1.00.000
 	anchorfile = Smash.exe
 	file[]: crc = B45BA575; size =  917504; name = Smash.exe
 	file[]: crc = EDADE930; size =  163763; name = Data\MainBlok.kml
@@ -86,7 +90,8 @@ game[pc-cd-en]:
 end
 
 game[pc-cd-en-expert]:
-	name = 1.00.000 EXPERT Software
+	languages = en
+	version = 1.00.000 EXPERT Software
 	anchorfile = Smash.pdf
 	anchordepth = 1
 	file[]: crc = B45BA575; size =  917504; name = Smash.exe
@@ -121,7 +126,8 @@ end
 // Twin Pack SEGA Smash Pack + SEGA Smash Pack 2 No CD
 //
 game[pc-cd-en-twin-activision]:
-	name = 1.00.000 Twin Pack Activision
+	languages = en
+	version = 1.00.000 Twin Pack Activision
 	anchorfile = Patch.exe
 	anchordepth = 1
 	file[]: crc = dc0051c7; size =    917504; name = PATCH.EXE

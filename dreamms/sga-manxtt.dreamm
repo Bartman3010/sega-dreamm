@@ -5,16 +5,21 @@ desc[sga-manxtt]:
 
 name = Manx TT Superbike
 icon = sga-manxx.png
+companies = SEGA AM3, SEGA AM4, Tantalus Interactive, Perfect Entertainment, Psygnosis, SEGA PC, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1997
+genres = racing, arcade
+
 machine = pc
 rootpath = C:\Sega\ManxTT
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x8
-filter = sega, racing, arcade, netplay
+maxfps = 60
+
 EXENAME = manxtt
 CDID = MANX TT
-maxfps = 60
 LANGUAGE = dword:00000001
+
 //
 // filesystem
 //
@@ -66,7 +71,7 @@ config[render]:
 end
 
 //
-// COmmon US Disc Contents
+// Common US Disc Contents
 //
 fragment[common]:
     file[]: crc = b3a24253; size =    582572; name = GAMESNDS.RBH
@@ -169,10 +174,10 @@ end
 //
 // CD
 //
-game[pc-cd]:
-    name = English, French, German, Spanish, Italian, Japanese CD
-	imports = common
-    anchorfile = manxtt.exe
+game[pc-cd = common]:
+    languages = en, fr, de, es, it, jp
+	version = CD
+	anchorfile = manxtt.exe
     file[]: crc = 445d5021; size =       353; name = ENGLISH\MANXTT.CNT
     file[]: crc = 00000000; size =         0; name = ENGLISH\MANXTT.GID
     file[]: crc = 67eef659; size =     83628; name = ENGLISH\MANXTT.HLP
@@ -393,8 +398,8 @@ end
 //
 // Japanese Demo
 //
-demo[pc-jp]:
-    name = Japanese Demo
+demo[pc-jp-demo]:
+    languages = jp
     anchorfile = manxtt.exe
     file[]: crc = 6e4011a5; size =     79770; name = DLGIMAGE.BMP
     file[]: crc = b3a24253; size =    582572; name = GAMESNDS.RBH

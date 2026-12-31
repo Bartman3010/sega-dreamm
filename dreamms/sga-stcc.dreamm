@@ -2,12 +2,16 @@ desc[sga-stcc]:
 
 name = Sega Touring Car Championship
 icon = sga-stcc.png
+companies = AM Annex, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1998
+genres = racing, arcade
+
 machine = pc
 rootpath = C:\SEGA\TOURING CAR
 launch = "$(rootpath)\stcc.exe"
 osenv = windows 98
 winres = 640x480x8
-filter = sega, racing, netplay, arcade
+
 
 //
 // filesystem
@@ -55,7 +59,7 @@ end
 // English CD
 //
 game[pc-en-cd]:
-    name = English CD
+	languages = en
     anchorfile = stcc.exe
 	anchordepth = 2
     file[]: crc = e60e0104; size =    308278; name = PAUSE_BG.BMP
@@ -1032,8 +1036,8 @@ end
 //
 // Japanese Demo
 //
-game[pc-jp]:
-    name = Japanese Demo
+demo[pc-jp]:
+    languages = jp
     anchorfile = stcc.exe
 	anchordepth = 2
     file[]: crc = e60e0104; size =    308278; name = PAUSE_BG.BMP

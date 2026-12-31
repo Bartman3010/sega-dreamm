@@ -5,11 +5,14 @@ desc[sga-von]:
 
 name = Cyber Troopers - Virtual On
 icon = sga-von.png
+companies = SEGA AM3, SEGA PC, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+releasedate = 1997
+genres = arcade, action
+
 machine = pc
 rootpath = C:\Sega\VON
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
-filter = sega, arcade, action, netplay
 winres = 640x480x16
 EXENAME = V_ON
 NETWORKMODE = 0
@@ -134,9 +137,9 @@ fragment[common]:
 
 end
 
-game[pc-cd-en]:
-	name = English CD
-	imports = common
+game[pc-cd-en = common]:
+	languages = en
+	version = CD
 	anchorfile = V_ON.EXE
 	anchordepth = 1
     file[]: crc = 1f75c031; size =      1182; name = VON.CNT
@@ -147,9 +150,9 @@ game[pc-cd-en]:
 	
 end
 
-game[pc-cd-fr]:
-	name = French CD
-	imports = common
+game[pc-cd-fr = common]:
+	languages = fr
+	version = CD
 	anchorfile = V_ON.EXE
 	anchordepth = 1
     file[]: crc = b956a656; size =      4807; name = README.TXT
@@ -160,9 +163,9 @@ game[pc-cd-fr]:
 	
 end
 
-game[pc-cd-ge]:
-	name = German CD
-	imports = common
+game[pc-cd-de = common]:
+	languages = de
+	version = CD
 	anchorfile = V_ON.EXE
 	anchordepth = 1
     file[]: crc = 4bf0ac94; size =      5104; name = README.TXT
@@ -173,9 +176,9 @@ game[pc-cd-ge]:
 	
 end
 
-game[pc-cd-sp]:
-	name = Spanish CD
-	imports = common
+game[pc-cd-es = common]:
+	languages = es
+	version = CD
 	anchorfile = V_ON.EXE
 	anchordepth = 1
     file[]: crc = df3c67aa; size =      4580; name = README.TXT
@@ -187,7 +190,7 @@ game[pc-cd-sp]:
 end
 
 demo[pc-jp]:
-	name = Japanese Demo
+	languages = jp
 	anchorfile = V_ON.EXE
 	anchordepth = 1
     file[]: crc = 12c0ed39; size =    709212; name = BSEL_TEM.BIN

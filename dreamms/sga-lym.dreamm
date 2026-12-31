@@ -5,11 +5,14 @@ desc[sga-lym]:
 
 name = Lose Your Marbles
 icon = sga-lym.png
+companies = SegaSoft, SegaSoft LA
+releasedate = 1997-08-22
+genres = puzzle
+
 machine = pc
 rootpath = C:\Program Files\SegaSoft\Lose Your Marbles
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
-filter = sega, puzzle, netplay
 winres = 640x480x16
 
 EXENAME = marbles
@@ -216,11 +219,9 @@ end
 //
 // Lose Your Marbles Enhanced Edition
 //
-game[pc-cd-puzzlepack]:
+game[pc-cd-puzzlepack = puzzlepack]:
     name = English CD Enhanced Edition
-	imports = puzzlepack
     anchorfile = marbles.exe
-
 	
 	file[]: name = CD\CDDA.SOU; cdda = 180/181/159/179/180/182/180/4	    
 
@@ -229,10 +230,9 @@ end
 //
 // Installer for Puzzle Pack Listed Above
 //
-installer[pc-cd-4.70.00-install]:
-	name = English CD Installer, Puzzle Pack
-	imports = install-base-cd-pp
+installer[pc-cd-4.70.00-install = install-base-cd-pp]:
 	installid = pc-cd-puzzlepack
+	name = Puzzle Pack
 	anchorfile = OTTO.EXE
 	anchordepth = 1
 	file[]: crc = 38536c37; size =    286699; name = CD\LYM\_INST32I.EX_
@@ -257,7 +257,7 @@ end
 
 
 game[pc-1.0.0.5]:
-    name = English
+    languages = en
     anchorfile = o_splash.bmp
     file[]: crc = d000a32d; size =     17756; name = 16.wav
     file[]: crc = b6a50483; size =     23684; name = 2.WAV
@@ -380,9 +380,8 @@ end
 //
 // Installer for Standard Listed Above
 //
-installer[pc-1.0.0.5-install]:
-	name = English CD Installer
-	imports = install-base
+installer[pc-1.0.0.5-install = install-base]:
+	version = Standard
 	installid = pc-1.0.0.5
 	anchorfile = otto.exe
     file[]: crc = 38536c37; size =    286699; name = CD\_INST32I.EX_

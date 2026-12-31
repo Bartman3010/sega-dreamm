@@ -5,12 +5,16 @@ desc[sga-smash2]:
 
 name = SEGA Smash Pack 2
 icon = sga-smash2.png
+companies = SEGA of America, Reptilia Design
+releasedate = 2000
+genres = action, puzzle
+
 machine = pc
 rootpath = C:\Sega\Smash Pack II
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 98
-filter = sega, action, sonic
 winres = 640x480x16
+
 EXENAME = Smash2
 
 //
@@ -79,7 +83,8 @@ end
 // Activision Publishing Version & Twin Pack Version
 //
 game[pc-cd-en-activision]:
-    name = 1.00.000 Activision
+	languages = en
+    version = 1.00.000 Activision
     anchorfile = Smash2.exe
 	anchordepth = 1
     file[]: name = Comix Zone.txt

@@ -1,15 +1,18 @@
 //
-// SEGA Puzzle Pack
+// Dr. Robotnik's Mean Bean Machine - SEGA Puzzle Pack
 //
 desc[sga-puzzle-mbm]:
 
-name = SEGA Puzzle Pack: Dr. Robotnik's Mean Bean Machine
+name = Dr. Robotnik's Mean Bean Machine
 icon = sga-puzzlepack-mbm.png
+companies = SEGA of America, Reptilia Design
+releasedate = 1999
+genres = puzzle
+
 machine = pc
 rootpath = C:\Sega\
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
-filter = sega, puzzle
 winres = 640x480x16
 
 //
@@ -20,12 +23,12 @@ mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD
 mount[]: vpath = D:\Puzzle_Pack; srcpath = $(ifsinstallpath)\CD
 
-
 //
-// Dr. Robotnik's Mean Bean Machine
+// Dr. Robotnik's Mean Bean Machine (SEGA Puzzle Pack)
 //
 game[pc-cd-mbm]:
-    name = English CD
+    languages = en
+	version = SEGA Puzzle Pack
     anchorfile = Robotnik.exe
 	anchordepth = 2
     file[]: crc = 88ed5662; size =    901120; name = Robotnik.exe
@@ -44,10 +47,11 @@ game[pc-cd-mbm]:
 end
 
 //
-// Dr. Robotnik's Mean Bean Machine - CD EXPERT Software
+// Dr. Robotnik's Mean Bean Machine - CD EXPERT Software (SEGA Puzzle Pack)
 //
 game[pc-cd-mbm-expert]:
-    name = English CD EXPERT Software
+    languages = en
+	version = SEGA Puzzle Pack (EXPERT Software)
     anchorfile = Robotnik.exe
 	anchordepth = 2
     file[]: crc = 88ed5662; size =    901120; name = Robotnik.exe

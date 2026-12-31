@@ -5,15 +5,18 @@ desc[sga-soniccd]:
 
 name = Sonic CD
 icon = sga-soniccd.png
+companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC, Intel, H.I.C.
+releasedate = 1996
+genres = action
+
 machine = pc
 rootpath = C:\Sega\SonicCD
 launch = "$(rootpath)\$(EXENAME).EXE"
 osenv = windows 95
-filter = sega, action, sonic
 winres = 640x480x8
 EXENAME = soniccd
 CDID = SONICPC
-DEBUGGER = ""
+DEBUGGER = $(NULL)
 SOUNDQUALITY = GOOD
 //
 // filesystem
@@ -22,41 +25,39 @@ mount[]: vpath = C:\; srcpath = $(ifsdeltapath); writable = true
 mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD; optional = true
 
-
-
 //
 // INIFILE
 //
+INIFILE = [[[$(CRLF)
+    [Directory]
+    InstallPath=$(rootpath)
+    ExePath=$(rootpath)
+    Install=$(rootpath)
+    Play=$(rootpath)
+
+    [Sound]
+    Quality=$(SOUNDQUALITY)
+
+    [Secret]
+    User=$(DEBUGGER)
+    // Super=J  // Skips the Pentium check and allows running the game after Wave Blaster check fails
+]]]
 script[ini-init]:
     code = [[[$(CRLF)
-	file_save("C:\\WINDOWS\\SONIC.INI",
-	"`s:[Directory]\n",
-	"`s:InstallPath=`s:$$(rootpath)",
-	"`s:\nExePath=`s:$$(rootpath)",
-	"`s:\nInstall=`s:$$(rootpath)",
-	"`s:\nPlay=`s:$$(rootpath)",
-	"`s:\n[Sound]\n",
-	"`s:\nQuality=`s:$$(SOUNDQUALITY)",
-	"`s:\n[Secret]\n",
-	"`s:\nUser=`s:$$(DEBUGGER)");
-	]]]
+	file_save("C:\\WINDOWS\\SONIC.INI", "$$(INIFILE)");
+]]]
 
 end
 
 REGISTRY = [[[$(CRLF)
-REGEDIT4
-[HKEY_LOCAL_MACHINE\Software\SonicCD]
-@=
-[HKEY_LOCAL_MACHINE\Software\SonicCD\InstallPath]
-@="$$(rootpath)"
-[HKEY_LOCAL_MACHINE\Software\SonicCD\ExePath]
-@="$$(rootpath)"
-[HKEY_LOCAL_MACHINE\Software\SonicCD\Install]
-@="$$(rootpath)"
-[HKEY_LOCAL_MACHINE\Software\SonicCD\Play]
-@="$$(rootpath)"
-[HKEY_LOCAL_MACHINE\Software\SonicCD\User]
-@="Debugger"
+    REGEDIT4
+
+    [HKEY_LOCAL_MACHINE\Software\SonicCD]
+    "InstallPath"="$$(rootpath)"
+    "ExePath"="$$(rootpath)"
+    "Install"="$$(rootpath)"
+    "Play"="$$(rootpath)"
+    "User"="Debugger"
 ]]]
 
 //
@@ -66,10 +67,9 @@ script[init]:
     code = [[[$(CRLF)
         // set the volume label on the CD
         drive_set_label("D", "$$(CDID)");
-		
+
 		winregistry_import_raw("$$(REGISTRY)");
 	]]]
-	
 end
 
 //
@@ -78,23 +78,20 @@ end
 config[debugger-arg]:
 	condition = is_game()
     title = Game Mode
-    option[off]:  name = Original Mode; DEBUGGER = ""; priority = 1
+    option[off]:  name = Original Mode; DEBUGGER = $(NULL); priority = 1
 	option[fujiwara]: name = Ring Keep Mode (Fujiwara); DEBUGGER = Fujiwara
     option[debugger]: name = Stage Select & Debug (Debugger); DEBUGGER = Debugger
 	option[satoh]: name = Stage Select & Debug Advanced (Satoh); DEBUGGER = Satoh
-
 end
-	
+
 //
 // Sound Quality
 //
 config[soundtype]:
 	condition = file_exists("$$(rootpath)\\PCM.CMP")
     title = Sound Quality
-    option[good]:  name = Good (11025Hz); SOUNDQUALITY = GOOD; priority = 1
-	option[better]: name = Better (22050Hz); SOUNDQUALITY = BETTER
-
-
+    option[good]:  name = Good (11025Hz); SOUNDQUALITY = GOOD
+	option[better]: name = Better (22050Hz); SOUNDQUALITY = BETTER; priority = 1
 end
 
 //
@@ -103,7 +100,6 @@ end
 warning[ringkeep]:
 condition = is_game()
     text = Ring Keep Mode allows Sonic to keep half of his rings, while appearing to drop all of them, when taking damage. This will affect save data!
-	
 end
 
 //
@@ -112,7 +108,6 @@ end
 warning[debugmode]:
 condition = is_game()
     text = Stage Select & Debug Modes allow to select any level in the game as well as activate debug features. Some will not function or cause odd behavior in game. This will affect save data!
-	
 end
 
 fragment[common]:
@@ -127,7 +122,6 @@ fragment[common]:
     file[]: crc = a4a8641a; size =   1218907; name = PCM8.CMP
     file[]: crc = 20692c29; size =     72758; name = SANPEI3.BMP
     file[]: crc = 1b51e44d; size =      2880; name = SNCTIME.DLL
-    file[]: crc = 99e6881c; size =       766; name = SONIC.ICO
     file[]: crc = 2f6b88dc; size =     57320; name = SONIC.TTF
     file[]: crc = 69bc3325; size =     12800; name = SONIC_P5.EXE
     file[]: crc = 2b82d4d1; size =      2040; name = SPECIAL1.BIN
@@ -549,7 +543,6 @@ fragment[common]:
     file[]: crc = 5dd9fd64; size =    760072; name = TITLE\AVI\BADEND2.AVI
     file[]: crc = 5fcd4b20; size =  53315676; name = TITLE\AVI\GOODEND1.AVI
     file[]: crc = 7c9fc89a; size =    720584; name = TITLE\AVI\GOODEND2.AVI
-
     file[]: crc = b6967112; size =   1130372; name = TITLE\AVI\PENCIL.AVI
     file[]: crc = 07a80d62; size =     16925; name = TITLE\BMP\BESTTIME.CM_
     file[]: crc = ae3a84f5; size =     35665; name = TITLE\BMP\OPENINGS.CM_
@@ -591,11 +584,9 @@ fragment[common]:
     file[]: crc = 306f3a99; size =      2240; name = WARP\CGWARP.BIN
     file[]: crc = 9a96b901; size =      2547; name = WARP\SCMPWARP.CM_
     file[]: crc = 7c22b95c; size =       575; name = WARP\TCMPWARP.CM_
-
 end
 
 fragment[retail-us]:
-	CDID = SONICPC
     file[]: crc = 0fd34464; size =     41472; name = SONICDLG.DLL
     file[]: crc = 682c82bc; size =    135680; name = R1\11A\DLL11A.DLL
 	file[]: crc = 04f43131; size =    132608; name = R1\11B\DLL11B.DLL
@@ -686,10 +677,66 @@ fragment[retail-us]:
     file[]: crc = c16d6a6c; size =     17920; name = WARP\WARP.DLL
     file[]: crc = 27e37f56; size =    111616; name = DINO2D.DLL
     file[]: crc = 81139979; size =     98304; name = DMIX.DLL
-
 end
 
-fragment[retail-jp]:
+fragment[oem]:
+    file[]: crc = ab6446e0; size =     95744; name = API.DLL
+    file[]: crc = 6f5c242a; size =      7616; name = DINOWAVE.DLL
+    file[]: crc = 1085eedf; size =     32768; name = SPI.DLL
+    file[]: crc = 5540c821; size =   4874592; name = PCM.CMP
+    file[]: crc = 52c24540; size =      4324; name = S_SCORE.DAT
+    file[]: crc = c346a40d; size =     64192; name = SPECIAL\SPECIAL.DLL
+    file[]: crc = 19ebd7db; size =  18545576; name = TITLE\AVI\OPN.AVI
+    file[]: crc = 991a0ba6; size =     12992; name = TITLE\BESTTIME\BESTTIME.DLL
+    file[]: crc = 4324c244; size =     24256; name = TITLE\OPENING\OPENING.DLL
+    file[]: crc = eaa934d0; size =     36096; name = TITLE\PLANET\PLANET.DLL
+    file[]: crc = 2ec06be0; size =     23104; name = TITLE\SAVEDATA\SAVEDATA.DLL
+    file[]: crc = 9f08bd44; size =     15392; name = TITLE\SOUNDTST\SOUNDTST.DLL
+    file[]: crc = e4faf36c; size =     42456; name = TITLE\STAGETST\STAGETST.DLL
+    file[]: crc = 247166ce; size =     27488; name = TITLE\THANKS\THANKS.DLL
+    file[]: crc = b5d52404; size =     12928; name = TITLE\VISUALMD\VISUALMD.DLL
+    file[]: crc = e06b0166; size =     36704; name = WARP\WARP.DLL
+end
+
+//
+// SEGA Entertainment US Original Release
+//
+game[pc-cd-en = common, retail-us]:
+	languages = en
+	version = CD, 1.0
+    anchorfile = soniccd.exe
+	anchordepth = 3
+    file[]:									  name = README.TXT
+    file[]: crc = 3d321718; size =      2061; name = SONIC.CNT
+    file[]: crc = c798a722; size =    624607; name = SONIC.HLP
+    file[]: crc = 4560d4d8; size =    115712; name = SONICCD.EXE
+    file[]: name = CD\CDDA.SOU; cdda = 8/113/84/88/103/83/85/118/83/81/106/81/68/95/65/83/118/76/70/88/69/76/83/87/33/33/12/36/36/15/125/127/95/8/91/90/84/89/110/85/75
+end
+
+//
+// Expert Software Release
+//
+game[pc-cd-en-expert = pc-cd-en]:
+	languages = en
+	version = CD, 1.0, Expert Software
+
+    file[]: crc = 0714c2c2; size =    562769; name = SonicCD.pdf  // Expert US Manual
+    file[]: crc = c4381286; size =    624753; name = SONIC.HLP
+    file[]: name = CD\CDDA.SOU; cdda = 8/113/84/88/103/83/85/118/83/81/106/80/68/95/65/83/118/76/70/88/69/76/83/87/33/33/13/35/36/15/125/127/95/8/91/90/84/89/110/85/73
+end
+
+//
+// SEGA Entertainment Japan Re-release
+//
+game[pc-cd-jp = common]:
+	languages = jp
+	version = CD, 1.0
+	anchorfile = SONICCD.EXE
+	anchordepth = 3
+
+    file[]: crc = 72ca8b63; size =    114688; name = SONICCD.EXE
+    file[]: crc = c4381286; size =    624753; name = SONIC_E.HLP
+    file[]: crc = 7d12941c; size =    631879; name = SONIC.HLP
     file[]: crc = 0fd34464; size =     41472; name = SONICDLG.DLL
     file[]: crc = e12c89ed; size =    135680; name = R1\11A\DLL11A.DLL
     file[]: crc = 89efa86a; size =    132608; name = R1\11B\DLL11B.DLL
@@ -778,131 +825,23 @@ fragment[retail-jp]:
     file[]: crc = 51f25b96; size =     40448; name = TITLE\THANKS\THANKS.DLL
     file[]: crc = c755a95b; size =     24576; name = TITLE\VISUALMD\VISUALMD.DLL
     file[]: crc = c16d6a6c; size =     17920; name = WARP\WARP.DLL
-	file[]: crc = c59276f8; size =     72758; name = OMAKE\TITLE256.BMP
-    file[]: crc = c54ac618; size =     13366; name = OMAKE\EGG\EGESCAPE.BMP
-    file[]: crc = 21e428db; size =     11062; name = OMAKE\EGG\EGSTAND.BMP
-    file[]: crc = e2809100; size =      7990; name = OMAKE\ENEMY\BATT.BMP
-    file[]: crc = 98d72ae2; size =      4662; name = OMAKE\ENEMY\CHO.BMP
-    file[]: crc = 9c148616; size =      7990; name = OMAKE\ENEMY\HACHI.BMP
-    file[]: crc = 73a84276; size =      7478; name = OMAKE\ENEMY\KAMA.BMP
-    file[]: crc = ad177d75; size =      9718; name = OMAKE\ENEMY\KUMO.BMP
-    file[]: crc = 1c5d7471; size =      1160; name = OMAKE\ICON\SNC_ICO1.BMP
-    file[]: crc = f21b988e; size =      2104; name = OMAKE\ICON\SNC_ICO2.BMP
-    file[]: crc = 0d77c1dc; size =      2104; name = OMAKE\ICON\SNC_ICO3.BMP
-    file[]: crc = 47675e88; size =      2104; name = OMAKE\ICON\SNC_ICO4.BMP
-    file[]: crc = fb27cee1; size =      1160; name = OMAKE\ICON\SNC_ICO5.BMP
-    file[]: crc = 73f42c70; size =      1160; name = OMAKE\ICON\SNC_ICO6.BMP
-    file[]: crc = 1cba70bd; size =      1160; name = OMAKE\ICON\SNC_ICO7.BMP
-    file[]: crc = 5b38a3fb; size =      6198; name = OMAKE\MTL&EMY\EMY1.BMP
-    file[]: crc = 963758fc; size =      5558; name = OMAKE\MTL&EMY\EMY2.BMP
-    file[]: crc = 4783746d; size =      7990; name = OMAKE\MTL&EMY\METAL1.BMP
-    file[]: crc = 95bb02d6; size =      5686; name = OMAKE\MTL&EMY\METAL2.BMP
-    file[]: crc = 5c29a010; size =      8758; name = OMAKE\SONIC\SONICDIE.BMP
-    file[]: crc = 27d77701; size =     17782; name = OMAKE\SONIC\SONICPOS.BMP
-    file[]: crc = 6f4d0a9e; size =     26678; name = OMAKE\SONIC\SONICRUN.BMP
-    file[]: crc = 9975dc88; size =      6710; name = OMAKE\SONIC\SONICSTA.BMP
     file[]: crc = 27e37f56; size =    111616; name = DINO2D.DLL
     file[]: crc = 81139979; size =     98304; name = DMIX.DLL
-	
-end
-
-fragment[oem]:
-    file[]: crc = 5540c821; size =   4874592; name = PCM.CMP
-
-    file[]: crc = ab6446e0; size =     95744; name = API.DLL
-    file[]: crc = 6f5c242a; size =      7616; name = DINOWAVE.DLL
-    file[]: crc = 1085eedf; size =     32768; name = SPI.DLL
-    file[]: crc = 5540c821; size =   4874592; name = PCM.CMP
-    file[]:									  name = README.TXT
-    file[]: crc = 52c24540; size =      4324; name = S_SCORE.DAT
-
-    file[]: crc = c346a40d; size =     64192; name = SPECIAL\SPECIAL.DLL
-    file[]: crc = 19ebd7db; size =  18545576; name = TITLE\AVI\OPN.AVI
-
-    file[]: crc = 991a0ba6; size =     12992; name = TITLE\BESTTIME\BESTTIME.DLL
-    file[]: crc = 4324c244; size =     24256; name = TITLE\OPENING\OPENING.DLL
-    file[]: crc = eaa934d0; size =     36096; name = TITLE\PLANET\PLANET.DLL
-    file[]: crc = 2ec06be0; size =     23104; name = TITLE\SAVEDATA\SAVEDATA.DLL
-    file[]: crc = 9f08bd44; size =     15392; name = TITLE\SOUNDTST\SOUNDTST.DLL
-    file[]: crc = e4faf36c; size =     42456; name = TITLE\STAGETST\STAGETST.DLL
-
-    file[]: crc = 247166ce; size =     27488; name = TITLE\THANKS\THANKS.DLL
-    file[]: crc = b5d52404; size =     12928; name = TITLE\VISUALMD\VISUALMD.DLL
-    file[]: crc = e06b0166; size =     36704; name = WARP\WARP.DLL
-	
-end
-
-//
-// SEGA Entertainment US Original Release
-//
-game[pc-cd-en]:
-    name = English CD PC V1.0
-	imports = common, retail-us
-    anchorfile = soniccd.exe
-	anchordepth = 3
-    file[]:									  name = README.TXT
-    file[]: crc = 3d321718; size =      2061; name = SONIC.CNT
-    file[]: crc = c798a722; size =    624607; name = SONIC.HLP
-    file[]: crc = 4560d4d8; size =    115712; name = SONICCD.EXE	
-	file[]: crc = 5555c1ed; size =        25; name = CD\AUTORUN.INF
-    file[]: name = CD\CDDA.SOU; cdda = 8/113/84/88/103/83/85/118/83/81/106/81/68/95/65/83/118/76/70/88/69/76/83/87/33/33/12/36/36/15/125/127/95/8/91/90/84/89/110/85/75
-
-	CDID = SONICPC
-	
-end
-
-//
-// Expert Software Release
-//
-game[pc-cd-en-expert]:
-    name = English CD PC V1.0 Expert Software
-	imports = common, retail-us, pc-cd-en
-    anchorfile = SonicCD.pdf
-	anchordepth = 2
-
-    file[]: crc = 0714c2c2; size =    562769; name = SonicCD.pdf //Expert US Manual
-    file[]: crc = c4381286; size =    624753; name = SONIC.HLP
-	
-    file[]: crc = 5555c1ed; size =        25; name = CD\AUTORUN.INF
-    file[]: name = CD\CDDA.SOU; cdda = 8/113/84/88/103/83/85/118/83/81/106/80/68/95/65/83/118/76/70/88/69/76/83/87/33/33/13/35/36/15/125/127/95/8/91/90/84/89/110/85/73
-
-	CDID = SONICPC
-	
-end
-
-//
-// SEGA Entertainment Japan Re-release
-//
-game[pc-cd-jp]:
-	name = Japanese CD PC V1.0
-	imports = common, retail-jp
-	anchorfile = soniccd.exe
-	anchordepth = 3
-	
-    file[]: crc = 72ca8b63; size =    114688; name = SONICCD.EXE
-
-    file[]: crc = c4381286; size =    624753; name = SONIC_E.HLP
-    file[]: crc = 7d12941c; size =    631879; name = SONIC.HLP
-	file[]: crc = 5555c1ed; size =        25; name = CD\AUTORUN.INF
     file[]: name = CD\CDDA.SOU; cdda = 8/113/84/88/103/83/85/118/83/81/106/81/68/95/65/83/118/76/70/88/69/76/83/87/33/33/12/36/36/15/125/127/95/8/91/90/84/89/110/85/75
 
 	CDID = SONICCD
-	
+
 	locale = ja-JP
-	
 end
 
 //
 // English US Pentium Processor Edition V1.0
 //
-game[pc-cd-en-oem-1.00]:
-    name = English CD Pentium Processor Edition V1.00
-	imports = common, oem
+game[pc-cd-en-oem-1.00 = common, oem]:
+	languages = en
+	version = CD, Pentium Processor Edition 1.00
     anchorfile = DINOWAVE.DLL
 	anchordepth = 1
-    file[]:								      name = README.TXT
-    file[]: crc = 5540c821; size =   4874592; name = PCM.CMP
-    file[]: crc = 52c24540; size =      4324; name = S_SCORE.DAT
     file[]: crc = 1cb25ac6; size =      2131; name = SONIC.CNT
     file[]: crc = 7aa35a92; size =    624390; name = SONIC.HLP
     file[]: crc = 58e9b0c9; size =    104464; name = SONICCD.EXE
@@ -981,25 +920,19 @@ game[pc-cd-en-oem-1.00]:
     file[]: crc = 8799e539; size =      6880; name = TITLE\AVIGOOD\AVIGOOD.DLL
     file[]: crc = d8e30b2b; size =      6240; name = TITLE\AVIOPEN\AVIOPEN.DLL
     file[]: crc = 9b0c519d; size =      6208; name = TITLE\AVIPEN\AVIPEN.DLL
-    file[]: crc = 9cb0ee5e; size =     29184; name = TITLE\TA\TA.DLL	
-    file[]: crc = 723a56fe; size =       259; name = CD\AUTORUN.INF	
-    file[]: name = CD\CDDA.SOU; cdda = 7/112/83/87/102/82/84/117/82/80/105/80/67/94/64/82/117/75/69/87/68/75/82/86/32/32/12/25/25/14/124/126/94/182/90/89/83/88/109/84/75	
+    file[]: crc = 9cb0ee5e; size =     29184; name = TITLE\TA\TA.DLL
+    file[]: name = CD\CDDA.SOU; cdda = 7/112/83/87/102/82/84/117/82/80/105/80/67/94/64/82/117/75/69/87/68/75/82/86/32/32/12/25/25/14/124/126/94/182/90/89/83/88/109/84/75
 	CDID = SONIC
-	
 end
 
 //
 // English US Pentium Processor Edition V1.01
 //
-game[pc-cd-en-oem-1.01]:
-    name = English CD Pentium Processor Edition V1.01
-	imports = common, oem
-    anchorfile = SONICCD.EXE
-	anchordepth = 1
-    //file[]:	crc = 0F0C7444; size =      7246; name = README.TXT
-    file[]: crc = 52c24540; size =      4324; name = S_SCORE.DAT
-    file[]: crc = 1cb25ac6; size =      2131; name = SONIC.CNT
-    file[]: crc = 7aa35a92; size =    624390; name = SONIC.HLP
+game[pc-cd-en-oem-1.01 = pc-cd-en-oem-1.00]:
+	languages = en
+	version = CD, Pentium Processor Edition 1.01
+	CDID = ""
+
     file[]: crc = 5123c8a0; size =    104896; name = SONICCD.EXE
     file[]: crc = 1b2f298f; size =     32752; name = SONICDLG.DLL
     file[]: crc = 7db538db; size =    134112; name = R1\11A\DLL11A.DLL
@@ -1077,15 +1010,13 @@ game[pc-cd-en-oem-1.01]:
     file[]: crc = b6cba91f; size =      6560; name = TITLE\AVIOPEN\AVIOPEN.DLL
     file[]: crc = b45b6582; size =      6496; name = TITLE\AVIPEN\AVIPEN.DLL
     file[]: crc = ecbd617f; size =     29184; name = TITLE\TA\TA.DLL
-    
-    file[]: crc = 723a56fe; size =       259; name = CD\AUTORUN.INF	
-    file[]: name = CD\CDDA.SOU; cdda = 7/112/83/87/102/82/84/117/82/80/105/80/67/94/64/82/117/75/69/87/68/75/82/86/32/32/12/25/25/14/124/126/94/182/90/89/83/88/109/84/75	
-	CDID = ""
-	
 end
 
 
 fragment[demo]:
+	anchorfile = SONICCD.EXE
+	anchordepth = 2
+
     file[]: crc = ee3c235e; size =      8192; name = KEY11A.BIN
     file[]: crc = 1a0bfd32; size =      8192; name = KEY43C.BIN
     file[]: crc = 2145e559; size =      7780; name = KEY82A.BIN
@@ -1095,7 +1026,6 @@ fragment[demo]:
     file[]: crc = a4a8641a; size =   1218907; name = PCM8.CMP
     file[]:									  name = README.TXT
     file[]: crc = 1b51e44d; size =      2880; name = SNCTIME.DLL
-    file[]: crc = 99e6881c; size =       766; name = SONIC.ICO
     file[]: crc = 2f6b88dc; size =     57320; name = SONIC.TTF
     file[]: crc = 69bc3325; size =     12800; name = SONIC_P5.EXE
     file[]: crc = 0fd34464; size =     41472; name = SONICDLG.DLL
@@ -1275,11 +1205,9 @@ fragment[demo]:
     file[]: crc = 81139979; size =     98304; name = DMIX.DLL
 end
 
-demo[pc-cd-en-demo-cd]:
-	name = English Demo CD
-	imports = demo
-	anchorfile = sonic_p5.exe
-	anchordepth = 2
+demo[pc-cd-en-demo-cd = demo]:
+	languages = en
+	version = CD
     file[]: crc = f9606671; size =    115200; name = SONICCD.EXE
     file[]: crc = 3d321718; size =      2061; name = SONIC.CNT
     file[]: crc = c798a722; size =    624607; name = SONIC.HLP
@@ -1287,14 +1215,12 @@ demo[pc-cd-en-demo-cd]:
     file[]: crc = 0abcd88f; size =  19846094; name = TITLE\AVI\OPN.AVI
     file[]: crc = 03a0e8dd; size =     19968; name = TITLE\AVIOPEN\AVIOPEN.DLL
     file[]: crc = dfebcf4c; size =     35918; name = TITLE\BMP\OPNAVI\OPWP.BMP
-	
 end
 
-demo[pc-cd-fr-demo-cd]:
-	name = French Demo CD
-	imports = demo
-	anchorfile = sonic_p5.exe
-	anchordepth = 2
+demo[pc-cd-fr-demo-cd = demo]:
+	languages = fr
+	version = CD
+    locale = fr-FR
     file[]: crc = f9606671; size =    115200; name = SONICCD.EXE
     file[]: crc = ad307bcb; size =      2099; name = SONIC.CNT
     file[]: crc = c8043389; size =    628415; name = SONIC.HLP
@@ -1302,16 +1228,12 @@ demo[pc-cd-fr-demo-cd]:
     file[]: crc = 0abcd88f; size =  19846094; name = TITLE\AVI\OPN.AVI
     file[]: crc = 03a0e8dd; size =     19968; name = TITLE\AVIOPEN\AVIOPEN.DLL
     file[]: crc = dfebcf4c; size =     35918; name = TITLE\BMP\OPNAVI\OPWP.BMP
-	
-	locale = fr-FR
-	
 end
 
-demo[pc-cd-ge-demo-cd]:
-	name = German Demo CD
-	imports = demo
-	anchorfile = sonic_p5.exe
-	anchordepth = 2
+demo[pc-cd-de-demo-cd = demo]:
+	languages = de
+	version = CD
+    locale = de-DE
     file[]: crc = f9606671; size =    115200; name = SONICCD.EXE
     file[]: crc = c8912b07; size =      2025; name = SONIC.CNT
     file[]: crc = 0f2a085e; size =    629106; name = SONIC.HLP
@@ -1319,16 +1241,12 @@ demo[pc-cd-ge-demo-cd]:
     file[]: crc = 0abcd88f; size =  19846094; name = TITLE\AVI\OPN.AVI
     file[]: crc = 03a0e8dd; size =     19968; name = TITLE\AVIOPEN\AVIOPEN.DLL
     file[]: crc = dfebcf4c; size =     35918; name = TITLE\BMP\OPNAVI\OPWP.BMP
-	
-	locale = de-DE
-	
 end
 
-demo[pc-cd-jp-demo-cd]:
-	name = Japanese Demo CD
-	imports = demo
-	anchorfile = sonic_p5.exe
-	anchordepth = 2
+demo[pc-cd-jp-demo-cd = demo]:
+	languages = jp
+	version = CD
+    locale = ja-JP
     file[]: crc = f9606671; size =    115200; name = SONICCD.EXE
     file[]: crc = 2d1ab93c; size =      1876; name = SONIC.CNT
     file[]: crc = a40236e9; size =    631838; name = SONIC.HLP
@@ -1336,14 +1254,12 @@ demo[pc-cd-jp-demo-cd]:
     file[]: crc = 0abcd88f; size =  19846094; name = TITLE\AVI\OPN.AVI
     file[]: crc = 03a0e8dd; size =     19968; name = TITLE\AVIOPEN\AVIOPEN.DLL
     file[]: crc = dfebcf4c; size =     35918; name = TITLE\BMP\OPNAVI\OPWP.BMP
-	
 end
 
-demo[pc-cd-sp-demo-cd]:
-	name = Spanish Demo CD
-	imports = demo
-	anchorfile = sonic_p5.exe
-	anchordepth = 2
+demo[pc-cd-es-demo-cd = demo]:
+	languages = es
+	version = CD
+    locale = es-ES_tradnl
     file[]: crc = f9606671; size =    115200; name = SONICCD.EXE
     file[]: crc = f0d79e73; size =      2047; name = SONIC.CNT
     file[]: crc = 3ca2eaaf; size =    627877; name = SONIC.HLP
@@ -1351,35 +1267,23 @@ demo[pc-cd-sp-demo-cd]:
     file[]: crc = 0abcd88f; size =  19846094; name = TITLE\AVI\OPN.AVI
     file[]: crc = 03a0e8dd; size =     19968; name = TITLE\AVIOPEN\AVIOPEN.DLL
     file[]: crc = dfebcf4c; size =     35918; name = TITLE\BMP\OPNAVI\OPWP.BMP
-	
-	locale = es-ES_tradnl
 end
 
-demo[pc-cd-en-demo]:
-	name = English Demo
-	imports = demo
-	anchorfile = SONICCD.EXE
-	anchordepth = 1
+demo[pc-cd-en-demo = demo]:
+	languages = en
     file[]: crc = 205800c2; size =    115712; name = SONICCD.EXE
     file[]: crc = 211bcfcc; size =     29184; name = TITLE\OPENING\OPENING.DLL
-	file[]: crc = E858F843; size =       671; name = MESSAGE.TXT
 	file[]: crc = 3D321718; size =      2061; name = SONIC.CNT
 	file[]: crc = C798A722; size =    624607; name = SONIC.HLP
-
 end
 
-demo[pc-cd-jp-demo]:
-	name = Japanese Demo
-	imports = demo
-	anchorfile = SONICCD.EXE
-	anchordepth = 1
+demo[pc-cd-jp-demo = demo]:
+	languages = jp
+    locale = ja-JP
     file[]: crc = 205800c2; size =    115712; name = SONICCD.EXE
     file[]: crc = 211bcfcc; size =     29184; name = TITLE\OPENING\OPENING.DLL
-	file[]: crc = 348325C7; size =       378; name = MESSAGE.TXT
 	file[]: crc = 2D1AB93C; size =      1876; name = SONIC.CNT
 	file[]: crc = A40236E9; size =    631838; name = SONIC.HLP
-	
-	locale = ja-JP
 end
 
 end

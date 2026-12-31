@@ -5,15 +5,21 @@ desc[sga-daytona]:
 
 name = Daytona USA
 icon = sga-daytona.png
+companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC, SEGA AM2
+releasedate = 1996
+genres = racing, arcade
+
 machine = pc
 rootpath = C:\Sega\DAYTONA
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 95
-filter = sega, racing, arcade
 winres = 640x480x16
+maxfps = 20
+
 EXENAME = daytona
 CDID = DAYTONA USA
-maxfps = 20
+
+
 
 //
 // filesystem
@@ -142,9 +148,9 @@ end
 //
 // dummy game description;
 //
-game[pc-cd-en-v1-1]:
-    name = English V1.1 EXPERT
-	imports = common
+game[pc-cd-en-v1-1 = common]:
+    languages = en
+	version = 1.1 EXPERT
     anchorfile = DAYTONA.EXE
 	anchordepth = 2
 	//CD-ROM
@@ -160,16 +166,18 @@ game[pc-cd-en-v1-1]:
 	CDID = DAYTONA_USA
 end
 
-game[pc-cd-en]:
-    name = English V1.0
-	imports = common
+game[pc-cd-en = common]:
+    languages = en
+	version = 1.0
     anchorfile = DAYTONA.EXE
 	anchordepth = 2
     file[]: name = CD\CDDA.SOU; cdda = 11/59/37/33/300/260/285/294/12/12/12/12/37/41/40/40/12/27/259/285/290
+	
 end
 
-game[pc-en-demo]:
-	name = English Demo V1.0
+demo[pc-en-demo]:
+    languages = en
+	version = 1.0
     anchorfile = DAYTONAD.EXE
     file[]: crc = df30163e; size =     16312; name = 00000000.FNT
     file[]: crc = e5091a23; size =     17780; name = 00000001.FNT
@@ -232,8 +240,9 @@ game[pc-en-demo]:
 
 end
 
-game[pc-jp-demo]:
-	name = Japanese Demo V1.0
+demo[pc-jp-demo]:
+    languages = jp
+	version = 1.0
     imports = pc-en-demo
     locale = ja-JP
     anchorfile = DAYDJP.DLL

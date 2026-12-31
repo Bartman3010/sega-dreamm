@@ -1,0 +1,325 @@
+desc[wrp-d]:
+name = D: The Game
+icon = wrp-d.png
+companies = Warp, Rozner Labs Software Group, Acclaim Entertainment, Roadshow Entertainment, Arcadia Software, Night Dive Studios, Throwback Entertainment
+genres = adventure, puzzle
+releasedate = 1995-04-01
+
+genres = adventure, puzzle
+machine = pc
+osenv = dos
+videohw = svga
+audiohw = sb16
+rootpath = C:\D
+launch = $(rootpath)\LAURA.EXE
+// mips = $(MIPS_486DX4_100)
+// mips = $(MIPS_486DX_33)
+
+
+// Filesystem
+mount[]: vpath = C:\;				srcpath = $(ifsdeltapath); writable = true
+mount[]: vpath = $(rootpath);		srcpath = $(ifsinstallpath)
+mount[]: vpath = D:\;				srcpath = $(ifsinstallpath)
+
+
+DIGFILE = [[[$(CRLF)
+	DEVICE      Creative Labs Sound Blaster 16 or AWE32
+	DRIVER      SB16.DIG
+	IO_ADDR     220h
+	IRQ         -1
+	DMA_8_BIT   -1
+	DMA_16_BIT  -1
+]]]
+
+// Registry entries
+REG = [[[$(CRLF)
+	REGEDIT4
+	[HKEY_LOCAL_MACHINE\Software\ACCLAIM\WIN95DS]
+	"cdpath"="D:\\"
+	"hdpath"="C:\\ACCLAIM\\WIN95DS\\"
+	"music"=dword:0000005A
+	"sound"=dword:0000005A
+]]]
+
+script[init]:
+    code = [[[$(CRLF)
+        if (is_dos())
+        {
+        file_save("$$(rootpath)\\DRV\\DIG.INI", "$$(DIGFILE)");
+        file_save("$$(rootpath)\\DS.DAT", "D:,0,90,90");
+		}
+		if (is_windows())
+		{
+		winregistry_import_raw("$$(REG)");
+		}
+    ]]]
+end
+
+// Common files
+fragment[base]:
+    file[]: crc = 41f472b0; size =    963016; name = AVI\ACCLAIM.AVI
+    file[]: crc = 1c798126; size =   2469742; name = AVI\COMP.AVI
+    file[]: crc = 47d41ba8; size =   3952104; name = AVI\DEAD.AVI
+    file[]: crc = e1443f48; size =  36689162; name = AVI\ENDCRED.AVI
+    file[]: crc = 070703c0; size =  57873216; name = AVI\RM01.AVI
+    file[]: crc = 5975216d; size =  12349264; name = AVI\RM03.AVI
+    file[]: crc = 1b01da04; size =  24837202; name = AVI\RM08.AVI
+    file[]: crc = 6a20c23e; size =  20841164; name = AVI\RM09.AVI
+    file[]: crc = a7401092; size =  21579380; name = AVI\RM11.AVI
+    file[]: crc = 6207020d; size =  84342952; name = AVI\RM12.AVI
+    file[]: crc = 9db4a562; size =   3765972; name = AVI\TBGM.AVI
+    file[]: crc = 633476e9; size =    166966; name = BMP\CPBG.BMP
+    file[]: crc = 5c600646; size =     83000; name = BMP\CPMIR_0.BMP
+    file[]: crc = 360950f2; size =     83000; name = BMP\CPMIR_1.BMP
+    file[]: crc = 28ae810e; size =     83000; name = BMP\CPMIR_2.BMP
+    file[]: crc = 488829b7; size =     83000; name = BMP\CPMIR_3.BMP
+    file[]: crc = cc20662e; size =     83000; name = BMP\CPMIR_4.BMP
+    file[]: crc = 8d44b6e5; size =     82998; name = BMP\CPTEX_1.BMP
+    file[]: crc = 8a923577; size =     82998; name = BMP\CPTEX_2.BMP
+    file[]: crc = 38a307a8; size =     82998; name = BMP\CPTEX_3.BMP
+    file[]: crc = a30fdb4e; size =     83000; name = BMP\CPTEX_4.BMP
+    file[]: crc = a269644b; size =    249910; name = BMP\ENDBG.BMP
+    file[]: crc = 64159e44; size =     28920; name = BMP\HAND.BMP
+    file[]: crc = 7863de94; size =     82998; name = BMP\HTTEX_0.BMP
+    file[]: crc = 7b693cbc; size =     82998; name = BMP\HTTEX_1.BMP
+    file[]: crc = 5e5d9e4d; size =     82998; name = BMP\HTTEX_2.BMP
+    file[]: crc = f1421c80; size =     82998; name = BMP\HTTEX_3.BMP
+    file[]: crc = 18df19a9; size =     82998; name = BMP\HTTEX_4.BMP
+    file[]: crc = f21f3e53; size =     82998; name = BMP\HTTEX_5.BMP
+    file[]: crc = 035d4879; size =     82998; name = BMP\HTTEX_6.BMP
+    file[]: crc = 86dcee99; size =     82998; name = BMP\HTTEX_7.BMP
+    file[]: crc = 5e42a409; size =     82998; name = BMP\HTTEX_8.BMP
+    file[]: crc = da45b38d; size =     82998; name = BMP\HTTEX_9.BMP
+    file[]: crc = f1c48d78; size =     82998; name = BMP\HTTEX_A.BMP
+    file[]: crc = 51e5a336; size =     82998; name = BMP\HTTEX_B.BMP
+    file[]: crc = 0829b92b; size =     82998; name = BMP\HTTEX_C.BMP
+    file[]: crc = e79364e1; size =     82998; name = BMP\HTTEX_D.BMP
+    file[]: crc = e67ba0af; size =     82998; name = BMP\HTTEX_E.BMP
+    file[]: crc = c17a577b; size =     82998; name = BMP\HTTEX_F.BMP
+    file[]: crc = 5667fa25; size =    246838; name = BMP\MUEND.BMP
+    file[]: crc = c2f19377; size =    166966; name = BMP\R01_0.BMP
+    file[]: crc = 754df3da; size =    166966; name = BMP\R01_1.BMP
+    file[]: crc = 56554464; size =    166966; name = BMP\R01_2.BMP
+    file[]: crc = 0894a315; size =    166966; name = BMP\R01_3.BMP
+    file[]: crc = b50aff5f; size =    166966; name = BMP\R01_4.BMP
+    file[]: crc = d1657f44; size =    166966; name = BMP\R01_5.BMP
+    file[]: crc = c7d313f4; size =    166966; name = BMP\R01_6.BMP
+    file[]: crc = 4b614638; size =    166966; name = BMP\R01_7.BMP
+    file[]: crc = f4e7b082; size =    309240; name = BMP\R04BGSTL.BMP
+    file[]: crc = c265bf4c; size =    166368; name = BMP\R04TOR02.BMP
+    file[]: crc = 8b7b9527; size =    166336; name = BMP\R04TOR05.BMP
+    file[]: crc = 2b5d47f7; size =    166412; name = BMP\R04TOR06.BMP
+    file[]: crc = 5d821bb1; size =    166216; name = BMP\R04TOR07.BMP
+    file[]: crc = 57b63d0b; size =    166968; name = BMP\R04TOR08.BMP
+    file[]: crc = 4e1184e8; size =    639288; name = BMP\R06GAME.BMP
+    file[]: crc = 9d2dbc61; size =    332856; name = BMP\R09BG_0.BMP
+    file[]: crc = 9a3fac16; size =    259128; name = BMP\R09TEX_0.BMP
+    file[]: crc = 812d4a9f; size =    249768; name = BMP\R11GAME.BMP
+    file[]: crc = 5d40d09f; size =     70568; name = BMP\R11HAND.BMP
+    file[]: crc = 91e00406; size =    222264; name = BMP\R13GAME.BMP
+    file[]: crc = c5777d23; size =    609336; name = BMP\R14GAME.BMP
+    file[]: crc = 572bc234; size =    160680; name = BMP\R14GEARS.BMP
+    file[]: crc = 5fc7ffba; size =    308278; name = BMP\RLSGLOGO.BMP
+    file[]: crc = a292e204; size =    380472; name = BMP\THEEND.BMP
+    file[]: crc = d27c8c99; size =    307780; name = BMP\TITLEBG.BMP
+    file[]: crc = fad4029b; size =    338012; name = EFC\BABY.RAW
+    file[]: crc = 1c93ac5f; size =     58364; name = EFC\BUGFLUSH.RAW
+    file[]: crc = d62d78b7; size =       648; name = EFC\CLOCK.RAW
+    file[]: crc = 11cd102f; size =     41720; name = EFC\CPBREAK.RAW
+    file[]: crc = 27c47104; size =     62456; name = EFC\DSTART.RAW
+    file[]: crc = a77c253f; size =     51048; name = EFC\ITEMSEL.RAW
+    file[]: crc = a5e88e6a; size =     76250; name = EFC\ITEMUSE.RAW
+    file[]: crc = 4d9c850d; size =     46808; name = EFC\KNIGHT.RAW
+    file[]: crc = 41a65241; size =    172836; name = EFC\R01AMBI.RAW
+    file[]: crc = 7312fe86; size =    122378; name = EFC\R04AMBI.RAW
+    file[]: crc = 102f9378; size =     65768; name = EFC\R04DCL.RAW
+    file[]: crc = 2905ce74; size =     54976; name = EFC\R04DOP.RAW
+    file[]: crc = e68b27d1; size =    198634; name = EFC\R06AMBI.RAW
+    file[]: crc = c9a0e114; size =     16120; name = EFC\R06BUT.RAW
+    file[]: crc = 5cc94305; size =     31074; name = EFC\R09REV.RAW
+    file[]: crc = c5ee430e; size =    195940; name = EFC\R10AMBI.RAW
+    file[]: crc = c12d82d2; size =     11704; name = EFC\R11COUNT.RAW
+    file[]: crc = 31b920e4; size =     20712; name = EFC\R11SHUT.RAW
+    file[]: crc = b4d8f2bb; size =     33000; name = EFC\R11SLOT.RAW
+    file[]: crc = dc2e66dc; size =    211938; name = EFC\R14AMBI.RAW
+    file[]: crc = 4fc0a218; size =     11136; name = EFC\R14BUT.RAW
+    file[]: crc = 3f7d1108; size =     17208; name = EFC\R14GEAR.RAW
+    file[]: crc = 4141c01e; size =     13688; name = EFC\R14REV.RAW
+end
+
+
+// English CD / GOG installation
+game[pc-en = base]:
+	languages = en
+	version = DOS
+    anchorfile = LAURA.EXE
+	anchordepth = 1
+    file[]: crc = 405f9483; size =    489015; name = LAURA.EXE; exactonly = true
+    file[]: crc = 7cf7fc01; size =   2469742; name = AVI\COMP.AVI
+    file[]: crc = 274b22b1; size =   3952104; name = AVI\DEAD.AVI
+    file[]: crc = 8fd10b47; size =  29351306; name = AVI\OPEN.AVI
+    file[]: crc = 9b511e0e; size =  57873216; name = AVI\RM01.AVI
+    file[]: crc = 110cec3e; size =  71256964; name = AVI\RM02.AVI
+    file[]: crc = 5e374fcd; size =  12349264; name = AVI\RM03.AVI
+    file[]: crc = bfe3822a; size = 132417778; name = AVI\RM04_05.AVI
+    file[]: crc = 2015a04c; size =  57064050; name = AVI\RM06.AVI
+    file[]: crc = 948208e0; size =  33413658; name = AVI\RM07.AVI
+    file[]: crc = de5163a5; size = 170814094; name = AVI\RM14.AVI
+    file[]: crc = 2fa2f6db; size =  87825168; name = AVI\RM10.AVI
+    file[]: crc = 002104d6; size =  21590836; name = AVI\RM11.AVI
+    file[]: crc = ebf4d5e5; size =  84361320; name = AVI\RM12.AVI
+    file[]: crc = c2d4a632; size =  70997604; name = AVI\RM13.AVI
+    file[]: crc = 70bd21e7; size =    190358; name = BMP\ALLITEMS.BMP
+    file[]: crc = e0d9b913; size =    308280; name = BMP\ATTEN1.BMP
+    file[]: crc = 578728fa; size =    308280; name = BMP\ATTEN2.BMP
+    file[]: crc = f6ad647f; size =    516120; name = BMP\MESSAGES.BMP
+    file[]: crc = a4ccd972; size =     91928; name = BMP\PAUSE.BMP
+    file[]: crc = 35e54f28; size =    180280; name = BMP\TEXT.BMP
+    file[]: crc = 6ddaa5d2; size =      2836; name = DRV\SB16.DIG
+end
+
+
+// German CD
+game[pc-de = base]:
+	languages = de
+	version = DOS
+    anchorfile = LAURA.EXE
+	anchordepth = 1
+    file[]: crc = 5ed1e04d; size =    489575; name = LAURA.EXE; exactonly = true
+    file[]: crc = 5ee63b3b; size =  30430560; name = AVI\OPENG.AVI
+    file[]: crc = 442e17d1; size =  71157536; name = AVI\RM02G.AVI
+    file[]: crc = 27074a09; size = 129379390; name = AVI\RM04_05G.AVI
+    file[]: crc = b50a4f8f; size =  54809004; name = AVI\RM06G.AVI
+    file[]: crc = 1b30d025; size =  32309836; name = AVI\RM07G.AVI
+    file[]: crc = dc21e1b3; size =  87794478; name = AVI\RM10G.AVI
+    file[]: crc = 8ca6ff72; size =  68684350; name = AVI\RM13G.AVI
+    file[]: crc = ed47d9a7; size = 162807236; name = AVI\RM14G.AVI
+    file[]: crc = 008016b5; size =    190358; name = BMP\ALLITEMG.BMP
+    file[]: crc = 19d0bfae; size =    308278; name = BMP\ATTEN1G.BMP
+    file[]: crc = f8701fed; size =    308278; name = BMP\ATTEN2G.BMP
+    file[]: crc = ce3d7f67; size =    429478; name = BMP\MESSAGEG.BMP
+    file[]: crc = e11ef343; size =    101280; name = BMP\PAUSEG.BMP
+    file[]: crc = 861f4b51; size =    249400; name = BMP\TEXTG.BMP
+    file[]: crc = 6ddaa5d2; size =      2836; name = DRV\SB16.DIG
+end
+
+
+// French CD
+game[pc-fr = base]:
+	languages = fr
+	version = DOS
+    anchorfile = LAURA.EXE
+	anchordepth = 1
+    file[]: crc = d2a7189b; size =    489027; name = LAURA.EXE; exactonly = true
+    file[]: crc = 312290e6; size =  34200722; name = AVI\OPENF.AVI
+    file[]: crc = 3b381722; size =  71146054; name = AVI\RM02F.AVI
+    file[]: crc = e4bcaa5f; size = 131189064; name = AVI\RM04_05F.AVI
+    file[]: crc = 2015a04c; size =  57064050; name = AVI\RM06.AVI
+    file[]: crc = 277d2271; size =  32295952; name = AVI\RM07F.AVI
+    file[]: crc = bcd98162; size =  87784926; name = AVI\RM10F.AVI
+    file[]: crc = 34650648; size =  70986676; name = AVI\RM13.AVI
+    file[]: crc = e4233fc0; size = 171240998; name = AVI\RM14F.AVI
+    file[]: crc = 14694fe6; size =    190358; name = BMP\ALLITEMF.BMP
+    file[]: crc = bd88167b; size =    308280; name = BMP\ATTEN1F.BMP
+    file[]: crc = ef27f98c; size =    308280; name = BMP\ATTEN2F.BMP
+    file[]: crc = 9a413697; size =    414668; name = BMP\MESSAGEF.BMP
+    file[]: crc = 89a34644; size =    134596; name = BMP\PAUSEF.BMP
+    file[]: crc = ada4b653; size =    241716; name = BMP\TEXTF.BMP
+    file[]: crc = 6ddaa5d2; size =      2836; name = DRV\SB16.DIG
+end
+
+
+// English Windows CD v1.06
+game[pc-en-win = base]:
+	languages = en
+	version = Windows 1.06
+    anchorfile = win95ds.exe
+	osenv = windows 95
+	audiohw = $(NULL)
+	rootpath = C:\ACCLAIM\WIN95DS\
+	launch = "$(rootpath)\\WIN95DS.EXE"
+    file[]: crc = 9b438c66; size =    308278; name = ATTEN1.BMP
+    file[]: crc = 9a4eb0d3; size =    308278; name = ATTEN2.BMP
+    file[]: crc = 91fcb056; size =    308280; name = ATTEN3.BMP
+    file[]: crc = 69335696; size =    165376; name = DUKDLL95.DLL
+    file[]: crc = 9ec9b9b3; size =    117760; name = WAIL32.DLL
+    file[]: crc = 1d3b8d01; size =    181248; name = WIN95DS.EXE
+    file[]: crc = d0d532a2; size =  35427992; name = AVI\ENDCRED.AVI
+    file[]: crc = 8fd10b47; size =  29351306; name = AVI\OPEN.AVI
+    file[]: crc = 1d1ad2bd; size =  71232012; name = AVI\RM02.AVI
+    file[]: crc = 85dfc8de; size = 132376420; name = AVI\RM04_05.AVI
+    file[]: crc = 0a5cdd40; size =  57052970; name = AVI\RM06.AVI
+    file[]: crc = 5f7d9683; size =  33397482; name = AVI\RM07.AVI
+    file[]: crc = d4670b4e; size =  24828258; name = AVI\RM08.AVI
+    file[]: crc = fa2c80e8; size =  20832900; name = AVI\RM09.AVI
+    file[]: crc = 5156e773; size =  87806036; name = AVI\RM10.AVI
+    file[]: crc = 6fadd0de; size =  70986676; name = AVI\RM13.AVI
+    file[]: crc = ff98497c; size = 170798980; name = AVI\RM14.AVI
+    file[]: crc = 70bd21e7; size =    190358; name = BMP\ALLITEMS.BMP
+    file[]: crc = f6ad647f; size =    516120; name = BMP\MESSAGES.BMP
+    file[]: crc = a4ccd972; size =     91928; name = BMP\PAUSE.BMP
+    file[]: crc = 35e54f28; size =    180280; name = BMP\TEXT.BMP
+end
+
+
+// 
+demo[pc-en-demo]:
+	languages = en
+	version = DOS
+    anchorfile = LAURA.EXE
+	anchordepth = 1
+    file[]: crc = ad9ee571; size =    489611; name = LAURA.EXE; exactonly = true
+    file[]: crc = 6ddaa5d2; size =      2836; name = DRV\SB16.DIG
+    file[]: crc = 118f7427; size =   1859018; name = AVI\ACCLAIM.AVI
+    file[]: crc = 41b268b2; size =   3443178; name = AVI\COMP.AVI
+    file[]: crc = b5157265; size =   5401380; name = AVI\DEAD.AVI
+    file[]: crc = c52e4601; size =   1245654; name = AVI\DEMO.AVI
+    file[]: crc = 4af6f914; size =  46128530; name = AVI\OPEN.AVI
+    file[]: crc = 35792296; size = 132295574; name = AVI\RM10.AVI
+    file[]: crc = 9cb2b7ba; size = 120950920; name = AVI\RM12.AVI
+    file[]: crc = d6ac33e3; size = 103876808; name = AVI\RM13.AVI
+    file[]: crc = 07a3295d; size =   3766056; name = AVI\TBGM.AVI
+    file[]: crc = 577d9e39; size =    190360; name = BMP\ALLITEMS.BMP
+    file[]: crc = 633476e9; size =    166966; name = BMP\CPBG.BMP
+    file[]: crc = 5c600646; size =     83000; name = BMP\CPMIR_0.BMP
+    file[]: crc = 360950f2; size =     83000; name = BMP\CPMIR_1.BMP
+    file[]: crc = 28ae810e; size =     83000; name = BMP\CPMIR_2.BMP
+    file[]: crc = 488829b7; size =     83000; name = BMP\CPMIR_3.BMP
+    file[]: crc = cc20662e; size =     83000; name = BMP\CPMIR_4.BMP
+    file[]: crc = 8d44b6e5; size =     82998; name = BMP\CPTEX_1.BMP
+    file[]: crc = 8a923577; size =     82998; name = BMP\CPTEX_2.BMP
+    file[]: crc = 38a307a8; size =     82998; name = BMP\CPTEX_3.BMP
+    file[]: crc = a30fdb4e; size =     83000; name = BMP\CPTEX_4.BMP
+    file[]: crc = a269644b; size =    249910; name = BMP\ENDBG.BMP
+    file[]: crc = 64159e44; size =     28920; name = BMP\HAND.BMP
+    file[]: crc = 7863de94; size =     82998; name = BMP\HTTEX_0.BMP
+    file[]: crc = 7b693cbc; size =     82998; name = BMP\HTTEX_1.BMP
+    file[]: crc = 5e5d9e4d; size =     82998; name = BMP\HTTEX_2.BMP
+    file[]: crc = f1421c80; size =     82998; name = BMP\HTTEX_3.BMP
+    file[]: crc = 18df19a9; size =     82998; name = BMP\HTTEX_4.BMP
+    file[]: crc = f21f3e53; size =     82998; name = BMP\HTTEX_5.BMP
+    file[]: crc = 035d4879; size =     82998; name = BMP\HTTEX_6.BMP
+    file[]: crc = 86dcee99; size =     82998; name = BMP\HTTEX_7.BMP
+    file[]: crc = 5e42a409; size =     82998; name = BMP\HTTEX_8.BMP
+    file[]: crc = da45b38d; size =     82998; name = BMP\HTTEX_9.BMP
+    file[]: crc = f1c48d78; size =     82998; name = BMP\HTTEX_A.BMP
+    file[]: crc = 51e5a336; size =     82998; name = BMP\HTTEX_B.BMP
+    file[]: crc = 0829b92b; size =     82998; name = BMP\HTTEX_C.BMP
+    file[]: crc = e79364e1; size =     82998; name = BMP\HTTEX_D.BMP
+    file[]: crc = e67ba0af; size =     82998; name = BMP\HTTEX_E.BMP
+    file[]: crc = c17a577b; size =     82998; name = BMP\HTTEX_F.BMP
+    file[]: crc = f6ad647f; size =    516120; name = BMP\MESSAGES.BMP
+    file[]: crc = 91e00406; size =    222264; name = BMP\R13GAME.BMP
+    file[]: crc = 5fc7ffba; size =    308278; name = BMP\RLSGLOGO.BMP
+    file[]: crc = e47d5d76; size =    180278; name = BMP\TEXT.BMP
+    file[]: crc = d27c8c99; size =    307780; name = BMP\TITLEBG.BMP
+    file[]: crc = d62d78b7; size =       648; name = EFC\CLOCK.RAW
+    file[]: crc = 11cd102f; size =     41720; name = EFC\CPBREAK.RAW
+    file[]: crc = 27c47104; size =     62456; name = EFC\DSTART.RAW
+    file[]: crc = a77c253f; size =     51048; name = EFC\ITEMSEL.RAW
+    file[]: crc = a5e88e6a; size =     76250; name = EFC\ITEMUSE.RAW
+    file[]: crc = 4d9c850d; size =     46808; name = EFC\KNIGHT.RAW
+    file[]: crc = c5ee430e; size =    195940; name = EFC\R10AMBI.RAW
+end
+
+end

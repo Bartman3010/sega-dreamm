@@ -5,12 +5,15 @@ desc[com-puyosun]:
 
 name = Puyo Puyo SUN
 icon = com-puyosun.png
+companies = Compile
+releasedate = 1998
+genres = puzzle
+
 machine = pc
 rootpath = C:\COMPILE\PUYOPUYO3
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x16
-filter = sega, puzzle
 
 //
 // filesystem
@@ -34,11 +37,10 @@ end
 // Japanese CD
 //
 game[pc-cd-jp]:
-    name = Japanese CD
+    languages = jp
     anchorfile = puyo3.exe
 	anchordepth = 1
     file[]: crc = 65bac0f9; size =   1186304; name = puyo3.exe
-
     file[]: crc = 65bac0f9; size =   1186304; name = CD\puyo3\puyo3.exe
     file[]: crc = 31a5f8e0; size =   2510428; name = CD\puyo3\BGM\Botsu.wav
     file[]: crc = fdb64984; size =   3406792; name = CD\puyo3\BGM\carbuncl.wav
@@ -152,7 +154,7 @@ end
 // Korean CD
 //
 game[pc-cd-ko]:
-	name = Korean CD
+	languages = kr
 	anchorfile = puyo3.exe
 	anchordepth = 1
 	file[]: crc = 099866e8; size =   1136640; name = PUYO3.EXE
@@ -792,7 +794,8 @@ end
 // Puyo Nexus EN Translation
 //
 game[pc-pn-en]:
-	name = English Puyo Nexus
+	languages = en
+	version = Puyo Nexus
 	anchorfile = puyo3.exe
 	anchordepth = 1
     file[]: crc = 87c6977f; size =   1186304; name = puyo3.exe
@@ -895,15 +898,17 @@ game[pc-pn-en]:
     file[]: crc = 9fabe412; size =    100352; name = SE\title.dat
     file[]: crc = f1db6978; size =    221184; name = SE\WITCH.DAT
     file[]: crc = 66ba4d0d; size =    260096; name = SE\ZOU.DAT
+	
 	EXENAME = puyo3
 	CDLABEL = ""
+	
 end
 
 //
 // Taikenban
 //
-game[pc-demo-jp]:
-	name = Japanese Demo
+demo[pc-demo-jp]:
+	languages = jp
 	anchorfile = puyo3t.exe
 	anchordepth = 1
 	file[]: crc = 3a06b5bb; size =    247808; name = ARLE.DAT
@@ -918,15 +923,18 @@ game[pc-demo-jp]:
     file[]: crc = 4b445a7f; size =     10375; name = SAVEDATA\SAMPLE1.P3D
     file[]: crc = 2b49b66e; size =     10962; name = SAVEDATA\SAMPLE2.P3D
     file[]: crc = 587fa51e; size =      7565; name = SAVEDATA\SAMPLE3.P3D
+	
 	EXENAME = puyo3t
 	CDLABEL = ""
+	
 end
 
 //
 // Taikenban - No Voices
 //
-game[pc-demo-jp-novoice]:
-	name = Japanese Demo (No Voice)
+demo[pc-demo-jp-novoice]:
+	languages = jp
+	version = No Voices
 	anchorfile = puyo3t.exe
 	anchordepth = 1
     file[]: crc = 3ab51fc0; size =    407552; name = GAME_SE.DAT
@@ -937,8 +945,10 @@ game[pc-demo-jp-novoice]:
     file[]: crc = 4b445a7f; size =     10375; name = SAVEDATA\SAMPLE1.P3D
     file[]: crc = 2b49b66e; size =     10962; name = SAVEDATA\SAMPLE2.P3D
     file[]: crc = 587fa51e; size =      7565; name = SAVEDATA\SAMPLE3.P3D
+	
 	EXENAME = puyo3t
 	CDLABEL = ""
+	
 end
 
 end

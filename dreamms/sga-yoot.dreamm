@@ -5,12 +5,15 @@ desc[sga-yoot]:
 
 name = Yoot Tower
 icon = sga-yoot.png
+companies = OPeNBooK9003, SEGA of America
+releasedate = 1999
+genres = strategy
+
 machine = pc
 rootpath = C:\Program Files\YootTower\YootTower
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
 winres = 640x480x16
-filter = sega, strategy
 EXENAME = T2
 CDID = YOOTTOWER
 
@@ -55,7 +58,7 @@ fragment[install-base]:
 end
 
 game[pc-cd-en]:
-	name = English
+	languages = en
 	anchorfile = HE_Art.mov
 	anchordepth = 1
     file[]: crc = 77987199; size =      2673; name = README.txt
@@ -275,9 +278,8 @@ end
 //
 // Installer for Ver. Listed Above
 //
-installer[pc-cd-en-install]:
-	name = English CD Installer
-	imports = install-base
+installer[pc-cd-en-install = install-base]:
+	languages = en
 	installid = pc-cd-en
 	anchorfile = setup.exe
 	anchordepth = 1

@@ -3,14 +3,18 @@
 //
 desc[sga-sonic3d]:
 
-name = Sonic 3D Blast/Flickies' Island
+name = $(NAME) 
+NAME = Sonic 3D Blast / Flickies' Island
 icon = sga-sonic3d.png
+companies = Traveller's Tales, SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC
+genres = action
+
 machine = pc
 rootpath = C:\Sega\Sonic3d
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 95
-filter = sega, action, sonic
 winres = 640x480x16
+
 EXENAME = pcsonic
 SMOOTH = 1
 BLAST = 0
@@ -708,9 +712,10 @@ end
 //
 // Sonic 3D Blast US English CD
 //
-game[pc-cd-en]:
-    name = English CD US
-	imports = common, common-us
+game[pc-cd-en = common, common-us]:
+	NAME = Sonic 3D Blast
+	languages = en
+    version = CD
     anchorfile = pcsonic.exe
 	file[]: crc = 8ac08e6d; size =    825344; name = pcsonic.exe
     file[]: crc = 1583b7dc; size =   4034279; name = sonic_e.hlp
@@ -725,9 +730,10 @@ end
 //
 // Sonic 3D Blast US French CD
 //
-game[pc-cd-fr]:
-    name = French CD US
-	imports = common, common-us
+game[pc-cd-fr = common, common-us]:
+	NAME = Sonic 3D Blast
+	languages = fr
+    version = CD
     anchorfile = pcsonic.exe
 	file[]: crc = 8ac08e6d; size =    825344; name = pcsonic.exe
     file[]: crc = 93bad2ba; size =   3989182; name = SONIC_F.HLP //French
@@ -742,9 +748,10 @@ end
 //
 // Sonic 3D Blast US German CD
 //
-game[pc-cd-ge]:
-    name = German CD US
-	imports = common, common-us
+game[pc-cd-de = common, common-us]:
+	NAME = Sonic 3D Blast
+	languages = de
+    version = CD	
     anchorfile = pcsonic.exe
 	file[]: crc = 8ac08e6d; size =    825344; name = pcsonic.exe
     file[]: crc = 58eb5aa3; size =   3989626; name = SONIC_G.HLP //German
@@ -759,9 +766,10 @@ end
 //
 // Sonic 3D Blast US Spanish CD
 //
-game[pc-cd-sp]:
-    name = Spanish CD US
-	imports = common, common-us
+game[pc-cd-es = common, common-us]:
+	NAME = Sonic 3D Blast
+	languages = es
+    version = CD
     anchorfile = pcsonic.exe
 	file[]: crc = 8ac08e6d; size =    825344; name = pcsonic.exe
     file[]: crc = 652536b0; size =   3443339; name = SONIC_S.HLP //Spanish
@@ -776,9 +784,10 @@ end
 //
 // Sonic 3D Flicky's Island EU English CD
 //
-game[pc-cd-en-eu]:
-    name = English CD EU
-	imports = common, common-eu
+game[pc-cd-en-eu = common, common-eu]:
+	NAME = Sonic 3D Flickies' Island
+	languages = en
+    version = CD
     anchorfile = pcsonic.exe
     file[]: crc = 9f38bcce; size =    825344; name = PCSONIC.EXE
     file[]: crc = b1ed4409; size =   3987305; name = SONIC_E.HLP
@@ -793,9 +802,10 @@ end
 //
 // Sonic 3D Flicky's Island EU French CD
 //
-game[pc-cd-fr-eu]:
-    name = French CD EU
-	imports = common, common-eu
+game[pc-cd-fr-eu = common, common-eu]:
+	NAME = Sonic 3D Flickies' Island
+	languages = fr
+    version = EU CD
     anchorfile = pcsonic.exe
     file[]: crc = 9f38bcce; size =    825344; name = PCSONIC.EXE
     file[]: crc = 93bad2ba; size =   3989182; name = SONIC_F.HLP //French
@@ -810,9 +820,10 @@ end
 //
 // Sonic 3D Flicky's Island EU German CD
 //
-game[pc-cd-ge-eu]:
-    name = German CD EU
-	imports = common, common-eu
+game[pc-cd-de-eu = common, common-eu]:
+	NAME = Sonic 3D Flickies' Island
+	languages = de
+    version = EU CD
     anchorfile = pcsonic.exe
     file[]: crc = 9f38bcce; size =    825344; name = PCSONIC.EXE
     file[]: crc = 58eb5aa3; size =   3989626; name = SONIC_G.HLP //German
@@ -827,9 +838,10 @@ end
 //
 // Sonic 3D Flicky's Island EU Spanish CD
 //
-game[pc-cd-sp-eu]:
-    name = Spanish CD EU
-	imports = common, common-eu
+game[pc-cd-es-eu = common, common-eu]:
+	NAME = Sonic 3D Flickies' Island
+	languages = es
+    version = EU CD
     anchorfile = pcsonic.exe
     file[]: crc = 9f38bcce; size =    825344; name = PCSONIC.EXE
     file[]: crc = 652536b0; size =   3443339; name = SONIC_S.HLP //Spanish
@@ -844,9 +856,10 @@ end
 //
 // Sonic 3D Flicky's Island CH Chinese CD
 //
-game[pc-cd-ch-ch]:
-    name = Chinese CD CH
-	imports = common, common-ch
+game[pc-cd-zh = common, common-ch]:
+	NAME = Sonic 3D Flickies' Island
+    languages = zh
+	version = CD
     anchorfile = pcsonic.exe
     file[]: crc = 436608e8; size =    825344; name = PCSONIC.EXE
     file[]: crc = a0a559e0; size =   3814642; name = SONIC_E.HLP //Chinese?
@@ -858,9 +871,9 @@ game[pc-cd-ch-ch]:
 end
 
 demo[pc-demo]:
-	name = Demo US
+	NAME = Sonic 3D Blast
+	languages = en
 	anchorfile = pcsonic.exe
-	ISDEMO = 1
     file[]: crc = dc3bfb7f; size =    823296; name = PCSONIC.EXE
     file[]: crc = 04534a3e; size =    144184; name = PCSONIC\BONUS0\BACK0.LBM
     file[]: crc = d235e643; size =     41990; name = PCSONIC\BONUS0\BONUSTX0.PCX
@@ -977,3 +990,4 @@ demo[pc-demo]:
 
 end
 
+end

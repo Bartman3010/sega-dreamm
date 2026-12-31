@@ -1,15 +1,18 @@
 //
-// SEGA Puzzle Pack
+// Columns III - SEGA Puzzle Pack
 //
 desc[sga-puzzle-col3]:
 
-name = SEGA Puzzle Pack: Columns III
+name = Columns III
 icon = sga-puzzlepack-col3.png
+companies = SEGA of America, Reptilia Design
+releasedate = 1999
+genres = puzzle
+
 machine = pc
 rootpath = C:\Sega\
 launch = "$(rootpath)\$(EXENAME).exe"
 osenv = windows 98
-filter = sega, puzzle
 winres = 640x480x16
 
 //
@@ -21,10 +24,11 @@ mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD
 mount[]: vpath = D:\Puzzle_Pack; srcpath = $(ifsinstallpath)\CD
 
 //
-// Columns 3
+// Columns 3 (SEGA Puzzle Pack)
 //
 game[pc-cd-c3]:
-    name = English CD
+    languages = en
+	version = SEGA Puzzle Pack
     anchorfile = Columns3.exe
 	anchordepth = 2
     file[]: crc = edd9263d; size =    901120; name = Columns3.exe
@@ -42,10 +46,11 @@ game[pc-cd-c3]:
 end
 
 //
-// Columns 3 EXPERT Software
+// Columns 3 EXPERT Software (SEGA Puzzle Pack)
 //
 game[pc-cd-c3-expert]:
-    name = English CD EXPERT Software
+    languages = en
+	version = SEGA Puzzle Pack (EXPERT Software)
     anchorfile = Columns3.exe
 	anchordepth = 2
     file[]: crc = edd9263d; size =    901120; name = Columns3.exe
