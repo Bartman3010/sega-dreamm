@@ -7,6 +7,7 @@ Supported Games:
 |Bug Too!|Windows 95|US, EU|Playable (With Minor Issues)|
 |Comix Zone|Windows 3.1, Windows 95|US|Playable (With Minor Issues)|
 |Cyber Troopers - Virtual On|Windows 95|US, JP Demo|Playable (With Major Issues)|
+|D the Game|MS-DOS, Windows 95|EN, FR, DE (MS-DOS), EN (Win95)|Playable|
 |Daytona USA| Windows 95|US, US Demo, JP, JP Demo|Playable (With Minor Issues)|
 |Daytona USA Deluxe|Windows 95|US, US Special Edition, Demo CD, US Expert Software, Europe, Taiwan, JP Demo|Playable (With Minor Issues)|
 |Ecco the Dolphin|Windows 3.1, Windows 95|US, Packard Bell OEM|Playable|
@@ -46,3 +47,5 @@ Bartman3010
 JeffCharizardFlame
 
 CookieMonster123
+
+exmensa
