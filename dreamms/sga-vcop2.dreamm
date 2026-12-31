@@ -175,7 +175,7 @@ end
 // English US CD
 //
 game[pc-cd-en]:
-	NAME = Virtua Squad
+	NAME = Virtua Squad 2
 	languages = en
 	version = CD
 	imports = common
@@ -200,7 +200,7 @@ end
 // Japanese CD
 //
 game[pc-cd-jp]:
-	NAME = Virtua Cop
+	NAME = Virtua Cop 2
 	languages = jp
 	version = CD
 	imports = common
@@ -224,7 +224,7 @@ game[pc-cd-jp]:
 end
 
 demo[pc-en]:
-	NAME = Virtua Squad
+	NAME = Virtua Squad 2
 	languages = en
 	anchorfile = PPJ2DDUD.EXE
 	anchordepth = 2
@@ -282,7 +282,7 @@ demo[pc-en]:
 end
 
 demo[jp-en]:
-	NAME = Virtua Cop
+	NAME = Virtua Cop 2
 	languages = jp, en
 	anchorfile = PPJ2DDJD.EXE
 	anchordepth = 2
