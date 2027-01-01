@@ -5472,7 +5472,7 @@ end
 game[pc-cd-en = common, registry-retail]:
 	NAME = Deluxe
 	languages = en 
-	version = 1.08E CD
+	version = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 43d77086; size =       484; name = DAYTONA USA Deluxe.cnt
@@ -5487,7 +5487,7 @@ end
 game[pc-cd-fr = common, registry-retail]:
 	NAME = Deluxe
 	languages = fr 
-	version = 1.08E CD
+	version = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 1522abbe; size =       545; name = DAYTONA USA Deluxe.cnt
@@ -5503,7 +5503,7 @@ end
 game[pc-cd-de = common, registry-retail]:
 	NAME = Deluxe
 	languages = de 
-	version = 1.08E CD
+	version = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 8298fc14; size =       497; name = DAYTONA USA Deluxe.cnt
@@ -5519,7 +5519,7 @@ end
 game[pc-cd-es = common, registry-retail]:
 	NAME = Deluxe
 	languages = es 
-	version = 1.08E CD
+	version = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 56ef693a; size =       608; name = DAYTONA USA Deluxe.cnt
