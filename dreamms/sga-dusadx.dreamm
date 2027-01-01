@@ -6,7 +6,7 @@ desc[sga-dusadx]:
 name = Daytona USA $(NAME)
 NAME = Deluxe
 icon = sga-dusadx.png
-companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC
+companies = SEGA
 releasedate = 1997
 genres = racing, arcade
 

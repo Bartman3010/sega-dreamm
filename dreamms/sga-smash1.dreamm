@@ -91,7 +91,7 @@ end
 
 game[pc-cd-en-expert]:
 	languages = en
-	version = 1.00.000 EXPERT Software
+	version = 1.00.000, EXPERT Software
 	anchorfile = Smash.pdf
 	anchordepth = 1
 	file[]: crc = B45BA575; size =  917504; name = Smash.exe
@@ -127,7 +127,7 @@ end
 //
 game[pc-cd-en-twin-activision]:
 	languages = en
-	version = 1.00.000 Twin Pack Activision
+	version = 1.00.000, Twin Pack Activision
 	anchorfile = Patch.exe
 	anchordepth = 1
 	file[]: crc = dc0051c7; size =    917504; name = PATCH.EXE

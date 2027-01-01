@@ -51,7 +51,7 @@ end
 //
 game[pc-cd-mbm-expert]:
     languages = en
-	version = SEGA Puzzle Pack (EXPERT Software)
+	version = SEGA Puzzle Pack - EXPERT Software
     anchorfile = Robotnik.exe
 	anchordepth = 2
     file[]: crc = 88ed5662; size =    901120; name = Robotnik.exe

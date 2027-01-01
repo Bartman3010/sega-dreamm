@@ -5,7 +5,7 @@ desc[sga-sonicr]:
 
 name = Sonic R
 icon = sga-sonicr.png
-companies = Traveller's Tales, SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC
+companies = Traveller's Tales, SEGA
 releasedate = 1998
 genres = racing
 
@@ -1320,7 +1320,7 @@ end
 //
 game[pc-cd-us-en-expert = common, us-cd-common, english-common]:
     languages = en
-	version = CD (No Music)
+	version = CD - No Music
     anchorfile = sonicr.exe
   
 end
@@ -1330,7 +1330,7 @@ end
 //
 game[pc-cd-us-fr-expert = common, us-cd-common, french-common]:
     languages = fr
-	version = CD (No Music)
+	version = CD - No Music
     anchorfile = sonicr.exe
   
 end
@@ -1340,7 +1340,7 @@ end
 //
 game[pc-cd-us-de-expert = common, us-cd-common, german-common]:
     languages = de
-	version = CD (No Music)
+	version = CD - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1350,7 +1350,7 @@ end
 //
 game[pc-cd-us-es-expert = common, us-cd-common, spanish-common, spanish-rev00]:
     languages = es
-	version = CD REV00 (No Music)
+	version = CD REV00 - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1360,7 +1360,7 @@ end
 //
 game[pc-cd-us-it-expert = common, us-cd-common, italian-common]:
     languages = it
-	version = CD (No Music)
+	version = CD - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1414,11 +1414,11 @@ game[pc-cd-eu-es-rv0 = common, eu-cd-common, spanish-common, spanish-rev00]:
 end
 
 //
-// Sonic R Spanish REV00 CD eu (No Music)
+// Sonic R Spanish REV00 CD eu - No Music
 //
 game[pc-cd-eu-es-rv0-xplosiv = common, eu-cd-common, spanish-common, spanish-rev00]:
     languages = es
-	version = EU CD REV00 (No Music)
+	version = EU CD REV00 - No Music
     anchorfile = sonicr.exe
   
 end
@@ -1452,7 +1452,7 @@ end
 //
 game[pc-cd-eu-it-xplosiv = common, eu-cd-common, italian-common]:
     languages = it
-	version = EU CD (No Music)
+	version = EU CD - No Music
     anchorfile = sonicr.exe
   
 end
@@ -1470,11 +1470,11 @@ game[pc-cd-eu-en-rev1 = common, eu-cd-common-rev1, english-common]:
 end
 
 //
-// Sonic R English CD EU REV1 (No Music)
+// Sonic R English CD EU REV1 - No Music
 //
 game[pc-cd-eu-en-rev1-xplosiv = common, eu-cd-common-rev1, english-common]:
     languages = en
-	version = EU CD REV1 (No Music)
+	version = EU CD REV1 - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1492,11 +1492,11 @@ game[pc-cd-eu-fr-rev1 = common, eu-cd-common-rev1, french-common]:
 end
 
 //
-// Sonic R French CD EU REV1 (No Music)
+// Sonic R French CD EU REV1 - No Music
 //
 game[pc-cd-eu-fr-rev1-xplosiv = common, eu-cd-common-rev1, french-common]:
     languages = fr
-	version = EU CD REV1 (No Music)
+	version = EU CD REV1 - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1514,11 +1514,11 @@ game[pc-cd-eu-de-rev1 = common, eu-cd-common-rev1, german-common]:
 end
 
 //
-// Sonic R German CD eu REV1 (No Music)
+// Sonic R German CD eu REV1 - No Music
 //
 game[pc-cd-eu-de-rev1-xplosiv = common, eu-cd-common-rev1, german-common]:
     languages = de
-	version = EU CD REV1 (No Music)
+	version = EU CD REV1 - No Music
     anchorfile = sonicr.exe
   
 end
@@ -1536,11 +1536,11 @@ game[pc-cd-eu-es-rev1 = common, eu-cd-common-rev1, spanish-common, spanish-rev01
 end
 
 //
-// Sonic R Spanish REV01 CD eu (No Music)
+// Sonic R Spanish REV01 CD eu - No Music
 //
 game[pc-cd-eu-sp-rev1-xplosiv = common, eu-cd-common-rev1, spanish-common, spanish-rev01]:
     languages = es
-	version = EU CD REV1 (No Music)
+	version = EU CD REV1 - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1558,11 +1558,11 @@ game[pc-cd-eu-it-rev1 = common, eu-cd-common-rev1, italian-common]:
 end
 
 //
-// Sonic R Italian CD eu REV1 (No Music)
+// Sonic R Italian CD eu REV1 - No Music
 //
 game[pc-cd-eu-it-rev1-xplosiv = common, eu-cd-common-rev1, italian-common]:
     languages = it
-	version = EU CD REV1 (No Music)
+	version = EU CD REV1 - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1581,11 +1581,11 @@ end
 
 
 //
-// Sonic R Japanese CD eu REV1 (No Music)
+// Sonic R Japanese CD eu REV1 - No Music
 //
 game[pc-cd-eu-jp-rev1-xsplosiv = common, eu-cd-common-rev1, japanese-common]:
     languages = jp
-	version = EU CD REV1 (No Music)
+	version = EU CD REV1 - No Music
     anchorfile = sonicr.exe
 
 end
@@ -1607,7 +1607,7 @@ end
 //
 game[pc-cd-jp-jp = common, japanese-common, jp-cd-common]:
     languages = jp
-	version = Japanese
+	version = JP, CD
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7
@@ -1619,7 +1619,7 @@ end
 //
 game[pc-cd-jp-fr = common, french-common, jp-cd-common]:
     languages = fr
-	version = Japanese
+	version = JP, CD
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1631,7 +1631,7 @@ end
 //
 game[pc-cd-jp-de = common, german-common, jp-cd-common]:
     languages = de
-	version = Japanese
+	version = JP, CD
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1643,7 +1643,7 @@ end
 //
 game[pc-cd-jp-es = common, spanish-common, jp-cd-common, spanish-rev01]:
     languages = es
-	version = Japanese
+	version = JP, CD
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1655,7 +1655,7 @@ end
 //
 game[pc-cd-jp-it = common, italian-common, jp-cd-common]:
     languages = it
-	version = Japanese
+	version = JP, CD
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1711,7 +1711,7 @@ end
 
 demo[pc-jp-jpdemo = common-demo, japanese-common-demo]:
 	languages = jp
-	version = Japanese
+	version = JP, CD
     anchorfile = sonicr.exe
 
 	
@@ -1719,35 +1719,35 @@ end
 
 demo[pc-en-jpdemo = common-demo, english-common-demo]:
 	languages = en
-	version = Japanese
+	version = JP, CD
     anchorfile = sonicr.exe
 
 end
 
 demo[pc-fr-jpdemo = common-demo, french-common-demo]:
 	languages = fr
-	version = Japanese
+	version = JP, CD
     anchorfile = sonicr.exe
 
 end
 
 demo[pc-de-jpdemo = common-demo, german-common-demo]:
 	languages = de
-	version = Japanese
+	version = JP, CD
     anchorfile = sonicr.exe
 
 end
 
 demo[pc-it-jpdemo = common-demo, italian-common-demo]:
 	languages = it
-	version = Japanese
+	version = JP, CD
     anchorfile = sonicr.exe
 
 end
 
 demo[pc-es-jpdemo = common-demo, spanish-common-demo]:
 	languages = es
-	version = Japanese
+	version = JP, CD
     anchorfile = sonicr.exe
 
 end

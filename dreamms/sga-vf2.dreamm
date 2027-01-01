@@ -5,7 +5,7 @@ desc[sga-vf2]:
 
 name = Virtua Fighter 2
 icon = sga-vf2.png
-companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC, SEGA AM2
+companies = SEGA, SEGA AM2
 releasedate = 1997
 genres = fighting, arcade
 
@@ -1790,7 +1790,8 @@ end
 // English Demo
 //
 game[pc-en-demo]:
-	name = English Sample Version
+	languages = en
+	version = Sample
 	anchorfile = VF2DEMO.EXE
 	anchordepth = 1
     file[]: crc = 2a6c9195; size =    153600; name = AKI_FACE.BIN
@@ -1920,8 +1921,9 @@ end
 //
 // Japanese Demo
 //
-game[pc-jp-demo]:
-	name = Japanese Sample Version
+demo[pc-jp-demo]:
+	languages = jp 
+	version = Sample
 	anchorfile = VF2DEMO.EXE
 	anchordepth = 1
     file[]: crc = aa5aeee5; size =      1152; name = ARROW8.BIN

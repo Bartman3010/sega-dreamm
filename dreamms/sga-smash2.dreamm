@@ -5,7 +5,7 @@ desc[sga-smash2]:
 
 name = SEGA Smash Pack 2
 icon = sga-smash2.png
-companies = SEGA of America, Reptilia Design
+companies = SEGA of America, Reptilia Design, Activision
 releasedate = 2000
 genres = action, puzzle
 
@@ -84,7 +84,7 @@ end
 //
 game[pc-cd-en-activision]:
 	languages = en
-    version = 1.00.000 Activision
+    version = 1.00.000
     anchorfile = Smash2.exe
 	anchordepth = 1
     file[]: name = Comix Zone.txt

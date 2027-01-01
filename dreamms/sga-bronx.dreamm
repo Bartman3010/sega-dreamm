@@ -5,7 +5,7 @@ desc[sga-bronx]:
 
 name = Last Bronx
 icon = sga-bronx.png
-companies = SEGA AM3, SEGA PC, H.I.C., SEGA Enterprises Ltd., SEGA Entertainment Inc.
+companies = SEGA AM3, H.I.C., SEGA
 releasedate = 1998
 genres = fighting
 
@@ -448,7 +448,7 @@ end
 //
 game[pc-cd-en-us = common, exe-us]:
 	languages = en
-    version = US CD V1.0.0.0
+    version = US CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -465,7 +465,7 @@ end
 //
 game[pc-cd-fr-us = common, exe-us]:
 	languages = fr
-    version = US CD V1.0.0.0
+    version = US CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -482,7 +482,7 @@ end
 //
 game[pc-cd-de-us = common, exe-us]:
 	languages = de
-    version = US CD V1.0.0.0
+    version = US CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -500,7 +500,7 @@ end
 //Last Bronx CD US Spanish
 game[pc-cd-es-us = common, exe-us]:
 	languages = es
-    version = US CD V1.0.0.0
+    version = US CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 
@@ -517,7 +517,7 @@ end
 //
 game[pc-cd-en-eu = common, exe-eu]:
 	languages = en
-    version = EU CD V1.0.0.0
+    version = EU CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 	
@@ -533,7 +533,7 @@ end
 //
 game[pc-cd-fr-eu = common, exe-eu]:
 	languages = fr
-    version = EU CD V1.0.0.0
+    version = EU CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 	
@@ -550,7 +550,7 @@ end
 //
 game[pc-cd-de-eu = common, exe-eu]:
 	languages = de
-    version = EU CD V1.0.0.0
+    version = EU CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 	
@@ -566,7 +566,8 @@ end
 // Last Bronx Spanish CD EU
 //
 game[pc-cd-es-eu = common, exe-eu]:
-    name = Spanish EU CD V1.0.0.0
+    languages = es 
+	version = EU CD 1.0.0.0
     anchorfile = LB.exe
 	anchordepth = 1
 	
@@ -582,7 +583,7 @@ end
 // English Demo
 //
 demo[pc-en-demo]:
-	name = English Demo
+	languages = en
 	anchorfile = lbdemo.exe
     file[]: crc = 4ea65746; size =   1048576; name = BACK0.IMG
     file[]: crc = 4fb19f7b; size =    349524; name = COMMON.IMG
@@ -695,7 +696,7 @@ end
 // Japanese Demo
 //
 demo[pc-jp-demo]:
-	name = Japanese Demo
+	languages = jp
 	anchorfile = lbdemo.exe
     file[]: crc = 4ea65746; size =   1048576; name = BACK0.IMG
     file[]: crc = 4fb19f7b; size =    349524; name = COMMON.IMG

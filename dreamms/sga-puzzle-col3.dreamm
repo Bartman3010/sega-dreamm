@@ -5,7 +5,7 @@ desc[sga-puzzle-col3]:
 
 name = Columns III
 icon = sga-puzzlepack-col3.png
-companies = SEGA of America, Reptilia Design
+companies = SEGA of America, Reptilia Design, Vic Tokai
 releasedate = 1999
 genres = puzzle
 
@@ -22,6 +22,13 @@ mount[]: vpath = C:\; srcpath = $(ifsdeltapath); writable = true
 mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 mount[]: vpath = D:\; srcpath = $(ifsinstallpath)\CD
 mount[]: vpath = D:\Puzzle_Pack; srcpath = $(ifsinstallpath)\CD
+
+//
+// regarding player count
+//
+warning[players]:
+    text = This version of Columns III only supports up to two players simultaneously. The 3-5 player modes are not accessible.
+end
 
 //
 // Columns 3 (SEGA Puzzle Pack)
@@ -50,7 +57,7 @@ end
 //
 game[pc-cd-c3-expert]:
     languages = en
-	version = SEGA Puzzle Pack (EXPERT Software)
+	version = SEGA Puzzle Pack - EXPERT Software
     anchorfile = Columns3.exe
 	anchordepth = 2
     file[]: crc = edd9263d; size =    901120; name = Columns3.exe

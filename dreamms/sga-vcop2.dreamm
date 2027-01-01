@@ -6,7 +6,7 @@ desc[sga-vcop2]:
 name = $(NAME)
 NAME = Virtua Cop 2 / Virtua Squad 2
 icon = sga-vcop2.png
-companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA AM2, SEGA PC
+companies = SEGA, SEGA AM2
 releasedate = 1997
 genres = arcade
 
@@ -17,6 +17,7 @@ osenv = windows 95
 winres = 640x480x16
 EXENAME = PPJ2DD
 CDID = VCOP2
+CD = YES
 
 //
 // filesystem

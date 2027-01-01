@@ -5,7 +5,7 @@ desc[sga-sonicss]:
 
 name = Sonic the Hedgehog The Screen Saver
 icon = sga-sonicss.png
-companies = Sonic Team, SEGA PC
+companies = Sonic Team, SEGA
 releasedate = 1996
 genres = multimedia
 
@@ -25,7 +25,7 @@ INIPATH = $$(rootpath)\SONICSS\SCRNSVR.INI
 // filesystem
 //
 mount[]: vpath = C:\; srcpath = $(ifsdeltapath); writable = true
-mount[]: vpath = $(rootpath); srcpath = C:\Sega\SONICSS\SONICSS
+mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 
 //
 // System File
@@ -457,7 +457,7 @@ game[pc-en = icon]:
     file[]: crc = b0cd081c; size =     13864; name = SOUND\SE\S3_AB.WAV
     file[]: crc = be716d8a; size =      3419; name = SOUND\SE\S3_BA.WAV
     file[]: crc = 8f0b3172; size =      3078; name = SOUND\SE\S3_BB.WAV
-	file[]: crc = 06C4450A; size = 26220; name = SONICSS\SONICSS.SCR
+	file[]: crc = 06C4450A; size = 26220; name = SONICSS.SCR
     file[]: crc = 17f5096c; size =      1420; name = S3L.BSS
     file[]: crc = c43947fd; size =      1420; name = S3S.BSS
     file[]: crc = 0e9fbf8d; size =      1420; name = S4L.BSS
@@ -466,47 +466,45 @@ game[pc-en = icon]:
     file[]: crc = 85faf89b; size =      1428; name = S5S.BSS
     file[]: crc = ead0b314; size =      1432; name = S6L.BSS
     file[]: crc = 47e80a57; size =      1432; name = S6S.BSS
-    file[]: crc = ea662962; size =     27136; name = SONICSS\BCSTCTL.DLL
-    file[]: crc = e26644f3; size =     27040; name = SONICSS\BGMFILE.EXE
-    file[]: crc = 7d74900e; size =     12260; name = SONICSS\EDITORSB.BMP
-    file[]: crc = 4fee4468; size =      4608; name = SONICSS\EFFECT01.SSL
-    file[]: crc = cdbf002a; size =      4608; name = SONICSS\EFFECT02.SSL
-    file[]: crc = 189559c9; size =      4608; name = SONICSS\EFFECT03.SSL
-    file[]: crc = a5b0f65f; size =      4608; name = SONICSS\EFFECT04.SSL
-    file[]: crc = db03444b; size =      4608; name = SONICSS\EFFECT05.SSL
-    file[]: crc = c992782b; size =      4608; name = SONICSS\EFFECT06.SSL
-    file[]: crc = 56eff6ca; size =      4608; name = SONICSS\EFFECT07.SSL
-    file[]: crc = aac4cca9; size =      4608; name = SONICSS\EFFECT08.SSL
-    file[]: crc = 23708cf5; size =      4608; name = SONICSS\EFFECT09.SSL
-    file[]: crc = 207b565c; size =      4608; name = SONICSS\EFFECT10.SSL
-    file[]: crc = bda001ef; size =      4608; name = SONICSS\EFFECT11.SSL
-    file[]: crc = b2cdf3a7; size =      4608; name = SONICSS\EFFECT12.SSL
-    file[]: crc = fe0afc0f; size =      4608; name = SONICSS\EFFECT13.SSL
-    file[]: crc = ce7329a5; size =      4608; name = SONICSS\EFFECT14.SSL
-    file[]: crc = 6150c259; size =      4608; name = SONICSS\EFFECT15.SSL
-    file[]: crc = 126e9507; size =      4608; name = SONICSS\EFFECT16.SSL
-    file[]: crc = 25485359; size =    329216; name = SONICSS\SCRNSVR.EXE
-//    file[]: crc = 1ae9459a; size =      4286; name = SONICSS\SCRNSVR.ico
-//    file[]: crc = f8914277; size =       125; name = SONICSS\SCRNSVR.INI
-    file[]: crc = 3d5fb541; size =    115200; name = SONICSS\SCRNSVR2.DLL
-    file[]: crc = d2eb4997; size =    103794; name = SONICSS\SCRNSVRC.DLL
-    file[]: crc = e52943eb; size =      6151; name = SONICSS\SONIC.HLP
-    file[]: crc = ae350fa0; size =      4673; name = SONICSS\SONIC2.HLP
-    file[]: crc = 353232d7; size =    311296; name = SONICSS\SS.DLL
-    file[]: crc = 53c50a4c; size =     38912; name = SONICSS\SSC.DLL
-    file[]: crc = 6ea7dcf7; size =    564736; name = SONICSS\SSCATALG.DLL
-    file[]: crc = 80d1fe2d; size =    564736; name = SONICSS\SSCL.DLL
-    file[]: crc = fdf0cf91; size =    126976; name = SONICSS\SSIA0100.DLL
-    file[]: crc = 3c0d36e4; size =    126976; name = SONICSS\SSIA0100.IAL
-    file[]: crc = a3715166; size =    534528; name = SONICSS\SSSS0100.SSL
-    file[]: crc = e759f8e4; size =    528384; name = SONICSS\SSSS0200.SSL
-    file[]: crc = d96a8de2; size =    507904; name = SONICSS\SSSS0300.SSL
-    file[]: crc = 17d03a4e; size =    484864; name = SONICSS\SSSS0400.SSL
-    file[]: crc = dd2f543d; size =    483840; name = SONICSS\SSSS1000.SSL
-    file[]: crc = e87f6e11; size =    351744; name = SONICSS\SSSS2000.SSL
-    file[]: crc = 4f5e8193; size =    571904; name = SONICSS\SSSS3000.SSL
-    file[]: crc = 72cd1c81; size =    429056; name = SONICSS\SSSS4000.SSL
-    file[]: crc = 06cd7c71; size =     77880; name = SONICSS\START-UP.BMP
+    file[]: crc = ea662962; size =     27136; name = BCSTCTL.DLL
+    file[]: crc = e26644f3; size =     27040; name = BGMFILE.EXE
+    file[]: crc = 7d74900e; size =     12260; name = EDITORSB.BMP
+    file[]: crc = 4fee4468; size =      4608; name = EFFECT01.SSL
+    file[]: crc = cdbf002a; size =      4608; name = EFFECT02.SSL
+    file[]: crc = 189559c9; size =      4608; name = EFFECT03.SSL
+    file[]: crc = a5b0f65f; size =      4608; name = EFFECT04.SSL
+    file[]: crc = db03444b; size =      4608; name = EFFECT05.SSL
+    file[]: crc = c992782b; size =      4608; name = EFFECT06.SSL
+    file[]: crc = 56eff6ca; size =      4608; name = EFFECT07.SSL
+    file[]: crc = aac4cca9; size =      4608; name = EFFECT08.SSL
+    file[]: crc = 23708cf5; size =      4608; name = EFFECT09.SSL
+    file[]: crc = 207b565c; size =      4608; name = EFFECT10.SSL
+    file[]: crc = bda001ef; size =      4608; name = EFFECT11.SSL
+    file[]: crc = b2cdf3a7; size =      4608; name = EFFECT12.SSL
+    file[]: crc = fe0afc0f; size =      4608; name = EFFECT13.SSL
+    file[]: crc = ce7329a5; size =      4608; name = EFFECT14.SSL
+    file[]: crc = 6150c259; size =      4608; name = EFFECT15.SSL
+    file[]: crc = 126e9507; size =      4608; name = EFFECT16.SSL
+    file[]: crc = 25485359; size =    329216; name = SCRNSVR.EXE
+    file[]: crc = 3d5fb541; size =    115200; name = SCRNSVR2.DLL
+    file[]: crc = d2eb4997; size =    103794; name = SCRNSVRC.DLL
+    file[]: crc = e52943eb; size =      6151; name = SONIC.HLP
+    file[]: crc = ae350fa0; size =      4673; name = SONIC2.HLP
+    file[]: crc = 353232d7; size =    311296; name = SS.DLL
+    file[]: crc = 53c50a4c; size =     38912; name = SSC.DLL
+    file[]: crc = 6ea7dcf7; size =    564736; name = SSCATALG.DLL
+    file[]: crc = 80d1fe2d; size =    564736; name = SSCL.DLL
+    file[]: crc = fdf0cf91; size =    126976; name = SSIA0100.DLL
+    file[]: crc = 3c0d36e4; size =    126976; name = SSIA0100.IAL
+    file[]: crc = a3715166; size =    534528; name = SSSS0100.SSL
+    file[]: crc = e759f8e4; size =    528384; name = SSSS0200.SSL
+    file[]: crc = d96a8de2; size =    507904; name = SSSS0300.SSL
+    file[]: crc = 17d03a4e; size =    484864; name = SSSS0400.SSL
+    file[]: crc = dd2f543d; size =    483840; name = SSSS1000.SSL
+    file[]: crc = e87f6e11; size =    351744; name = SSSS2000.SSL
+    file[]: crc = 4f5e8193; size =    571904; name = SSSS3000.SSL
+    file[]: crc = 72cd1c81; size =    429056; name = SSSS4000.SSL
+    file[]: crc = 06cd7c71; size =     77880; name = START-UP.BMP
 	file[]: crc = e53d4b18; size =       766; name = ICON\EDIT.ICO
     file[]: crc = e8155409; size =       766; name = ICON\I_EGG.ICO
     file[]: crc = 68b81d44; size =       766; name = ICON\I_EGG2.ICO

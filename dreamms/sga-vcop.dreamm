@@ -6,7 +6,7 @@ desc[sga-vcop]:
 name = $(NAME)
 NAME = Virtua Cop/Virtua Squad
 icon = sga-vcop.png
-companies = SEGA AM2, SEGA AM4, SEGA PC, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+companies = SEGA AM2, SEGA AM4, SEGA
 releasedate = 1996
 genres = arcade
 

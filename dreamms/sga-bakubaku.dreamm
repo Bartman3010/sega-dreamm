@@ -5,7 +5,7 @@ desc[sga-bakubaku]:
 
 name = Baku Baku Animal
 icon = sga-bakubaku.png
-companies = SEGA AM3, SEGA PC, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+companies = SEGA AM3, SEGA
 releasedate = 1996
 genres = puzzle
 
@@ -222,8 +222,8 @@ end
 //
 // Baku Baku Animal US CD German
 //
-game[pc-cd-ge = common]:
-	languages = ge
+game[pc-cd-de = common]:
+	languages = de
     version = CD
     anchorfile = BAKU.ICO
     file[]: crc = d909f6df; size =       398; name = BAKU.CNT
@@ -259,8 +259,8 @@ end
 //
 // Baku Baku Animal US CD Spanish
 //
-game[pc-cd-sp = common]:
-	languages = sp
+game[pc-cd-es = common]:
+	languages = es
     version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 62ddd4d3; size =       477; name = BAKU.CNT

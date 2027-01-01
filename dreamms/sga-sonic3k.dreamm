@@ -5,7 +5,7 @@ desc[sga-sonic3k]:
 
 name = Sonic & Knuckles Collection
 icon = sga-sonic3k.png
-companies = H.I.C., USP, SEGA Enterprises Ltd., SEGA Entertainment Inc.
+companies = H.I.C., USP, SEGA
 releasedate = 1997
 genres = action
 
@@ -396,6 +396,7 @@ end
 //
 game[pc-jp-en = pc-jp-common]:
     languages = en
+	version = JP
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 0
@@ -411,6 +412,7 @@ end
 //
 game[pc-jp-fr = pc-jp-common]:
     languages = fr
+	version = JP
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 1
@@ -426,6 +428,7 @@ end
 //
 game[pc-jp-de = pc-jp-common]:
     languages = de
+	version = JP
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 2
@@ -441,6 +444,7 @@ end
 //
 game[pc-jp-es = pc-jp-common]:
     languages = es
+	version = JP
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 3

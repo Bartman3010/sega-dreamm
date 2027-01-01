@@ -5,7 +5,7 @@ desc[sga-soniccd]:
 
 name = Sonic CD
 icon = sga-soniccd.png
-companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC, Intel, H.I.C.
+companies = SEGA, Intel, H.I.C.
 releasedate = 1996
 genres = action
 
@@ -18,6 +18,7 @@ EXENAME = soniccd
 CDID = SONICPC
 DEBUGGER = $(NULL)
 SOUNDQUALITY = GOOD
+
 //
 // filesystem
 //

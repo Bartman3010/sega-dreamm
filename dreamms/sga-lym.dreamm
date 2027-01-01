@@ -220,7 +220,8 @@ end
 // Lose Your Marbles Enhanced Edition
 //
 game[pc-cd-puzzlepack = puzzlepack]:
-    name = English CD Enhanced Edition
+    languages = en
+	version = 4.70.00, CD, Enhanced Edition
     anchorfile = marbles.exe
 	
 	file[]: name = CD\CDDA.SOU; cdda = 180/181/159/179/180/182/180/4	    
@@ -232,7 +233,6 @@ end
 //
 installer[pc-cd-4.70.00-install = install-base-cd-pp]:
 	installid = pc-cd-puzzlepack
-	name = Puzzle Pack
 	anchorfile = OTTO.EXE
 	anchordepth = 1
 	file[]: crc = 38536c37; size =    286699; name = CD\LYM\_INST32I.EX_
@@ -258,6 +258,7 @@ end
 
 game[pc-1.0.0.5]:
     languages = en
+	version = 1.0.0.5, Standard Edition
     anchorfile = o_splash.bmp
     file[]: crc = d000a32d; size =     17756; name = 16.wav
     file[]: crc = b6a50483; size =     23684; name = 2.WAV
@@ -381,7 +382,6 @@ end
 // Installer for Standard Listed Above
 //
 installer[pc-1.0.0.5-install = install-base]:
-	version = Standard
 	installid = pc-1.0.0.5
 	anchorfile = otto.exe
     file[]: crc = 38536c37; size =    286699; name = CD\_INST32I.EX_

@@ -5,7 +5,7 @@ desc[sga-bugtoo]:
 
 name = Bug Too!
 icon = sga-bugtoo.png
-companies = SEGA Enterprises Ltd., SEGA Entertainment Inc., Realtime Associates, Beam Software, SegaSoft
+companies = SEGA, Realtime Associates, Beam Software, SegaSoft
 releasedate = 1997
 genres = action
 
@@ -158,7 +158,8 @@ end
 // Bug Too! (Europe)
 //
 game[pc-en-cd-eu = common]:
-    name = English EU
+    languages = en
+	version = EU, CD
     anchorfile = ANCNTSEL.BFF
 	anchordepth = 1
     file[]: crc = 2d0056f4; size =    628736; name = BUGTOO!.EXE
@@ -176,7 +177,8 @@ end
 // Bug Too! (USA)
 //
 game[pc-en-cd-us = common]:
-    name = English US
+    languages = en
+	version = CD
     anchorfile = ANCNTSEL.BFF
 	anchordepth = 1
     file[]: crc = EEC5A580; size =    629760; name = BUGTOO!.EXE

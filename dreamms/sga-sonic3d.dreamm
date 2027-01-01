@@ -6,7 +6,8 @@ desc[sga-sonic3d]:
 name = $(NAME) 
 NAME = Sonic 3D Blast / Flickies' Island
 icon = sga-sonic3d.png
-companies = Traveller's Tales, SEGA Enterprises Ltd., SEGA Entertainment Inc., SEGA PC
+companies = Traveller's Tales, SEGA
+releasedate = 1997
 genres = action
 
 machine = pc
@@ -787,7 +788,7 @@ end
 game[pc-cd-en-eu = common, common-eu]:
 	NAME = Sonic 3D Flickies' Island
 	languages = en
-    version = CD
+    version = EU CD
     anchorfile = pcsonic.exe
     file[]: crc = 9f38bcce; size =    825344; name = PCSONIC.EXE
     file[]: crc = b1ed4409; size =   3987305; name = SONIC_E.HLP

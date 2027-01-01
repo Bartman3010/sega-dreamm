@@ -6,7 +6,7 @@ desc[com-puyotsuu]:
 name = Puyo Puyo 2 / Puyo Puyo Tsuu
 machine = pc
 icon = com-puyotsuu.png
-companies = Compile, DigiCube, SEGA
+companies = Compile, DigiCube, SEGA, LMS Music
 releasedate = 1996
 genres = puzzle
 
@@ -1030,7 +1030,7 @@ end
 //
 game[pc-dos-jp-reva = common-dos, voi-a, cd-dos]:
     languages = jp
-	version = MS-DOS REVA
+	version = MS-DOS REVA, LMS Music
     anchorfile = PP2.COM
 	anchordepth = 1
 
@@ -1043,7 +1043,7 @@ end
 //
 game[pc-dos-jp-revb = common-dos, voi-b, cd-dos]:
     languages = jp
-    version = MS-DOS REVB
+    version = MS-DOS REVB, LMS Music
     anchorfile = PP2.COM
 	anchordepth = 1
     //file[]: crc = f82830e6; size =       512; name = SCORE.DAT
@@ -1696,7 +1696,7 @@ end
 //
 game[pc-cd-win-jp-digicube]:
 	languages = jp
-	version = Windows 9x
+	version = Windows 9x, DigiCube
 	osenv = windows 95
 	audiohw = gmidi
 	anchorfile = PUYO2W95.EXE
@@ -2013,7 +2013,7 @@ end
 //
 game[pc-cd-win-jp-sega]:
 	languages = jp
-	version = Windows 9x - Sega Special Price
+	version = Windows 9x, Sega Special Price
 	osenv = windows 95
 	audiohw = gmidi
 	anchorfile = PUYO2WIN.EXE
