@@ -176,7 +176,6 @@ end
 //
 game[pc-cd = common]:
     languages = en, fr, de, es, it, jp
-	version = CD
 	anchorfile = manxtt.exe
     file[]: crc = 445d5021; size =       353; name = ENGLISH\MANXTT.CNT
     file[]: crc = 00000000; size =         0; name = ENGLISH\MANXTT.GID

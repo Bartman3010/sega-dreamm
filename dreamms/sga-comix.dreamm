@@ -72,7 +72,6 @@ end
 //
 game[pc-en-cd-us = common]:
     languages = en 
-	version = CD
 
     anchorfile = COMIX.EXE
 	anchordepth = 1
@@ -87,7 +86,6 @@ end
 //
 game[pc-cd-us = common]:
     languages = en, de, fr, es, jp
-	version = CD
     anchorfile = COMIX.EXE
     file[]: name = COMIX_UK.HLP; optional = true  //English
     file[]: name = COMIX_FR.HLP; optional = true  //French

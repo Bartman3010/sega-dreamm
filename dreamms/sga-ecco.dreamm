@@ -266,7 +266,7 @@ end
 
 game[pc-en-cd-us-w31 = common]:
 	languages = en
-    version = 1.1, Windows 3.1 CD
+    version = 1.1, Windows 3.1
     anchorfile = ECCOWIN.EXE
 	anchordepth = 1
     file[]: crc = 962ec2f6; size =    744704; name = ECCOWIN.EXE
@@ -286,7 +286,7 @@ end
 //
 game[pc-en-cd-us = common]:
 	languages = en
-    version = 1.1, Windows 9x CD
+    version = 1.1, Windows 9x
     anchorfile = ECCOWIN.DAT
 	anchordepth = 1
     file[]: crc = e8a056bf; size =    860672; name = ECCOWIN.EXE
@@ -307,7 +307,7 @@ end
 //
 game[pc-en-cd-us-packard = common]:
 	languages = en
-    version = 1.1, Windows 9x Packard Bell OEM CD
+    version = 1.1, Windows 9x Packard Bell OEM
     anchorfile = ECCOWIN.DAT
 	anchordepth = 1
     file[]: crc = F91D15C4; size =    864256; name = ECCOWIN.EXE

@@ -28,7 +28,6 @@ mount[]: vpath = D:\SEGA_VF_PC; srcpath = $(ifsinstallpath)\CD; optional = true
 
 game[pc-cd-en]:
 	languages = en 
-	version = CD
 	anchorfile = VFPC.EXE
 	anchordepth = 1
     file[]: crc = 6644dc21; size =    308278; name = AKIRA_BK.BMP

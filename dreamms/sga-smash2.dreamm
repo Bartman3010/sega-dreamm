@@ -82,9 +82,8 @@ end
 //
 // Activision Publishing Version & Twin Pack Version
 //
-game[pc-cd-en-activision]:
+game[pc-cd-en]:
 	languages = en
-    version = 1.00.000
     anchorfile = Smash2.exe
 	anchordepth = 1
     file[]: name = Comix Zone.txt

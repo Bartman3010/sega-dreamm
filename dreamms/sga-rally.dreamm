@@ -53,7 +53,6 @@ end
 //
 game[pc-en-cd-us]:
     languages = en
-	version = CD
     anchorfile = rally.exe
 	anchordepth = 2
     file[]: crc = c4afd817; size =    391168; name = ADCORSE.MAD

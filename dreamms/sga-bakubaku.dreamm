@@ -187,7 +187,6 @@ end
 //
 game[pc-cd-en = common]:
 	languages = en
-    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 00000000; size =         0; name = BAKU.CNT
     file[]: crc = b9ef783a; size =     92437; name = BAKU.HLP //English
@@ -206,7 +205,6 @@ end
 //
 game[pc-cd-fr = common]:
 	languages = fr
-    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 40944b57; size =       427; name = BAKU.CNT
     file[]: crc = e7226bb1; size =     97106; name = BAKU.HLP //French
@@ -224,7 +222,6 @@ end
 //
 game[pc-cd-de = common]:
 	languages = de
-    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = d909f6df; size =       398; name = BAKU.CNT
     file[]: crc = 2e459206; size =     96265; name = BAKU.HLP //German
@@ -242,7 +239,6 @@ end
 //
 game[pc-cd-jp = common]:
 	languages = jp
-    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 00000000; size =         0; name = BAKU.CNT
     file[]: crc = 4c704292; size =    147279; name = BAKU.HLP //Japanese
@@ -261,7 +257,6 @@ end
 //
 game[pc-cd-es = common]:
 	languages = es
-    version = CD
     anchorfile = BAKU.ICO
     file[]: crc = 62ddd4d3; size =       477; name = BAKU.CNT
     file[]: crc = b4c59046; size =     97128; name = BAKU.HLP //Spanish

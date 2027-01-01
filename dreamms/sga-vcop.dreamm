@@ -332,7 +332,6 @@ end
 game[pc-cd-en = common]:
 	NAME = Virtua Squad
 	languages = en
-	version = CD
 	anchorfile = PPJDD.EXE
 	anchordepth = 2
     file[]: crc = eb9fc5ff; size =       751; name = VCOP.CNT
@@ -503,7 +502,7 @@ end
 game[pc-cd-en-nv = common]:
 	NAME = Virtua Squad
 	languages = en 
-	version = CD US Nvidia NV
+	version = Nvidia NV
 	anchorfile = VCOP.EXE
 	anchordepth = 2
     file[]: crc = 1a75ee97; size =       704; name = VC.CNT
@@ -634,7 +633,7 @@ end
 game[pc-cd-en-eur = common]:
 	NAME = Virtua Squad
 	languages = en
-	version = CD EUR
+	version = EUR
 	anchorfile = VCOP.EXE
     file[]: crc = c618dd23; size =     21696; name = A-B01-5.WAV
     file[]: crc = f1db8140; size =     32718; name = A-B01-B.WAV
@@ -1060,7 +1059,7 @@ end
 demo[pc-jp]:
 	NAME = Virtua Cop
 	languages = jp
-	version = CD EUR
+	version = JP
     imports = pc-en
 	anchorfile = PPJDD.EXE
 	anchordepth = 2

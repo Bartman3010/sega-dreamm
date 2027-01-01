@@ -320,7 +320,6 @@ end
 //
 game[pc-cd-en = common]:
 	languages = en, jp 
-	version = CD
     anchorfile = THOTD.exe
 	REGBLOOD = RED
 	REGLANGUAGE = ENGLISH
@@ -346,7 +345,7 @@ end
 //
 game[pc-cd-jp = common]:
 	languages = en, jp 
-	version = JP CD
+	version = JP
 	anchorfile = THOTD.exe
 	REGBLOOD = GREEN
 	REGLANGUAGE = JAPANESE
@@ -375,7 +374,7 @@ end
 //
 game[pc-cd-eu = common]:
 	languages = en, jp 
-	version = EU CD
+	version = EU
 	anchorfile = THOTD.exe
 	REGBLOOD = RED
 	REGLANGUAGE = ENGLISH

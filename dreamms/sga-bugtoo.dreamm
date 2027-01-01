@@ -159,7 +159,7 @@ end
 //
 game[pc-en-cd-eu = common]:
     languages = en
-	version = EU, CD
+	version = EU
     anchorfile = ANCNTSEL.BFF
 	anchordepth = 1
     file[]: crc = 2d0056f4; size =    628736; name = BUGTOO!.EXE
@@ -178,7 +178,6 @@ end
 //
 game[pc-en-cd-us = common]:
     languages = en
-	version = CD
     anchorfile = ANCNTSEL.BFF
 	anchordepth = 1
     file[]: crc = EEC5A580; size =    629760; name = BUGTOO!.EXE

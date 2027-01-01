@@ -704,7 +704,7 @@ end
 //
 game[pc-cd-en = common, retail-us]:
 	languages = en
-	version = CD, 1.0
+	version = 1.0
     anchorfile = soniccd.exe
 	anchordepth = 3
     file[]:									  name = README.TXT
@@ -719,7 +719,7 @@ end
 //
 game[pc-cd-en-expert = pc-cd-en]:
 	languages = en
-	version = CD, 1.0, Expert Software
+	version = 1.0, Expert Software
 
     file[]: crc = 0714c2c2; size =    562769; name = SonicCD.pdf  // Expert US Manual
     file[]: crc = c4381286; size =    624753; name = SONIC.HLP
@@ -731,7 +731,7 @@ end
 //
 game[pc-cd-jp = common]:
 	languages = jp
-	version = CD, 1.0
+	version = 1.0
 	anchorfile = SONICCD.EXE
 	anchordepth = 3
 
@@ -840,7 +840,7 @@ end
 //
 game[pc-cd-en-oem-1.00 = common, oem]:
 	languages = en
-	version = CD, Pentium Processor Edition 1.00
+	version = Pentium Processor Edition 1.00
     anchorfile = DINOWAVE.DLL
 	anchordepth = 1
     file[]: crc = 1cb25ac6; size =      2131; name = SONIC.CNT
@@ -931,7 +931,7 @@ end
 //
 game[pc-cd-en-oem-1.01 = pc-cd-en-oem-1.00]:
 	languages = en
-	version = CD, Pentium Processor Edition 1.01
+	version = Pentium Processor Edition 1.01
 	CDID = ""
 
     file[]: crc = 5123c8a0; size =    104896; name = SONICCD.EXE

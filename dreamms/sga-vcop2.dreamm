@@ -178,7 +178,6 @@ end
 game[pc-cd-en]:
 	NAME = Virtua Squad 2
 	languages = en
-	version = CD
 	imports = common
 	anchorfile = PPJ2DD.EXE
 	anchordepth = 2
@@ -203,7 +202,6 @@ end
 game[pc-cd-jp]:
 	NAME = Virtua Cop 2
 	languages = jp
-	version = CD
 	imports = common
 	anchorfile = PPJ2DD.EXE
 	anchordepth = 2

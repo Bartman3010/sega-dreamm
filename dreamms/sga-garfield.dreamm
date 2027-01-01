@@ -41,7 +41,6 @@ end
 //
 game[pc-cd-us-english]:
 	languages = en
-	version = CD
     anchorfile = Garfield.exe
 	anchordepth = 1	
     file[]: crc = 45784305; size =   1501780; name = BSB.DIR
