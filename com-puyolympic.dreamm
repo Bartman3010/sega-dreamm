@@ -1,0 +1,244 @@
+//
+// Hakunetsu PuyoLympic! (白熱ぷよりんぴっく!)
+//
+desc[compile-puyolympic]:
+
+name = Hakunetsu PuyoLympic!
+icon = com-puyolympic.png
+companies = Compile
+releasedate = 1997
+genres = puzzle, action
+
+machine = pc
+rootpath = C:\Compile\DiscStation Vol.17\Puyolym
+launch = "$(rootpath)\PUYOLYM.EXE"
+osenv = windows 98
+winres = 640x480x8
+
+config[sound]:
+    title = Sound Configuration
+    option[gmidi]: name = $(GMIDI_NAME); audiohw = gmidi; priority = 1
+    option[mt32]: name = $(MT32_NAME); audiohw = mt32
+end
+
+//
+// filesystem
+//
+mount[]: vpath = C:\        ; srcpath = $(ifsdeltapath); writable = true
+mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
+
+REGISTRY = [[[$(CRLF)
+    REGEDIT4
+
+    [HKEY_USERS\.DEFAULT\Software\Compile\DiscStation17\ぷよりんぴっく]
+    "InstPath"="$$(rootpath)"
+    "SavePath"="$$(rootpath)\\Savedata"
+]]]
+
+script[init]:
+    code = [[[$(CRLF)
+        winregistry_import_raw("$$(REGISTRY)");
+    ]]]
+end
+
+game[ja-ds17]:
+    languages = ja
+    locale = ja-JP
+    anchorfile = PUYOLYM.EXE
+    file[]: crc = 12206a08; size =     38941; name = AR_DARU1.CNX
+    file[]: crc = ca6ff038; size =     36164; name = AR_DARU2.CNX
+    file[]: crc = c620705d; size =      7599; name = AR_KICK.CNX
+    file[]: crc = d64fb531; size =     33134; name = BG_CHA2.CNX
+    file[]: crc = 1d141a62; size =     51780; name = BG_CHARA.CNX
+    file[]: crc = 0df6d08d; size =     22394; name = BG_H01.CNX
+    file[]: crc = 1e3304c3; size =     25072; name = BG_R01.CNX
+    file[]: crc = 3f94234d; size =     47369; name = BG_RGOAL.CNX
+    file[]: crc = a9edbcec; size =     40310; name = BG_RSTA.CNX
+    file[]: crc = a7feed65; size =     39697; name = BG_RSUB1.CNX
+    file[]: crc = 86813708; size =     40398; name = BG_RSUB2.CNX
+    file[]: crc = 021d761d; size =     45886; name = BG_RSUB3.CNX
+    file[]: crc = 271cdf0d; size =     42772; name = BG_RSUB4.CNX
+    file[]: crc = f9ee9cc9; size =     44230; name = BG_RSUB5.CNX
+    file[]: crc = 90e7b4bf; size =     21190; name = BG_S01.CNX
+    file[]: crc = cb25244d; size =     20536; name = BG_S02.CNX
+    file[]: crc = bc466908; size =     20565; name = BG_S03.CNX
+    file[]: crc = 64766a01; size =     59177; name = BG_SGOAL.CNX
+    file[]: crc = 824d753c; size =     57558; name = BG_SSTA.CNX
+    file[]: crc = 9f6388ae; size =     56657; name = BG_SSUB1.CNX
+    file[]: crc = c9ebd921; size =     65534; name = BG_SSUB2.CNX
+    file[]: crc = d39352b5; size =     64084; name = BG_SSUB3.CNX
+    file[]: crc = e2743bd7; size =     65725; name = BG_SSUB4.CNX
+    file[]: crc = 4017cc03; size =     66019; name = BG_SSUB5.CNX
+    file[]: crc = 8b47cf92; size =     55614; name = BG_SSUB6.CNX
+    file[]: crc = 75e45727; size =     61585; name = BG_SSUB7.CNX
+    file[]: crc = e2ba9d93; size =     65734; name = BG_SSUB8.CNX
+    file[]: crc = 91c7c38d; size =     63709; name = BG_SSUB9.CNX
+    file[]: crc = b7df4ff7; size =     59703; name = BG_SSUBA.CNX
+    file[]: crc = 29a0b769; size =     69537; name = BG_SSUBB.CNX
+    file[]: crc = 69e04352; size =     75181; name = BG_SSUBC.CNX
+    file[]: crc = 7b3a737e; size =     75740; name = BG_SSUBD.CNX
+    file[]: crc = 678c031e; size =     63691; name = BG_SSUBE.CNX
+    file[]: crc = e88fc6ca; size =     60444; name = BG_SSUBF.CNX
+    file[]: crc = c3560ae7; size =     56359; name = BG_SSUBG.CNX
+    file[]: crc = ab879249; size =     55129; name = BG_SSUBH.CNX
+    file[]: crc = 50761435; size =     13918; name = BLAST.CNX
+    file[]: crc = f4e2976c; size =     18855; name = BLOCK.CNX
+    file[]: crc = 31a7f6e1; size =      1699; name = C_LOGO.CNX
+    file[]: crc = 7347e5c3; size =      7364; name = CAR_ED01.CNX
+    file[]: crc = 1935b2dd; size =     77752; name = CELEB_BG.CNX
+    file[]: crc = 91d2fe7d; size =     19097; name = CELEB_P.CNX
+    file[]: crc = 34c46971; size =     19979; name = CH_BACK.CNX
+    file[]: crc = d6b2d034; size =     42880; name = CLAY_AR1.CNX
+    file[]: crc = 095ce0bc; size =     10989; name = CLAY_AR2.CNX
+    file[]: crc = 35a5fe95; size =     43097; name = CLAY_WI1.CNX
+    file[]: crc = afeedb40; size =     16885; name = CLAY_WI2.CNX
+    file[]: crc = 4bd4b008; size =     12236; name = COMMONR.CNX
+    file[]: crc = bb6e84d6; size =     23198; name = COMMONS.CNX
+    file[]: crc = 8c707a1e; size =     89555; name = DRAC22.CNX
+    file[]: crc = 1a39ace3; size =     44772; name = DRAGON.CNX
+    file[]: crc = 4641567d; size =     68627; name = DRAGONBG.CNX
+    file[]: crc = 72e6ad91; size =     22065; name = ED_CH00.CNX
+    file[]: crc = 075e457b; size =     34134; name = ED_PER.CNX
+    file[]: crc = a9b4125c; size =     38360; name = ED_TRY.CNX
+    file[]: crc = e3a83714; size =       990; name = EFFECT.CNX
+    file[]: crc = 33778385; size =     20929; name = EM.CNX
+    file[]: crc = 7dd0d866; size =      3130; name = EMH.CNX
+    file[]: crc = f1d5653a; size =      1830; name = END_BALL.CNX
+    file[]: crc = 3c946ee3; size =     25387; name = FIRE.CNX
+    file[]: crc = 875d0298; size =      3059; name = FIRE01.CNX
+    file[]: crc = e33b82bf; size =     37186; name = FLYD.CNX
+    file[]: crc = 715f49f4; size =     19683; name = FONT00.CNX
+    file[]: crc = b30f4ffc; size =     21076; name = FONT01.CNX
+    file[]: crc = e2820618; size =     18252; name = FONT02.CNX
+    file[]: crc = 7136f596; size =     17460; name = FONT03.CNX
+    file[]: crc = 799597b2; size =      4252; name = FONT04.CNX
+    file[]: crc = fc559c7c; size =     18811; name = FONT05.CNX
+    file[]: crc = 73cae0a8; size =      3222; name = FONT_OP.CNX
+    file[]: crc = c46254f2; size =      6877; name = FONTDRA.CNX
+    file[]: crc = e38c5d89; size =      1986; name = FONTENEI.CNX
+    file[]: crc = 5a447da5; size =      5804; name = FONTPICK.CNX
+    file[]: crc = 95ed0cf0; size =      3648; name = FONTRUN.CNX
+    file[]: crc = dc4073f0; size =      3051; name = FONTSEL.CNX
+    file[]: crc = d24e39ec; size =      1195; name = GAUGE.CNX
+    file[]: crc = 126f915b; size =     19275; name = GSFRAME.CNX
+    file[]: crc = b10deb8d; size =     43405; name = GSTITLE.CNX
+    file[]: crc = c82c5a97; size =     40177; name = HAND_1P.CNX
+    file[]: crc = 56fa1fa1; size =     11868; name = HAND_1P2.CNX
+    file[]: crc = d9dcf35c; size =     41056; name = HAND_2P.CNX
+    file[]: crc = b9ab7974; size =     12832; name = HAND_2P2.CNX
+    file[]: crc = 463bfe6c; size =      3529; name = HOKORI05.CNX
+    file[]: crc = 4513e14d; size =       937; name = HOSHI.CNX
+    file[]: crc = bb2c6449; size =     40284; name = KAGO_AR1.CNX
+    file[]: crc = 1ed0ae4d; size =     39819; name = KAGO_AR2.CNX
+    file[]: crc = 7e796cd7; size =     46885; name = KAGO_AR3.CNX
+    file[]: crc = 98fee74c; size =     40107; name = KAGO_AR4.CNX
+    file[]: crc = 1b623b3b; size =     43021; name = KAGO_AR5.CNX
+    file[]: crc = bb78ef83; size =     33299; name = KAGO_AR6.CNX
+    file[]: crc = 99109cac; size =     39321; name = KAGO_WI1.CNX
+    file[]: crc = ff7e9efb; size =     43426; name = KAGO_WI2.CNX
+    file[]: crc = 3a0ed5f3; size =     50379; name = KAGO_WI3.CNX
+    file[]: crc = ba68859b; size =     41338; name = KAGO_WI4.CNX
+    file[]: crc = 16ce8b75; size =     48301; name = KAGO_WI5.CNX
+    file[]: crc = 78c4c0a9; size =     16387; name = KAGO_WI6.CNX
+    file[]: crc = dcb1d766; size =      4139; name = KAOICOM2.CNX
+    file[]: crc = 759bbd89; size =     51984; name = M_ARLE1.CNX
+    file[]: crc = 5d8de2e4; size =     36939; name = M_ARLE2.CNX
+    file[]: crc = 276512d4; size =     38154; name = M_DRACO.CNX
+    file[]: crc = c3d0754d; size =     20052; name = M_HARPY.CNX
+    file[]: crc = 24208c82; size =     36579; name = M_RULUE.CNX
+    file[]: crc = ec7c6fac; size =     61633; name = M_SATAN.CNX
+    file[]: crc = 03783c12; size =     32954; name = M_SATAN2.CNX
+    file[]: crc = 89891b98; size =     33194; name = M_SCHEZO.CNX
+    file[]: crc = 226eb2e4; size =     47598; name = M_WITCH.CNX
+    file[]: crc = 792e3c89; size =     49496; name = M_WITCH2.CNX
+    file[]: crc = 1854f424; size =     68979; name = MASK.CNX
+    file[]: crc = 39adf82c; size =      1389; name = MAWARU.CNX
+    file[]: crc = a75a5a46; size =     16732; name = MEDAL.CNX
+    file[]: crc = 86722962; size =     35787; name = MEDAL2.CNX
+    file[]: crc = 139d761d; size =      4302; name = MSGWIN.CNX
+    file[]: crc = efcfce37; size =     28625; name = NAME01.CNX
+    file[]: crc = 0348c6de; size =     19999; name = NAME02.CNX
+    file[]: crc = 90382508; size =     23560; name = NAME03.CNX
+    file[]: crc = cca2072d; size =     20889; name = NAME04.CNX
+    file[]: crc = 0408bcf1; size =    119700; name = OP_BG1.CNX
+    file[]: crc = fa1721e6; size =     76718; name = OP_BG2.CNX
+    file[]: crc = 82191f94; size =     89242; name = OP_BG3.CNX
+    file[]: crc = fde30f00; size =     76691; name = OP_BG4.CNX
+    file[]: crc = a9101fb6; size =      8161; name = OP_FO02.CNX
+    file[]: crc = 15b76da2; size =     30778; name = OPZAN00.CNX
+    file[]: crc = 47dfe7eb; size =     27318; name = OPZAN01.CNX
+    file[]: crc = b8084851; size =     22214; name = OPZAN02.CNX
+    file[]: crc = 09d972ce; size =     33413; name = OPZAN03.CNX
+    file[]: crc = 03ddb6df; size =     28187; name = OPZAN04.CNX
+    file[]: crc = 3801b39b; size =    187151; name = OSORA.CNX
+    file[]: crc = e863b5f5; size =     51942; name = OTOSIBG.CNX
+    file[]: crc = 1c178e13; size =     23139; name = OVER_A.CNX
+    file[]: crc = cdae2e16; size =     23187; name = OVER_W.CNX
+    file[]: crc = 2283a857; size =     31802; name = PARTS1.CNX
+    file[]: crc = 38efd756; size =     15224; name = PARTS2.CNX
+    file[]: crc = 46c1bed1; size =     20578; name = PARTS3.CNX
+    file[]: crc = 3d5d74e8; size =   1750178; name = PCMDATA.WLK
+    file[]: crc = 0fbc2097; size =     23872; name = PIPUBGCH.CNX
+    file[]: crc = 75713fa3; size =     24130; name = PIPUPUYO.CNX
+    file[]: crc = d23ebb4a; size =     52052; name = PUYOINBG.CNX
+    file[]: crc = b7e1aa2f; size =    563200; name = PUYOLYM.EXE
+    file[]: crc = d140a602; size =    273884; name = PUYOLYM.MLK
+    file[]: crc = c1135f8a; size =     62366; name = RULE_00.CNX
+    file[]: crc = a4de70ab; size =    104514; name = RULE_01.CNX
+    file[]: crc = f112a856; size =     99247; name = RULE_02.CNX
+    file[]: crc = a614bca8; size =     65257; name = RULE_03.CNX
+    file[]: crc = 1cda043e; size =     57384; name = RULE_04.CNX
+    file[]: crc = 3d894c2f; size =     61899; name = RULE_05.CNX
+    file[]: crc = b164c59c; size =     59655; name = RULE_06.CNX
+    file[]: crc = 6a33e182; size =     59927; name = RULE_07.CNX
+    file[]: crc = 55b1515a; size =     55235; name = RULE_08.CNX
+    file[]: crc = 1d9b29fe; size =     55722; name = RULE_09.CNX
+    file[]: crc = d9d03f3c; size =     61771; name = RULE_10.CNX
+    file[]: crc = fc370370; size =     63200; name = RULE_11.CNX
+    file[]: crc = 3529d3bf; size =     14108; name = RULE_P.CNX
+    file[]: crc = 2a8efdaa; size =     40201; name = RUN_1P.CNX
+    file[]: crc = 08fe4353; size =     14901; name = RUN_1PL.CNX
+    file[]: crc = c479566f; size =     21173; name = RUN_1PS.CNX
+    file[]: crc = 9aac3ffb; size =     37828; name = RUN_1PW.CNX
+    file[]: crc = d780b15f; size =     33602; name = RUN_2P.CNX
+    file[]: crc = 76f5e483; size =     23908; name = RUN_2PL.CNX
+    file[]: crc = 5273bbe6; size =     17376; name = RUN_2PS.CNX
+    file[]: crc = 2ada085b; size =     26715; name = RUN_2PW.CNX
+    file[]: crc = d97e9093; size =     15564; name = RUN_WI06.CNX
+    file[]: crc = 1d6e45f0; size =      1084; name = SCOPE.CNX
+    file[]: crc = ae901f78; size =    143258; name = SEL_GAME.CNX
+    file[]: crc = 5e96f792; size =     12502; name = SHOUGAI1.CNX
+    file[]: crc = f3a0d800; size =      1574; name = STAMP.CNX
+    file[]: crc = a405b1df; size =      2230; name = STAR.CNX
+    file[]: crc = b2232044; size =     12414; name = SUB_GRA.CNX
+    file[]: crc = 5972cb7e; size =     38246; name = SWIM_1P.CNX
+    file[]: crc = 4859f230; size =     33962; name = SWIM_1PS.CNX
+    file[]: crc = e8c40d53; size =     38478; name = SWIM_2P.CNX
+    file[]: crc = dcb51e7f; size =     35303; name = SWIM_2PS.CNX
+    file[]: crc = c099dd93; size =     24647; name = T_MOJI00.CNX
+    file[]: crc = 9e59c834; size =    117023; name = TALKBG1.CNX
+    file[]: crc = d2675677; size =    126286; name = TALKBG2.CNX
+    file[]: crc = 50a1ebd3; size =    119852; name = TALKBG3.CNX
+    file[]: crc = b5f8f599; size =    125264; name = TALKBG4.CNX
+    file[]: crc = 46731bb5; size =    112561; name = TALKBG5.CNX
+    file[]: crc = 8ea4bba9; size =    142679; name = TALKBG6.CNX
+    file[]: crc = c4209379; size =    123817; name = TALKBG7.CNX
+    file[]: crc = 63b1a936; size =      4153; name = TALKFACE.CNX
+    file[]: crc = 6a0294e6; size =     47543; name = TITLE2.CNX
+    file[]: crc = e85d241f; size =     20493; name = TITLE3.CNX
+    file[]: crc = 210040f1; size =     30993; name = W_ARLE.CNX
+    file[]: crc = 3b1cff68; size =     23576; name = W_ARLE2.CNX
+    file[]: crc = 3c895a12; size =     22320; name = W_ARLE3.CNX
+    file[]: crc = 85d81fc8; size =    136751; name = W_ARLEBG.CNX
+    file[]: crc = 3d86f2e1; size =    154430; name = W_WITCBG.CNX
+    file[]: crc = 89b8a511; size =     27364; name = W_WITCH.CNX
+    file[]: crc = b4157a42; size =     28174; name = W_WITCH2.CNX
+    file[]: crc = 67fc54b2; size =     29391; name = W_WITCH3.CNX
+    file[]: crc = 4ab1be59; size =     42653; name = WI_DARU1.CNX
+    file[]: crc = c97ea6e9; size =     38704; name = WI_DARU2.CNX
+    file[]: crc = 27c2f832; size =      4837; name = WI_DARU3.CNX
+    file[]: crc = 31a3b813; size =      9404; name = WI_KICK.CNX
+    file[]: crc = a2972dfd; size =      6905; name = WINFONT.CNX
+end
+
+end
