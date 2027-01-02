@@ -1921,8 +1921,8 @@ end
 //
 // Japanese Demo
 //
-demo[pc-jp-demo]:
-	languages = jp 
+demo[pc-ja-demo]:
+	languages = ja 
 	version = Sample
 	anchorfile = VF2DEMO.EXE
 	anchordepth = 1

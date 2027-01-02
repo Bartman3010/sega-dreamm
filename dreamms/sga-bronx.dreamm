@@ -691,8 +691,8 @@ end
 //
 // Japanese Demo
 //
-demo[pc-jp-demo]:
-	languages = jp
+demo[pc-ja-demo]:
+	languages = ja
 	anchorfile = lbdemo.exe
     file[]: crc = 4ea65746; size =   1048576; name = BACK0.IMG
     file[]: crc = 4fb19f7b; size =    349524; name = COMMON.IMG

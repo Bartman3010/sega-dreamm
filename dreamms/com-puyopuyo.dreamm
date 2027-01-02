@@ -26,8 +26,8 @@ mount[]: vpath = $(rootpath); srcpath = $(ifsinstallpath)
 //
 // Japanese, Bothtec
 //
-game[pc-w31-jp]:
-	languages = jp
+game[pc-w31-ja]:
+	languages = ja
     anchorfile = puyo.exe
 	anchordepth = 1
     file[]: crc = 097ee2ee; size =       438; name = 001.WAV

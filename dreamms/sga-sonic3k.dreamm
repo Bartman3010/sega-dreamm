@@ -145,7 +145,7 @@ fragment[pc-en-garfield-common]:
 
 end
 
-fragment[pc-jp-common]:
+fragment[pc-ja-common]:
 	file[]: crc = 5E1019D4; size = 5331;	  name = README_J.TXT
 	file[]: crc = E08160E7; size = 1373;	  name = README_E.TXT
 	file[]: crc = efb60a8f; size =    992768; name = MIDIOUT.DLL
@@ -379,8 +379,8 @@ end
 //
 // Sonic & Knuckles Collection Japanese
 //
-game[pc-jp-jp = pc-jp-common]:
-    languages = jp
+game[pc-ja-ja = pc-ja-common]:
+    languages = ja
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 0
@@ -394,9 +394,9 @@ end
 //
 // Sonic & Knuckles Collection Japanese English
 //
-game[pc-jp-en = pc-jp-common]:
+game[pc-jp-en = pc-ja-common]:
     languages = en
-	version = JP
+	version = JA
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 0
@@ -410,9 +410,9 @@ end
 //
 // Sonic & Knuckles Collection Japanese French
 //
-game[pc-jp-fr = pc-jp-common]:
+game[pc-jp-fr = pc-ja-common]:
     languages = fr
-	version = JP
+	version = JA
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 1
@@ -426,9 +426,9 @@ end
 //
 // Sonic & Knuckles Collection Japanese German
 //
-game[pc-jp-de = pc-jp-common]:
+game[pc-jp-de = pc-ja-common]:
     languages = de
-	version = JP
+	version = JA
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 2
@@ -442,9 +442,9 @@ end
 //
 // Sonic & Knuckles Collection Japanese Spanish
 //
-game[pc-jp-es = pc-jp-common]:
+game[pc-jp-es = pc-ja-common]:
     languages = es
-	version = JP
+	version = JA
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	LANGMODE = 3
@@ -477,7 +477,7 @@ end
 // Sonic & Knuckles Collection Demo Japanese
 //
 demo[pc-jp-demo = demo]:
-	languages = jp
+	languages = ja
     anchorfile = RUNSONIC.EXE
 	anchordepth = 1
 	ISDEMO = 2
@@ -614,7 +614,7 @@ end
 // Sonic & Knuckles Collection Demo CD Japanese
 //
 demo[pc-cd-jp-demo = demo]:
-	languages = jp
+	languages = ja
 	version = CD
 	anchorfile = RUNSONIC.EXE
 	anchordepth = 3

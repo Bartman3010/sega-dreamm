@@ -319,7 +319,7 @@ end
 // The House of the Dead US CD
 //
 game[pc-cd-en = common]:
-	languages = en, jp 
+	languages = en, ja 
     anchorfile = THOTD.exe
 	REGBLOOD = RED
 	REGLANGUAGE = ENGLISH
@@ -343,9 +343,9 @@ end
 //
 // The House of the Dead JP CD
 //
-game[pc-cd-jp = common]:
-	languages = en, jp 
-	version = JP
+game[pc-cd-ja = common]:
+	languages = en, ja 
+	version = JA
 	anchorfile = THOTD.exe
 	REGBLOOD = GREEN
 	REGLANGUAGE = JAPANESE
@@ -373,7 +373,7 @@ end
 // The House of the Dead EU CD-ROM
 //
 game[pc-cd-eu = common]:
-	languages = en, jp 
+	languages = en, ja 
 	version = EU
 	anchorfile = THOTD.exe
 	REGBLOOD = RED
@@ -405,7 +405,7 @@ addon[d3d]:
 	upgradeids = [[[,
 		pc-cd-en
 		pc-cd-eu
-		pc-cd-jp
+		pc-cd-ja
 	]]]
 	anchorfile = THOTD.EXE
 	file[]: crc = C9A505B8; size = 8855552; name = THOTD.exe
@@ -420,7 +420,7 @@ upgrader[pc-d3d-upgrader]:
 	upgradeids = [[[,
 		pc-cd-en
 		pc-cd-eu
-		pc-cd-jp
+		pc-cd-ja
 	]]]
 	anchorfile = RP_THOTD.exe
 	EXENAME = RP_THOTD

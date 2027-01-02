@@ -1215,8 +1215,8 @@ end
 //
 // Japan CD
 //
-game[pc-cd-jp = pc-en-cd-us]:
-    languages = jp
+game[pc-cd-ja = pc-en-cd-us]:
+    languages = ja
 	version = CD
     imports = pc-en-cd-us
     anchorfile = RALLY.EXE
@@ -1243,8 +1243,8 @@ end
 //
 // Japan Demo
 //
-demo[pc-jp]:
-    languages = jp
+demo[pc-ja]:
+    languages = ja
     anchorfile = RALLY.EXE
 	anchordepth = 2
     locale = ja-JP

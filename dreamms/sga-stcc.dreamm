@@ -1036,8 +1036,8 @@ end
 //
 // Japanese Demo
 //
-demo[pc-jp]:
-    languages = jp
+demo[pc-ja]:
+    languages = ja
     anchorfile = stcc.exe
 	anchordepth = 2
     file[]: crc = e60e0104; size =    308278; name = PAUSE_BG.BMP

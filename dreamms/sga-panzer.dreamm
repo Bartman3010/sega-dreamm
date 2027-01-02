@@ -318,8 +318,8 @@ end
 //
 // Panzer Dragoon Japanese CD
 //
-game[pc-cd-jp = common]:
-	languages = jp
+game[pc-cd-ja = common]:
+	languages = ja
 	anchorfile = PANZERDG.EXE
 	anchordepth = 1
     file[]: crc = 76aa0dad; size =     76202; name = ASCII.CGX
@@ -555,8 +555,8 @@ end
 //
 // Japanese Demo
 //
-demo[pc-jp-demo]:
-	languages = jp
+demo[pc-ja-demo]:
+	languages = ja
 	anchorfile = PANZERDG.EXE
 	anchordepth = 1
     locale = ja-JP

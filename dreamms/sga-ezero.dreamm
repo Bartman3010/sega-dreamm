@@ -1524,8 +1524,8 @@ fragment[common]:
 end
 
 
-game[pc-cd-en-fr-de-es-it-ch-kr-jp-us = common]:
-	languages = en, fr, de, es, it, zh, kr, jp 
+game[pc-cd-en-fr-de-es-it-ch-kr-ja-us = common]:
+	languages = en, fr, de, es, it, zh, kr, ja 
 	version = CD × 4
 	anchorfile = EZERO.EXE
 	anchordepth = 1
@@ -1803,9 +1803,9 @@ game[pc-cd-en-fr-de-es-it-ch-kr-jp-us = common]:
 	
 end
 
-game[pc-cd-en-fr-ge-sp-it-ch-kr-jp-jp = common, pc-cd-en-fr-de-es-it-ch-kr-jp-us]:
-	languages = en, fr, de, es, it, zh, kr, jp 
-	version = JP CD × 4
+game[pc-cd-en-fr-ge-sp-it-ch-kr-ja-ja = common, pc-cd-en-fr-de-es-it-ch-kr-ja-us]:
+	languages = en, fr, de, es, it, zh, kr, ja
+	version = JA CD × 4
 	anchorfile = EZERO.EXE
 	anchordepth = 1
 

@@ -729,8 +729,8 @@ end
 //
 // SEGA Entertainment Japan Re-release
 //
-game[pc-cd-jp = common]:
-	languages = jp
+game[pc-cd-ja = common]:
+	languages = ja
 	version = 1.0
 	anchorfile = SONICCD.EXE
 	anchordepth = 3
@@ -1244,8 +1244,8 @@ demo[pc-cd-de-demo-cd = demo]:
     file[]: crc = dfebcf4c; size =     35918; name = TITLE\BMP\OPNAVI\OPWP.BMP
 end
 
-demo[pc-cd-jp-demo-cd = demo]:
-	languages = jp
+demo[pc-cd-ja-demo-cd = demo]:
+	languages = ja
 	version = CD
     locale = ja-JP
     file[]: crc = f9606671; size =    115200; name = SONICCD.EXE
@@ -1278,8 +1278,8 @@ demo[pc-cd-en-demo = demo]:
 	file[]: crc = C798A722; size =    624607; name = SONIC.HLP
 end
 
-demo[pc-cd-jp-demo = demo]:
-	languages = jp
+demo[pc-cd-ja-demo = demo]:
+	languages = ja
     locale = ja-JP
     file[]: crc = 205800c2; size =    115712; name = SONICCD.EXE
     file[]: crc = 211bcfcc; size =     29184; name = TITLE\OPENING\OPENING.DLL

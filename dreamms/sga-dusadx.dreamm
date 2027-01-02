@@ -18,6 +18,7 @@ winres = 640x480x16
 
 EXENAME = DAYTONA USA Deluxe
 CDID = DAYTONA_DLX
+VERSION = 0
 
 //
 // filesystem
@@ -5472,7 +5473,8 @@ end
 game[pc-cd-en = common, registry-retail]:
 	NAME = Deluxe
 	languages = en 
-	version = 1.08E
+	version = $(VERSION)
+	VERSION = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 43d77086; size =       484; name = DAYTONA USA Deluxe.cnt
@@ -5487,7 +5489,8 @@ end
 game[pc-cd-fr = common, registry-retail]:
 	NAME = Deluxe
 	languages = fr 
-	version = 1.08E
+	version = $(VERSION)
+	VERSION = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 1522abbe; size =       545; name = DAYTONA USA Deluxe.cnt
@@ -5503,7 +5506,8 @@ end
 game[pc-cd-de = common, registry-retail]:
 	NAME = Deluxe
 	languages = de 
-	version = 1.08E
+	version = $(VERSION)
+	VERSION = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 8298fc14; size =       497; name = DAYTONA USA Deluxe.cnt
@@ -5519,7 +5523,8 @@ end
 game[pc-cd-es = common, registry-retail]:
 	NAME = Deluxe
 	languages = es 
-	version = 1.08E
+	version = $(VERSION)
+	VERSION = 1.08E
 	anchorfile = DAYTONA USA Deluxe.exe
 	anchordepth = 1
     file[]: crc = 56ef693a; size =       608; name = DAYTONA USA Deluxe.cnt
@@ -5664,9 +5669,9 @@ demo[pc-cd-es-demo = sample, registry-sample]:
 	
 end
 
-demo[pc-cd-jp-demo = registry-sample]:
+demo[pc-cd-ja-demo = registry-sample]:
 	NAME = Evolution
-	languages = jp
+	languages = ja
 	version = WWW Demo
 	anchorfile = DAYTONA USA Evolution Demo WWW.exe
 	anchordepth = 1
@@ -6367,7 +6372,8 @@ demo[pc-cd-jp-demo = registry-sample]:
 end
 
 addon[pc-d3d]:
-	name = Direct 3D Upgrader V1.20E
+	name = Direct 3D Upgrader
+	VERSION = 1.20E
 	upgradeids = pc-cd-en, pc-cd-fr, pc-cd-de, pc-cd-es
 	anchorfile = DAYTONA USA Deluxe.exe
     file[]: crc = 317dc56e; size =   1096704; name = game\DAYTONA USA Deluxe.exe

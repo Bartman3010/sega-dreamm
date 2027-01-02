@@ -240,8 +240,8 @@ demo[pc-en-demo]:
 
 end
 
-demo[pc-jp-demo]:
-    languages = jp
+demo[pc-ja-demo]:
+    languages = ja
 	version = 1.0
     imports = pc-en-demo
     locale = ja-JP

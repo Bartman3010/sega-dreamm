@@ -189,8 +189,8 @@ game[pc-cd-es = common]:
 	
 end
 
-demo[pc-jp]:
-	languages = jp
+demo[pc-ja]:
+	languages = ja
 	anchorfile = V_ON.EXE
 	anchordepth = 1
     file[]: crc = 12c0ed39; size =    709212; name = BSEL_TEM.BIN

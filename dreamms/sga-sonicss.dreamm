@@ -521,8 +521,8 @@ game[pc-en = icon]:
 
 end
 
-demo[pc-jp-demo]:
-	languages = jp
+demo[pc-ja-demo]:
+	languages = ja
 	anchorfile = SCRNSVR.EXE
 	anchordepth = 1
     file[]:									  name = READMEE.TXT

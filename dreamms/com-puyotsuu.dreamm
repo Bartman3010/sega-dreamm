@@ -1028,8 +1028,8 @@ end
 //
 // DOS-V REVA, 1995
 //
-game[pc-dos-jp-reva = common-dos, voi-a, cd-dos]:
-    languages = jp
+game[pc-dos-ja-reva = common-dos, voi-a, cd-dos]:
+    languages = ja
 	version = MS-DOS REVA, LMS Music
     anchorfile = PP2.COM
 	anchordepth = 1
@@ -1041,8 +1041,8 @@ end
 //
 // DOS-V REVA, 1995
 //
-game[pc-dos-jp-revb = common-dos, voi-b, cd-dos]:
-    languages = jp
+game[pc-dos-ja-revb = common-dos, voi-b, cd-dos]:
+    languages = ja
     version = MS-DOS REVB, LMS Music
     anchorfile = PP2.COM
 	anchordepth = 1
@@ -1376,8 +1376,8 @@ end
 //
 // Windows 9x
 //
-game[pc-cd-win-jp]:
-	languages = jp
+game[pc-cd-win-ja]:
+	languages = ja
 	version = Windows 9x
 	osenv = windows 95
 	audiohw = gmidi
@@ -1694,8 +1694,8 @@ end
 //
 // Windows 9x - DigiCube
 //
-game[pc-cd-win-jp-digicube]:
-	languages = jp
+game[pc-cd-win-ja-digicube]:
+	languages = ja
 	version = Windows 9x, DigiCube
 	osenv = windows 95
 	audiohw = gmidi
@@ -2011,8 +2011,8 @@ end
 //
 // Windows 9x - Sega Special Price
 //
-game[pc-cd-win-jp-sega]:
-	languages = jp
+game[pc-cd-win-ja-sega]:
+	languages = ja
 	version = Windows 9x, Sega Special Price
 	osenv = windows 95
 	audiohw = gmidi

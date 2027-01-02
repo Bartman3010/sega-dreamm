@@ -70,13 +70,12 @@ end
 //
 // Comix Zone CD US English
 //
-game[pc-en-cd-us = common]:
-    languages = en 
-
+game[pc-cd-us = common]:
+    languages = en, de, fr, es, ja
     anchorfile = COMIX.EXE
 	anchordepth = 1
     file[]: name = COMIX.HLP; optional = true //English US
-	file[]: crc = 7402756D; size =    2013696; name = COMIX.EXE
+	file[]: crc = 7402756d; size =   1995264; name = COMIX.EXE
 
 	
 end
@@ -84,14 +83,15 @@ end
 //
 // Comix Zone CD UK English
 //
-game[pc-cd-us = common]:
-    languages = en, de, fr, es, jp
+game[pc-cd-eu = common]:
+    languages = en, de, fr, es, ja
+	version = EU
     anchorfile = COMIX.EXE
     file[]: name = COMIX_UK.HLP; optional = true  //English
     file[]: name = COMIX_FR.HLP; optional = true  //French
     file[]: name = COMIX_DE.HLP; optional = true  //German
     file[]: name = COMIX_ES.HLP; optional = true  //Spanish
-	file[]: crc = 7402756D; size =    2013696; name = COMIX.EXE
+	file[]: crc = 6595b30a; size =   2145280; name = COMIX.EXE
 	
 end
 

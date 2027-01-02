@@ -83,9 +83,9 @@ fragment[us-cd-common]:
 end
 
 //
-// JP Common Files
+// ja Common Files
 //
-fragment[jp-cd-common]:
+fragment[ja-cd-common]:
     file[]: crc = 717d0e39; size =   1268736; name = sonicr.exe
     file[]: crc = 9dd81bb6; size =    921600; name = bin\end\Amy.raw
     file[]: crc = 42e49a13; size =    921600; name = BIN\titles\titles.raw
@@ -1566,8 +1566,8 @@ end
 //
 // Sonic R Japanese CD eu REV1
 //
-game[pc-cd-eu-jp-rev1 = common, eu-cd-common, japanese-common]:
-    languages = jp
+game[pc-cd-eu-ja-rev1 = common, eu-cd-common, japanese-common]:
+    languages = ja
 	version = EU, REV1
     anchorfile = sonicr.exe
 
@@ -1579,19 +1579,19 @@ end
 //
 // Sonic R Japanese CD eu REV1 - No Music
 //
-game[pc-cd-eu-jp-rev1-xsplosiv = common, eu-cd-common-rev1, japanese-common]:
-    languages = jp
+game[pc-cd-eu-ja-rev1-xsplosiv = common, eu-cd-common-rev1, japanese-common]:
+    languages = ja
 	version = EU, REV1, No Music
     anchorfile = sonicr.exe
 
 end
 
 //
-// Sonic R English CD JP
+// Sonic R English CD ja
 //
-game[pc-cd-jp-en = common, english-common, jp-cd-common]:
+game[pc-cd-ja-en = common, english-common, ja-cd-common]:
     languages = en
-	version = JP
+	version = JA
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7
@@ -1599,11 +1599,11 @@ game[pc-cd-jp-en = common, english-common, jp-cd-common]:
 end
 
 //
-// Sonic R Japanese CD JP
+// Sonic R Japanese CD ja
 //
-game[pc-cd-jp-jp = common, japanese-common, jp-cd-common]:
-    languages = jp
-	version = JP
+game[pc-cd-ja-ja = common, japanese-common, ja-cd-common]:
+    languages = ja
+	version = JA
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7
@@ -1611,11 +1611,11 @@ game[pc-cd-jp-jp = common, japanese-common, jp-cd-common]:
 end
 
 //
-// Sonic R French CD JP
+// Sonic R French CD ja
 //
-game[pc-cd-jp-fr = common, french-common, jp-cd-common]:
+game[pc-cd-ja-fr = common, french-common, ja-cd-common]:
     languages = fr
-	version = JP
+	version = JA
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1623,11 +1623,11 @@ game[pc-cd-jp-fr = common, french-common, jp-cd-common]:
 end
 
 //
-// Sonic R German CD JP
+// Sonic R German CD ja
 //
-game[pc-cd-jp-de = common, german-common, jp-cd-common]:
+game[pc-cd-ja-de = common, german-common, ja-cd-common]:
     languages = de
-	version = JP
+	version = JA
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1635,11 +1635,11 @@ game[pc-cd-jp-de = common, german-common, jp-cd-common]:
 end
 
 //
-// Sonic R Spanish CD JP
+// Sonic R Spanish CD ja
 //
-game[pc-cd-jp-es = common, spanish-common, jp-cd-common, spanish-rev01]:
+game[pc-cd-ja-es = common, spanish-common, ja-cd-common, spanish-rev01]:
     languages = es
-	version = JP
+	version = JA
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1647,11 +1647,11 @@ game[pc-cd-jp-es = common, spanish-common, jp-cd-common, spanish-rev01]:
 end
 
 //
-// Sonic R Italian CD JP
+// Sonic R Italian CD ja
 //
-game[pc-cd-jp-it = common, italian-common, jp-cd-common]:
+game[pc-cd-ja-it = common, italian-common, ja-cd-common]:
     languages = it
-	version = JP
+	version = JA
 	anchorfile = sonicr.exe
 	
     file[]: name = CD\CDDA.SOU; cdda = 51/15/18/63/313/292/279/286/303/250/249/172/217/219/210/218/246/12/15/7	
@@ -1690,14 +1690,14 @@ addon[sr-net]:
 		pc-cd-eu-sp-rev1-xplosiv
 		pc-cd-eu-it-rev1
 		pc-cd-eu-it-rev1-xplosiv
-		pc-cd-eu-jp-rev1
-		pc-cd-eu-jp-rev1-xsplosiv
-		pc-cd-jp-en
-		pc-cd-jp-jp
-		pc-cd-jp-fr
-		pc-cd-jp-de
-		pc-cd-jp-es
-		pc-cd-jp-it
+		pc-cd-eu-ja-rev1
+		pc-cd-eu-ja-rev1-xsplosiv
+		pc-cd-ja-en
+		pc-cd-ja-ja
+		pc-cd-ja-fr
+		pc-cd-ja-de
+		pc-cd-ja-es
+		pc-cd-ja-it
 	]]]
 	
 	anchorfile = sr_net.exe
@@ -1705,45 +1705,45 @@ addon[sr-net]:
     file[]: crc = cf94dbd3; size =   1077248; name = sr_net.exe
 end
 
-demo[pc-jp-jpdemo = common-demo, japanese-common-demo]:
-	languages = jp
-	version = JP, CD
+demo[pc-ja-jademo = common-demo, japanese-common-demo]:
+	languages = ja
+	version = JA, CD
     anchorfile = sonicr.exe
 
 	
 end
 
-demo[pc-en-jpdemo = common-demo, english-common-demo]:
+demo[pc-en-jademo = common-demo, english-common-demo]:
 	languages = en
-	version = JP, CD
+	version = JA, CD
     anchorfile = sonicr.exe
 
 end
 
-demo[pc-fr-jpdemo = common-demo, french-common-demo]:
+demo[pc-fr-jademo = common-demo, french-common-demo]:
 	languages = fr
-	version = JP, CD
+	version = JA, CD
     anchorfile = sonicr.exe
 
 end
 
-demo[pc-de-jpdemo = common-demo, german-common-demo]:
+demo[pc-de-jademo = common-demo, german-common-demo]:
 	languages = de
-	version = JP, CD
+	version = JA, CD
     anchorfile = sonicr.exe
 
 end
 
-demo[pc-it-jpdemo = common-demo, italian-common-demo]:
+demo[pc-it-jademo = common-demo, italian-common-demo]:
 	languages = it
-	version = JP, CD
+	version = JA, CD
     anchorfile = sonicr.exe
 
 end
 
-demo[pc-es-jpdemo = common-demo, spanish-common-demo]:
+demo[pc-es-jademo = common-demo, spanish-common-demo]:
 	languages = es
-	version = JP, CD
+	version = JA, CD
     anchorfile = sonicr.exe
 
 end

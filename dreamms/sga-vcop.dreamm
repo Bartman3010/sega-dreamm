@@ -1056,10 +1056,10 @@ demo[pc-en]:
 	EXENAME = PPJDD
 end
 
-demo[pc-jp]:
+demo[pc-ja]:
 	NAME = Virtua Cop
-	languages = jp
-	version = JP
+	languages = ja
+	version = JA
     imports = pc-en
 	anchorfile = PPJDD.EXE
 	anchordepth = 2

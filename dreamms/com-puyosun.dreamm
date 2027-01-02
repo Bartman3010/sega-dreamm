@@ -36,8 +36,8 @@ end
 //
 // Japanese CD
 //
-game[pc-cd-jp]:
-    languages = jp
+game[pc-cd-ja]:
+    languages = ja
     anchorfile = puyo3.exe
 	anchordepth = 1
     file[]: crc = 65bac0f9; size =   1186304; name = puyo3.exe
@@ -907,8 +907,8 @@ end
 //
 // Taikenban
 //
-demo[pc-demo-jp]:
-	languages = jp
+demo[pc-demo-ja]:
+	languages = ja
 	anchorfile = puyo3t.exe
 	anchordepth = 1
 	file[]: crc = 3a06b5bb; size =    247808; name = ARLE.DAT
@@ -932,8 +932,8 @@ end
 //
 // Taikenban - No Voices
 //
-demo[pc-demo-jp-novoice]:
-	languages = jp
+demo[pc-demo-ja-novoice]:
+	languages = ja
 	version = No Voices
 	anchorfile = puyo3t.exe
 	anchordepth = 1

@@ -199,9 +199,9 @@ end
 //
 // Japanese CD
 //
-game[pc-cd-jp]:
+game[pc-cd-ja]:
 	NAME = Virtua Cop 2
-	languages = jp
+	languages = ja
 	imports = common
 	anchorfile = PPJ2DD.EXE
 	anchordepth = 2
@@ -280,9 +280,9 @@ demo[pc-en]:
 	EXENAME = PPJ2DDUD
 end
 
-demo[jp-en]:
+demo[ja-en]:
 	NAME = Virtua Cop 2
-	languages = jp, en
+	languages = ja, en
 	anchorfile = PPJ2DDJD.EXE
 	anchordepth = 2
     locale = ja-JP
